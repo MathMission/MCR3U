@@ -1,0 +1,105 @@
+\documentclass{mmebernatchez}
+\lecon{4.2}\titrelecon{La décroissance exponentielle}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite4/}}
+\begin{document}
+
+\soustitre{Propriétés générales de la décroissance exponentielle}
+
+\textbf{Équation :}
+
+\rep{111pt}{$y = a(b)^x$\par
+$a =$ quantité initiale\par
+$b =$ facteur de décroissance ($0 < b < 1$)\par
+$y =$ quantité future\par
+$x =$ nombre de périodes de décroissance}
+
+Pour calculer $x$, utilise l'équation :
+
+\rep{35pt}{$x = \dfrac{\text{temps total}}{\text{temps d'une période de décroissance}}$}
+
+\begin{center}\includegraphics[width=8.23cm]{mau4lesson02-gpimage01-fr}\end{center}
+
+Les centrales nucléaires utilisent l'uranium-239 comme source d'énergie.
+L'U-239 a une demi-vie d'environ 2 ans.
+
+\Needspace{5\baselineskip}a) Complète le tableau indiquant la quantité restante d'un échantillon de
+1000 mg après 10 ans.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.313\linewidth}|>{\raggedright\arraybackslash}p{0.313\linewidth}|>{\raggedright\arraybackslash}p{0.313\linewidth}|}\hline
+\rowcolor{papier}\textbf{Années ($x$)} & \textbf{Nb de périodes de demi-vie} & \textbf{Quantité d'U-239 restante ($y$)} \\\hline
+0 & 0 & 1000 \\\hline
+2 & 1 & 500 \\\hline
+4 & 2 & \rouge{250} \\\hline
+6 & \rouge{3} & \rouge{125} \\\hline
+8 & \rouge{4} & \rouge{62,5} \\\hline
+10 & \rouge{5} & \rouge{31,25} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}b) Trace le graphique de la relation.
+
+\begin{center}\imgpaire{11.00cm}{mau4lesson02-gpimage02-blank-fr}{mau4lesson02-gpimage02-fr}\end{center}
+
+\Needspace{5\baselineskip}c) Écris une équation qui modélise cette croissance.
+
+\rep{94pt}{$y = a(b)^x$, où $x = \dfrac{t}{2}$\par
+$y = 1000\left(\dfrac{1}{2}\right)^{t/2}$\par
+$A(t) = 1000\left(\dfrac{1}{2}\right)^{t/2}$}
+
+\Needspace{5\baselineskip}d) Combien en reste-t-il après 25 ans ?
+
+\rep{86pt}{$A(t) = 1000\left(\dfrac{1}{2}\right)^{t/2}$\par
+$A(25) = 1000\left(\dfrac{1}{2}\right)^{25/2}$\par
+$A(25) \approx 0,173$ mg}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Le plutonium-239 a une demi-vie de 24 ans. Trouve la
+quantité restante d'un échantillon de 50 mg après 35 ans.
+
+\rep{107pt}{$y = ?$, $a = 50$, $b = \dfrac{1}{2}$,
+$x = \dfrac{35}{24}$\par
+$y = a(b)^x$\par
+$y = 50\left(\dfrac{1}{2}\right)^{35/24}$\par
+$y \approx 18,2$ mg}
+
+Si la décroissance exponentielle est donnée sous forme de pourcentage,
+utilise l'équation :
+
+\rep{124pt}{$y = a(1-r)^x$\par
+$a =$ quantité initiale\par
+$r =$ taux de diminution (valeur décimale)\par
+$x =$ nombre de périodes de décroissance, $\left(\dfrac{\text{temps total}}{\text{temps d'une période de décroissance}}\right)$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :}
+
+Tu achètes une nouvelle voiture pour 24 000 \$. La valeur de la voiture
+diminue de 16 \% chaque année. Combien vaudra la voiture dans 8 ans ?
+
+\rep{111pt}{$y = ?$, $a = 24\,000$, $r = 0,16$, $x = 8$\par
+$y = a(1-r)^x$\par
+$y = 24\,000(1-0,16)^8$\par
+$y = 24\,000(0,84)^8$\par
+$y \approx 5949,02$, c'est-à-dire environ 5949,02 \$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} Un adulte prend 400 mg d'Advil. Chaque heure, la quantité
+d'Advil dans l'organisme de l'adulte diminue d'environ 29 \%. Combien
+d'Advil restera-t-il après 4 heures ?
+
+\rep{98pt}{$a = 400$, $r = 0,29$, $x = \dfrac{4}{1} = 4$,
+$y = ?$\par
+$y = a(1-r)^x$\par
+$y = 400(1-0,29)^4$\par
+$y \approx 101,65$ mg}
+
+\Needspace{5\baselineskip}\etiq{Exemple 4 :} L'U-239 a une demi-vie d'environ 2 ans. Si tu commences
+avec un échantillon de 1000 mg, combien de temps faudra-t-il pour qu'il se
+désintègre jusqu'à 10 mg ?
+
+\rep{187pt}{$a = 1000$, $y = 10$, $b = \dfrac{1}{2}$,
+$x = \dfrac{t}{2}$\par
+$y = a(b)^x$\par
+$10 = 1000\left(\dfrac{1}{2}\right)^{t/2}$\par
+$0,01 = 0,5^{t/2}$\par
+$\dfrac{t}{2} = \log_{0,5}(0,01)$\par
+$t = 2\log_{0,5}(0,01)$\par
+$t \approx 13,3$ ans}
+
+\end{document}

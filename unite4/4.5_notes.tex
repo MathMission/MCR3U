@@ -1,0 +1,220 @@
+\documentclass{mmebernatchez}
+\lecon{4.5}\titrelecon{Les transformations des fonctions exponentielles}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite4/}}
+\begin{document}
+
+\Needspace{5\baselineskip}\textbf{Réchauffement :} Lesquels des graphiques suivants sont identiques ?
+
+\Needspace{5\baselineskip}$f(x) = 32^x$ $\qquad$ $g(x) = 9^x$ $\qquad$
+$h(x) = 2^{3x}$ $\qquad$ $n(x) = 2^{5x}$
+
+\Needspace{5\baselineskip}$p(x) = 3^{3x}$ $\qquad$ $q(x) = 3^{2x}$ $\qquad$
+$r(x) = 8^x$
+
+\rep{124pt}{Règle : $(x^a)^b = x^{a \times b}$\par
+$h(x) = 2^{3x} = (2^3)^x = 8^x = r(x)$\par
+$n(x) = 2^{5x} = (2^5)^x = 32^x = f(x)$\par
+$q(x) = 3^{2x} = (3^2)^x = 9^x = g(x)$}
+
+Les fonctions exponentielles peuvent être transformées de la même façon
+que les autres fonctions. Le graphique de $g(x) = a \cdot b^{k(x-d)} + c$ peut être trouvé en effectuant des transformations sur le
+graphique de $f(x) = b^x$.
+
+\soustitre{Changements aux coordonnées $y$ (changements verticaux)}
+
+\Needspace{5\baselineskip}\textbf{c} : translation verticale $\qquad$ $g(x) = b^x + c$
+
+Le graphique de $g(x) = b^x + c$ est une translation verticale du
+graphique de $b^x$ de $c$ unités.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+Si $c > 0$, le graphique se déplace \textbf{VERS LE HAUT}\par Si $c < 0$, le graphique se déplace \textbf{VERS LE BAS} & \includegraphics[width=7.13cm]{mau4lesson05-gpimage01} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\textbf{a} : étirement/compression vertical $\qquad$ $g(x) = a \cdot b^x$
+
+Le graphique de $g(x) = a \cdot b^x$ est un étirement ou une
+compression vertical du graphique de $b^x$ par un facteur de
+$a$.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+Si $a > 1$ OU $a < -1$, \textbf{étirement vertical} par un
+facteur de $|a|$\par Si $-1 < a < 1$, \textbf{compression verticale} par un facteur
+de $|a|$\par Si $a < 0$, \textbf{réflexion verticale} (réflexion par rapport à
+l'axe des $x$) & \includegraphics[width=7.13cm]{mau4lesson05-gpimage02} \\\hline
+\end{tabular}\end{center}
+
+\soustitre{Changements aux coordonnées $x$ (changements horizontaux)}
+
+\Needspace{5\baselineskip}\textbf{d} : translation horizontale $\qquad$ $g(x) = b^{x-d}$
+
+Le graphique de $g(x) = b^{x-d}$ est une translation horizontale du
+graphique de $b^x$ de $d$ unités.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+Si $d > 0$, le graphique se déplace \textbf{VERS LA DROITE}\par Si $d < 0$, le graphique se déplace \textbf{VERS LA GAUCHE} & \includegraphics[width=7.13cm]{mau4lesson05-gpimage03} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\textbf{k} : étirement/compression horizontal $\qquad$ $g(x) = b^{kx}$
+
+Le graphique de $g(x) = b^{kx}$ est un étirement ou une compression
+horizontal du graphique de $b^x$ par un facteur de
+$\dfrac{1}{k}$.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+Si $k > 1$ OU $k < -1$, \textbf{compression horizontale}
+par un facteur de $\dfrac{1}{|k|}$\par Si $-1 < k < 1$, \textbf{étirement horizontal} par un facteur de
+$\dfrac{1}{|k|}$\par Si $k < 0$, \textbf{réflexion horizontale} (réflexion par
+rapport à l'axe des $y$) & \includegraphics[width=7.13cm]{mau4lesson05-gpimage04} \\\hline
+\end{tabular}\end{center}
+
+N'oublie pas que l'ordre des transformations compte !!!
+
+Effectue d'abord les réflexions, les étirements et les compressions.
+Ensuite effectue les déplacements horizontaux et verticaux.
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Trace le graphique de la fonction
+$g(x) = 2(2)^{\frac{1}{2}(x-1)}$
+
+\Needspace{5\baselineskip}\textbf{Étape 1 :} Quelle est la fonction de base ?
+
+\rep{27pt}{$y = 2^x$}
+
+\Needspace{5\baselineskip}\textbf{Étape 2 :} Décris les transformations apportées à la fonction de
+base.
+
+\rep{77pt}{$a = 2$ ; étirement vertical par un facteur de 2 ($2y$)\par
+$k = \dfrac{1}{2}$ ; étirement horizontal par un facteur de 2
+($2x$)\par
+$d = 1$ ; déplacement vers la droite de 1 unité ($x+1$)}
+
+\Needspace{5\baselineskip}\textbf{Étape 3 :} Construis un tableau de valeurs pour la fonction de base et
+la fonction transformée $g(x)$.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.282\linewidth}|>{\raggedright\arraybackslash}p{0.658\linewidth}|}\hline
+\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$y=2^x$} & \rule{0pt}{14pt} \\\hline
+$x$ & $y$ \\\hline
+\rouge{-3} & \rouge{0.125} \\\hline
+\rouge{-2} & \rouge{0.25} \\\hline
+\rouge{-1} & \rouge{0.5} \\\hline
+\rouge{0} & \rouge{1} \\\hline
+\rouge{1} & \rouge{2} \\\hline
+\rouge{2} & \rouge{4} \\\hline
+\rouge{3} & \rouge{8} \\\hline
+\end{tabular} & \renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$g(x)=2(2)^{\frac{1}{2}(x-1)}$} & \rule{0pt}{14pt} \\\hline
+$2x+1$ & $2y$ \\\hline
+\rouge{-5} & \rouge{0.25} \\\hline
+\rouge{-3} & \rouge{0.5} \\\hline
+\rouge{-1} & \rouge{1} \\\hline
+\rouge{1} & \rouge{2} \\\hline
+\rouge{3} & \rouge{4} \\\hline
+\rouge{5} & \rouge{8} \\\hline
+\rouge{7} & \rouge{16} \\\hline
+\end{tabular} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\textbf{Étape 4 :} Trace le graphique de la fonction (seule $g(x)$ est
+tracée ci-dessous, selon les instructions de la source)
+
+\begin{center}\imgpaire{8.23cm}{mau4lesson05-gpimage05-blank}{mau4lesson05-gpimage05}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} Trace le graphique de la fonction $g(x) = 3^{2x-4}+1$
+
+\emph{Indice 1 : la valeur de « k » doit être mise en évidence par
+factorisation.}
+
+\emph{Indice 2 : la valeur de « c » est l'asymptote horizontale.}
+
+\Needspace{5\baselineskip}\textbf{Étape 1 :} Quelle est la fonction de base ?
+
+\rep{27pt}{$y = 3^x$}
+
+\Needspace{5\baselineskip}\textbf{Étape 2 :} Décris les transformations apportées à la fonction de
+base.
+
+\rep{107pt}{$g(x) = 3^{2(x-2)}+1$\par
+$k = 2$ ; compression horizontale par un facteur de
+$\dfrac{1}{2}$ ($\dfrac{x}{2}$)\par
+$d = 2$ ; déplacement vers la droite de 2 unités ($x+2$)\par
+$c = 1$ ; déplacement vers le haut de 1 unité ($y+1$)}
+
+\Needspace{5\baselineskip}\textbf{Étape 3 :} Construis un tableau de valeurs pour la fonction de base et
+la fonction transformée $g(x)$.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.282\linewidth}|>{\raggedright\arraybackslash}p{0.658\linewidth}|}\hline
+\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$y=3^x$} & \rule{0pt}{14pt} \\\hline
+$x$ & $y$ \\\hline
+\rouge{-3} & \rouge{0.04} \\\hline
+\rouge{-2} & \rouge{0.11} \\\hline
+\rouge{-1} & \rouge{0.33} \\\hline
+\rouge{0} & \rouge{1} \\\hline
+\rouge{1} & \rouge{3} \\\hline
+\rouge{2} & \rouge{9} \\\hline
+\rouge{3} & \rouge{27} \\\hline
+\end{tabular} & \renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$g(x)=3^{2(x-2)}+1$} & \rule{0pt}{14pt} \\\hline
+$\dfrac{x}{2}+2$ & $y+1$ \\\hline
+\rouge{0.5} & \rouge{1.04} \\\hline
+\rouge{1} & \rouge{1.11} \\\hline
+\rouge{1.5} & \rouge{1.33} \\\hline
+\rouge{2} & \rouge{2} \\\hline
+\rouge{2.5} & \rouge{4} \\\hline
+\rouge{3} & \rouge{10} \\\hline
+\rouge{3.5} & \rouge{28} \\\hline
+\end{tabular} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\textbf{Étape 4 :} Trace le graphique de la fonction transformée
+
+\begin{center}\imgpaire{8.23cm}{mau4lesson05-gpimage06-blank}{mau4lesson05-gpimage06}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} Trace le graphique de la fonction
+$g(x) = -2\left(\dfrac{1}{2}\right)^{x-3}-2$
+
+\Needspace{5\baselineskip}\textbf{Étape 1 :} Quelle est la fonction de base ?
+
+\rep{35pt}{$y = \left(\dfrac{1}{2}\right)^x$}
+
+\Needspace{5\baselineskip}\textbf{Étape 2 :} Décris les transformations apportées à la fonction de
+base.
+
+\rep{69pt}{$a = -2$ ; étirement vertical par un facteur de 2 ($2y$) ;
+réflexion verticale ($-y$)\par
+$d = 3$ ; déplacement vers la droite de 3 unités ($x+3$)\par
+$c = -2$ ; déplacement vers le bas de 2 unités ($y-2$)}
+
+\Needspace{5\baselineskip}\textbf{Étape 3 :} Construis un tableau de valeurs pour la fonction de base et
+la fonction transformée $g(x)$.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.282\linewidth}|>{\raggedright\arraybackslash}p{0.658\linewidth}|}\hline
+\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$y=\left(\dfrac{1}{2}\right)^x$} & \rule{0pt}{14pt} \\\hline
+$x$ & $y$ \\\hline
+\rouge{-3} & \rouge{8} \\\hline
+\rouge{-2} & \rouge{4} \\\hline
+\rouge{-1} & \rouge{2} \\\hline
+\rouge{0} & \rouge{1} \\\hline
+\rouge{1} & \rouge{0.5} \\\hline
+\rouge{2} & \rouge{0.25} \\\hline
+\rouge{3} & \rouge{0.125} \\\hline
+\end{tabular} & \renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$g(x)=-2\left(\dfrac{1}{2}\right)^{x-3}-2$} & \rule{0pt}{14pt} \\\hline
+$x+3$ & $-2y-2$ \\\hline
+\rouge{0} & \rouge{-18} \\\hline
+\rouge{1} & \rouge{-10} \\\hline
+\rouge{2} & \rouge{-6} \\\hline
+\rouge{3} & \rouge{-4} \\\hline
+\rouge{4} & \rouge{-3} \\\hline
+\rouge{5} & \rouge{-2.5} \\\hline
+\rouge{6} & \rouge{-2.25} \\\hline
+\end{tabular} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\textbf{Étape 4 :} Trace le graphique de la fonction transformée
+
+\begin{center}\imgpaire{8.23cm}{mau4lesson05-gpimage07-blank}{mau4lesson05-gpimage07}\end{center}
+
+\end{document}

@@ -1,0 +1,250 @@
+\documentclass{mmebernatchez}
+\lecon{3.1}\titrelecon{Introduction aux transformations}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite3/}}
+\begin{document}
+
+Dans ce chapitre, tu apprendras les transformations de fonctions. Il y a
+trois fonctions principales que nous utiliserons pour apprendre les
+transformations :
+
+\textbf{1.} $f(x) = x^2$
+
+\rep{27pt}{(fonctions quadratiques)}
+
+\textbf{2.} $f(x) = \sqrt{x}$
+
+\rep{27pt}{(fonctions radicales ou racine carrée)}
+
+\textbf{3.} $f(x) = \dfrac{1}{x}$
+
+\rep{27pt}{(fonctions rationnelles)}
+
+\emph{Remarque : les équations données pour chaque type de fonction sont
+considérées comme les fonctions de base ou fonctions mères de leur famille
+de fonctions respective. Toutes les transformations de ces fonctions seront
+comparées à ces fonctions de base.}
+
+Avant d'apprendre les transformations, tu dois comprendre à quoi ressemblent
+les fonctions de base et être capable de générer les points clés du graphique
+de chaque fonction.
+
+\soustitre{Fonctions quadratiques}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.282\linewidth}|>{\raggedright\arraybackslash}p{0.658\linewidth}|}\hline
+Fonction de base :\par \rouge{$f(x) = x^2$}\par ~\par Points clés :\par \renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$x$} & \textbf{$y$} \\\hline
+\rouge{-3} & \rouge{9} \\\hline
+\rouge{-2} & \rouge{4} \\\hline
+\rouge{-1} & \rouge{1} \\\hline
+\rouge{0} & \rouge{0} \\\hline
+\rouge{1} & \rouge{1} \\\hline
+\rouge{2} & \rouge{4} \\\hline
+\rouge{3} & \rouge{9} \\\hline
+\end{tabular} & Graphique de la fonction de base :\par \imgpaire{9.84cm}{mau3lesson01-gpimage01-blank}{mau3lesson01-gpimage01} \\\hline
+\end{tabular}\end{center}
+
+\soustitre{Fonctions radicales (racine carrée)}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.282\linewidth}|>{\raggedright\arraybackslash}p{0.658\linewidth}|}\hline
+Fonction de base :\par \rouge{$f(x) = \sqrt{x}$}\par ~\par Points clés :\par \renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$x$} & \textbf{$y$} \\\hline
+\rouge{0} & \rouge{0} \\\hline
+\rouge{1} & \rouge{1} \\\hline
+\rouge{4} & \rouge{2} \\\hline
+\rouge{9} & \rouge{3} \\\hline
+\end{tabular} & Graphique de la fonction de base :\par \imgpaire{9.84cm}{mau3lesson01-gpimage02-blank}{mau3lesson01-gpimage02} \\\hline
+\end{tabular}\end{center}
+
+\soustitre{Fonctions rationnelles}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.282\linewidth}|>{\raggedright\arraybackslash}p{0.658\linewidth}|}\hline
+Fonction de base :\par \rouge{$f(x) = \dfrac{1}{x}$}\par ~\par Points clés :\par \renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$x$} & \textbf{$y$} \\\hline
+\rouge{-2} & \rouge{$-\dfrac{1}{2}$} \\\hline
+\rouge{-1} & \rouge{-1} \\\hline
+\rouge{$-\dfrac{1}{2}$} & \rouge{-2} \\\hline
+\rouge{0} & \rouge{non défini} \\\hline
+\rouge{$\dfrac{1}{2}$} & \rouge{2} \\\hline
+\rouge{1} & \rouge{1} \\\hline
+\rouge{2} & \rouge{$\dfrac{1}{2}$} \\\hline
+\end{tabular} & Graphique de la fonction de base :\par \imgpaire{9.84cm}{mau3lesson01-gpimage03-blank}{mau3lesson01-gpimage03}\par \rouge{asymptote verticale en $x=0$ (montrée en bleu)} \\\hline
+\end{tabular}\end{center}
+
+\soustitre{Asymptotes}
+
+\rep{44pt}{\textbf{Asymptote :} \emph{une droite dont une courbe se rapproche de plus en plus
+mais qu'elle ne touche jamais.}}
+
+La fonction $f(x) = \dfrac{1}{x}$ a deux asymptotes :
+
+\textbf{Asymptote verticale :} La division par zéro n'est pas définie. Par
+conséquent, l'expression au dénominateur de la fonction ne peut pas être
+nulle. Donc $x \neq 0$. C'est pourquoi la droite verticale
+$x=0$ est une asymptote pour cette fonction.
+
+\textbf{Asymptote horizontale :} Pour l'image, il ne peut jamais y avoir une
+situation où le résultat de la division est zéro. Par conséquent, la
+droite $y=0$ est une asymptote horizontale. Pour toutes les
+fonctions où le dénominateur est de degré supérieur au numérateur, il y
+aura une asymptote horizontale en $y=0$.
+
+\soustitre{Transformations de fonctions}
+
+\textbf{Transformation :}
+
+\rep{82pt}{Un changement apporté à une figure ou à une relation tel que la figure ou
+le graphique de la relation est déplacé ou modifié dans sa forme.\par
+Les translations, les étirements et les réflexions sont des types de
+transformations.}
+
+\textbf{La fonction générale :}
+
+\rep{44pt}{$g(x) = af[k(x-d)]+c$—une fonction transformée prend
+$f(x)$ (la fonction mère qui est transformée) et lui applique des
+transformations.}
+
+\soustitre{Changements aux coordonnées y (changements verticaux)}
+
+\textbf{c : translation verticale} $g(x) = f(x) + c$
+
+Le graphique de $g(x)=f(x)+c$ est une translation verticale du
+graphique de $f(x)$ de $c$ unités.
+
+Si $c>0$, le graphique se déplace \textbf{vers le haut}; si $c<0$,
+le graphique se déplace \textbf{vers le bas}.
+
+\textbf{a : étirement/compression vertical} $g(x) = a \cdot f(x)$
+
+Le graphique de $g(x)=af(x)$ est un étirement ou une compression
+verticale du graphique de $f(x)$ d'un facteur de $a$.
+
+Si $a>1$ ou $a<-1$, \textbf{étirement vertical} d'un facteur de
+$a$; si $-1<a<1$, \textbf{compression verticale} d'un facteur de
+$a$; si $a<0$, \textbf{réflexion verticale} (réflexion par rapport
+à l'axe des $x$).
+
+\etiq{Remarque :} un étirement ou une compression verticale signifie que la
+distance par rapport à l'axe des x de chaque point de la fonction mère
+change d'un facteur de $a$.
+
+\etiq{Remarque :} pour une réflexion verticale, le point $(x,y)$ devient
+le point $(x,-y)$.
+
+\soustitre{Changements aux coordonnées x (changements horizontaux)}
+
+\textbf{d : translation horizontale} $g(x) = f(x-d)$
+
+Le graphique de $g(x)=f(x-d)$ est une translation horizontale du
+graphique de $f(x)$ de $d$ unités.
+
+Si $d>0$, le graphique se déplace \textbf{vers la droite}; si
+$d<0$, le graphique se déplace \textbf{vers la gauche}.
+
+\textbf{k : étirement/compression horizontal} $g(x) = f(kx)$
+
+Le graphique de $g(x)=f(kx)$ est un étirement ou une compression
+horizontale du graphique de $f(x)$ d'un facteur de
+$\dfrac{1}{k}$.
+
+Si $k>1$ ou $k<-1$, \textbf{compression horizontale} d'un facteur
+de $\dfrac{1}{k}$; si $-1<k<1$, \textbf{étirement horizontal} d'un
+facteur de $\dfrac{1}{k}$; si $k<0$, \textbf{réflexion horizontale}
+(réflexion par rapport à l'axe des $y$).
+
+\etiq{Remarque :} un étirement ou une compression horizontale signifie que la
+distance par rapport à l'axe des y de chaque point de la fonction mère
+change d'un facteur de $\dfrac{1}{k}$.
+
+\etiq{Remarque :} pour une réflexion horizontale, le point $(x,y)$
+devient le point $(-x,y)$.
+
+\soustitre{Ordre des transformations}
+
+\textbf{1.} étirements, compressions, réflexions
+
+\textbf{2.} translations
+
+\rep{27pt}{$a \to k \to d \to c$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Énumère les transformations et l'ordre dans lequel elles
+doivent être effectuées sur une fonction $f(x)$.
+
+\Needspace{12\baselineskip}
+a) $g(x)=-f(x)$
+
+\rep{27pt}{$a=-1$—réflexion verticale (changer le signe de toutes les
+valeurs de y)}
+
+\Needspace{12\baselineskip}
+b) $g(x)=2f\left(\dfrac{1}{3}x\right)$
+
+\rep{86pt}{$a=2$, $k=\dfrac{1}{3}$—étirement vertical d'un
+facteur de 2 (multiplier les coordonnées y par 2); étirement
+horizontal d'un facteur de 3 (multiplier les coordonnées x par 3)}
+
+\Needspace{12\baselineskip}
+c) $g(x)=3f(x+2)-1$
+
+\rep{61pt}{$a=3$, $d=-2$, $c=-1$—étirement vertical d'un
+facteur de 3 (multiplier les coordonnées y par 3); décalage de 2
+unités vers la gauche (coordonnées x - 2); décalage de 1 unité vers le
+bas (coordonnées y - 1)}
+
+\Needspace{12\baselineskip}
+d) $g(x)=\dfrac{1}{4}f[2(x-1)]$
+
+\rep{86pt}{$a=\dfrac{1}{4}$, $k=2$, $d=1$—compression
+verticale d'un facteur de 1/4 (diviser les coordonnées y par 4);
+compression horizontale d'un facteur de 1/2 (diviser les coordonnées x
+par 2); décalage de 1 unité vers la droite (coordonnées x plus 1)}
+
+\Needspace{12\baselineskip}
+e) $g(x)=-5f\left[-\dfrac{1}{4}(x+2)\right]+7$
+
+\rep{137pt}{$a=-5$, $k=-\dfrac{1}{4}$, $d=-2$, $c=7$—étirement vertical d'un facteur de 5 (multiplier les
+coordonnées y par 5); réflexion verticale (changer le signe des
+coordonnées y); étirement horizontal d'un facteur de 4 (multiplier
+les coordonnées x par 4); réflexion horizontale (changer le signe des
+coordonnées x); décalage de deux unités vers la gauche (coordonnées x
+- 2); décalage de 7 unités vers le haut (coordonnées y + 7)}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} Énumère les transformations et l'ordre dans lequel elles
+doivent être effectuées sur la fonction $f(x)$. Utilise le
+graphique donné de $f(x)$ pour tracer le graphique de $g(x)$.
+
+\Needspace{12\baselineskip}
+a) $g(x) = f(x+2)$
+
+\rep{27pt}{décalage de 2 unités vers la gauche}
+
+\begin{center}\imgpaire{9.84cm}{mau3lesson01-gpimage04-blank}{mau3lesson01-gpimage04}\end{center}
+
+\Needspace{12\baselineskip}
+b) $g(x) = -f(x)$
+
+\rep{27pt}{réflexion verticale par rapport à l'axe des x}
+
+\begin{center}\imgpaire{9.84cm}{mau3lesson01-gpimage05-blank}{mau3lesson01-gpimage05}\end{center}
+
+\Needspace{12\baselineskip}
+c) $g(x) = f(x) + 3$
+
+\rep{27pt}{décalage de 3 unités vers le haut}
+
+\begin{center}\imgpaire{9.84cm}{mau3lesson01-gpimage06-blank}{mau3lesson01-gpimage06}\end{center}
+
+\Needspace{12\baselineskip}
+d) $g(x) = f(2x) - 1$
+
+\rep{150pt}{compression horizontale d'un facteur de 1/2 (x/2); décalage de 1
+unité vers le bas (y - 1)\par
+Il peut être utile de dresser une liste de \textbf{points image} (tout
+point qui a été transformé à partir d'un point de la figure ou du
+graphique original) : en utilisant
+$\left(\dfrac{x}{2}, y-1\right)$ sur chaque point de
+$f(x)$, on obtient les points image $(-1.5,1)$,
+$(-0.5,-4)$, $(0.5,-3)$, $(1.5,-3)$.}
+
+\begin{center}\imgpaire{9.84cm}{mau3lesson01-gpimage07-blank}{mau3lesson01-gpimage07}\end{center}
+
+\end{document}

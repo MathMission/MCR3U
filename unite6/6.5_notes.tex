@@ -1,0 +1,123 @@
+\documentclass{mmebernatchez}
+\lecon{6.5}\titrelecon{Les applications des fonctions sinusoïdales (partie 1)}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite6/}}
+\begin{document}
+
+Avant de faire des questions d'application, il est utile de connaître le
+lien entre ce que nous avons appris au chapitre précédent et les
+fonctions de ce chapitre.
+
+\soustitre{Section 1 : Se rappeler le cercle trigonométrique}
+
+Le cercle utilisé a un rayon $r$. Le rayon et les coordonnées d'un
+point sur le cercle $(x,y)$ sont liés aux rapports trigonométriques
+primaires.
+
+\rep{61pt}{$\sin\theta = \dfrac{y}{r}$ $\quad\quad\quad \cos\theta = \dfrac{x}{r} \quad\quad\quad \tan\theta = \dfrac{y}{x}$}
+
+Un CERCLE TRIGONOMÉTRIQUE a un rayon de 1.
+
+\rep{61pt}{$\sin\theta = y \quad\quad\quad \cos\theta = x \quad\quad\quad \tan\theta = \dfrac{y}{x}$}
+
+Résumé des constats pour les rapports trigonométriques à l'aide du cercle
+trigonométrique :
+
+La fonction sinus : trace la relation entre l'angle et le déplacement
+
+\rep{27pt}{\textbf{VERTICAL}}
+
+par rapport à l'axe des x.
+
+La fonction cosinus : trace la relation entre l'angle et le déplacement
+
+\rep{27pt}{\textbf{HORIZONTAL}}
+
+par rapport à l'axe des y.
+
+\soustitre{Section 2 : Modéliser à l'aide de graphiques}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Tu es dans une nacelle d'une grande roue. La roue a un
+rayon de 8m et tourne dans le sens antihoraire. Soit l'origine le centre
+de la roue. Commence ton croquis lorsque le rayon du centre de la roue à
+ta nacelle est le long de l'axe des x positif.
+
+\Needspace{5\baselineskip}a) Trace le graphique du déplacement vertical en fonction de l'angle de
+rotation pour 1 rotation complète.
+
+\begin{center}\imgpaire{11.58cm}{mau6lesson05-gpimage01-blank}{mau6lesson05-gpimage01}\end{center}
+
+\rep{27pt}{$y = 8\sin x$}
+
+\Needspace{5\baselineskip}b) Trace le graphique du déplacement horizontal en fonction de l'angle
+de rotation pour 1 rotation complète, en commençant le long de l'axe des
+x positif.
+
+\begin{center}\imgpaire{11.58cm}{mau6lesson05-gpimage02-blank}{mau6lesson05-gpimage02}\end{center}
+
+\rep{27pt}{$y = 8\cos x$}
+
+\Needspace{5\baselineskip}c) Trace le graphique du déplacement horizontal en fonction de l'angle
+de rotation pour 1 rotation complète si ta nacelle commence au bas de la
+grande roue.
+
+\begin{center}\imgpaire{11.58cm}{mau6lesson05-gpimage03-blank}{mau6lesson05-gpimage03}\end{center}
+
+\rep{27pt}{$y = 8\sin x$ ET $y = 8\cos(x-90)$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} Un carrousel tourne à une vitesse constante. Il a un
+diamètre de 15m. Un cheval qui est directement aligné avec le centre,
+horizontalement, fait 3 tours complets. Crée un graphique qui modélise
+la distance horizontale par rapport au centre pendant que le cheval
+tourne.
+
+\rep{35pt}{Note : $rayon = \dfrac{15}{2} = 7.5$}
+
+\begin{center}\imgpaire{13.41cm}{mau6lesson05-gpimage04-blank}{mau6lesson05-gpimage04}\end{center}
+
+\rep{27pt}{$y = 7.5\cos x$}
+
+\soustitre{Section 3 : Modéliser à l'aide d'équations}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} Un groupe d'élèves suit un ami, John, qui fait un tour
+de grande roue. Ils savent que John atteint la hauteur maximale de 11m à
+10 secondes, puis atteint la hauteur minimale de 1m à 55 secondes.
+
+\Needspace{5\baselineskip}a) Développe une équation d'une fonction sinus et cosinus qui modélise
+la hauteur de John au-dessus du sol.
+
+\begin{center}\includegraphics[width=12.80cm]{mau6lesson05-gpimage05}\end{center}
+
+\rep{136pt}{$a = \dfrac{11-1}{2} = 5$\par
+$k = \dfrac{360}{100-10} = \dfrac{360}{90} = 4$\par
+$c = 11-5 = 6$\par
+$d_{cos} = 10$, $d_{sin} = 10-\dfrac{90}{4} = -12.5$\par
+$y = 5\cos[4(x-10)]+6$ ET $y = 5\sin[4(x+12.5)]+6$}
+
+\Needspace{5\baselineskip}b) Quelle est la hauteur de John au-dessus du sol après 78 secondes?
+
+\rep{69pt}{$y = 5\cos[4(78-10)]+6$\par
+$y = 5\cos(272\degree)+6$\par
+$y = 6.2\text{m}$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 4 :} Don Quichotte, un personnage fictif d'un roman espagnol,
+a attaqué des moulins à vent parce qu'il pensait que c'étaient des
+géants. À un moment, il s'est pris dans l'une des pales et a été hissé
+dans les airs. Le centre du moulin est à 10 mètres du sol et chaque pale
+mesure 7 mètres de long. La pale l'a cueilli lorsqu'elle était à son
+point le plus bas.
+
+\Needspace{5\baselineskip}a) Trace la hauteur de Don au-dessus du sol pendant une rotation
+complète autour du moulin.
+
+\begin{center}\imgpaire{11.58cm}{mau6lesson05-gpimage06-blank}{mau6lesson05-gpimage06}\end{center}
+
+\Needspace{5\baselineskip}b) Détermine une équation d'une fonction sinus et cosinus qui représente
+sa hauteur au-dessus du sol en fonction de l'angle de rotation.
+
+\rep{128pt}{$a = \dfrac{17-3}{2} = 7$\par
+$k = \dfrac{360}{360} = 1$\par
+$c = 17-7 = 10$\par
+$d_{cos} = 180$, $d_{sin} = 90$\par
+$y = 7\cos(x-180)+10$ ET $y = 7\sin(x-90)+10$}
+
+\end{document}

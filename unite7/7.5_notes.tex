@@ -1,0 +1,79 @@
+\documentclass{mmebernatchez}
+\lecon{7.5}\titrelecon{Les définitions par récurrence}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite7/}}
+\begin{document}
+
+Dans les sections précédentes, nous avons utilisé la notation
+fonctionnelle pour écrire une formule explicite permettant de
+déterminer la valeur de n'importe quel terme d'une suite. Il est
+parfois plus facile de calculer un terme d'une suite à l'aide des
+termes précédents.
+
+\textbf{Formule de récurrence :}
+
+\rep{44pt}{Une formule par laquelle chaque terme d'une suite est généré à partir
+du ou des termes précédents.}
+
+\soustitre{Fonctions récursives}
+
+Des fonctions qui obtiennent de nouveaux termes de la suite en
+utilisant des termes antérieurs.
+
+\rep{48pt}{$t_n$ = la valeur du terme $n$\par
+$t_{n-1}$ = la valeur précédant $t_n$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Écris les quatre premiers termes de la suite.
+
+\Needspace{5\baselineskip}a) $t_n = t_{n-1}-2$ où $t_1=7$
+
+\rep{48pt}{$t_2 = t_1-2 = 7-2 = 5 \qquad t_3 = t_2-2 = 5-2 = 3 \qquad t_4 = t_3-2 = 3-2 = 1$\par
+Les quatre premiers termes de la suite sont 7, 5, 3, 1.}
+
+\Needspace{5\baselineskip}b) $t_n = 2t_{n-1}+4$ où $t_1=5$
+
+\rep{65pt}{$t_2 = 2t_1+4 = 2(5)+4 = 14 \qquad t_3 = 2t_2+4 = 2(14)+4 = 32 \qquad t_4 = 2t_3+4 = 2(32)+4 = 68$\par
+Les quatre premiers termes de la suite sont 5, 14, 32, 68.}
+
+Tu pourrais aussi voir des questions posées avec la notation
+fonctionnelle.
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} Trouve les 4 premiers termes.
+
+$f(n) = 2f(n-1)-7$ où $f(1)=2$
+
+\rep{65pt}{$f(2) = 2f(1)-7 = 2(2)-7 = -3 \qquad f(3) = 2f(2)-7 = 2(-3)-7 = -13 \qquad f(4) = 2f(3)-7 = 2(-13)-7 = -33$\par
+Les quatre premiers termes de la suite sont 2, -3, -13, -33.}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} Trouve les sept premiers termes de la suite.
+
+$t_n = t_{n-2}+t_{n-1}$ où $t_1=1$ et $t_2=1$
+
+\rep{65pt}{$t_3 = t_1+t_2 = 1+1 = 2 \qquad t_4 = t_2+t_3 = 1+2 = 3 \qquad t_5 = t_3+t_4 = 2+3 = 5$\par
+$t_6 = t_4+t_5 = 3+5 = 8 \qquad t_7 = t_5+t_6 = 5+8 = 13$}
+
+\emph{Remarque : chaque terme de la suite est la somme des deux termes
+précédents. C'est la suite de Fibonacci!}
+
+\rep{27pt}{Les sept premiers termes de cette suite sont 1, 1, 2, 3, 5, 8, 13.}
+
+\Needspace{5\baselineskip}\etiq{Exemple 4 :} Écris une formule de récurrence pour chaque suite.
+
+\Needspace{5\baselineskip}a) $-3, 6, -12, 24, \ldots$
+
+\emph{Remarque : cherche un modèle dans les termes :} $t_1=-3, \ t_2=t_1\times(-2), \ t_3=t_2\times(-2), \ t_4=t_3\times(-2)$.
+
+\rep{27pt}{$t_n = -2 \cdot t_{n-1}$}
+
+\Needspace{5\baselineskip}b) La suite $2, 6, 10, 14, \ldots$ montrée ci-dessous (valeur du
+terme $f(n)$ en fonction du rang du terme $n$) :
+
+\begin{center}\includegraphics[width=7.25cm]{mau7lesson05-gpimage01}\end{center}
+
+\rep{27pt}{$t_n = t_{n-1}+4$}
+
+\Needspace{5\baselineskip}c) $3, 5, 8, 12, \ldots$
+
+\rep{44pt}{La différence entre les termes consécutifs augmente de 1 à chaque
+fois ($+2, +3, +4, \ldots$), donc $t_n = t_{n-1}+n$.}
+
+\end{document}

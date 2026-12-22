@@ -1,0 +1,119 @@
+\documentclass{mmebernatchez}
+\lecon{4.4}\titrelecon{Les propriétés des fonctions exponentielles}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite4/}}
+\begin{document}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Trace le graphique de chaque fonction exponentielle.
+Détermine le domaine, l'image, les ordonnées à l'origine, les intervalles
+de croissance/décroissance, et l'équation de toute asymptote.
+
+\Needspace{5\baselineskip}a) $y = 4\left(\dfrac{1}{2}\right)^x$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.376\linewidth}|>{\raggedright\arraybackslash}p{0.329\linewidth}|}\hline
+\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$x$} & \textbf{$y$} \\\hline
+\rouge{-3} & \rouge{32} \\\hline
+\rouge{-2} & \rouge{16} \\\hline
+\rouge{-1} & \rouge{8} \\\hline
+\rouge{0} & \rouge{4} \\\hline
+\rouge{1} & \rouge{2} \\\hline
+\rouge{2} & \rouge{1} \\\hline
+\rouge{3} & \rouge{0.5} \\\hline
+\end{tabular} & \imgpaire{6.09cm}{mau4lesson04-gpimage01-blank}{mau4lesson04-gpimage01} & Domaine : $\{x \in \mathbb{R}\}$\par Image : $\{y \in \mathbb{R} \mid y > 0\}$\par abscisse à l'origine : aucune\par ordonnée à l'origine : $(0,4)$\par intervalles de croissance/décroissance :\par décroissante\par asymptote : $y = 0$ \\\hline
+\end{tabular}\end{center}
+
+\Needspace{12\baselineskip}
+b) $y = -3^{-x}$
+
+\rep{35pt}{$y = -3^{-x} = -1\left(\dfrac{1}{3}\right)^x$}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.376\linewidth}|>{\raggedright\arraybackslash}p{0.329\linewidth}|}\hline
+\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$x$} & \textbf{$y$} \\\hline
+\rouge{-2} & \rouge{-9} \\\hline
+\rouge{-1} & \rouge{-3} \\\hline
+\rouge{0} & \rouge{-1} \\\hline
+\rouge{1} & \rouge{-0.33} \\\hline
+\rouge{2} & \rouge{-0.11} \\\hline
+\end{tabular} & \imgpaire{6.09cm}{mau4lesson04-gpimage02-blank}{mau4lesson04-gpimage02} & Domaine : $\{x \in \mathbb{R}\}$\par Image : $\{y \in \mathbb{R} \mid y < 0\}$\par abscisse à l'origine : aucune\par ordonnée à l'origine : $(0,-1)$\par intervalles de croissance/décroissance :\par croissante\par asymptote : $y = 0$ \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} Écris l'équation sous la forme $y = ab^x$ pour le
+graphique montré.
+
+Commence par déterminer le facteur de croissance ($b$). Lorsque
+$x$ change de 1 unité, par quel facteur $y$ change-t-il ?
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.376\linewidth}|>{\raggedright\arraybackslash}p{0.564\linewidth}|}\hline
+\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$x$} & \textbf{$y$} \\\hline
+\rouge{0} & \rouge{2} \\\hline
+\rouge{1} & \rouge{6} \\\hline
+\rouge{2} & \rouge{18} \\\hline
+\rouge{3} & \rouge{54} \\\hline
+\end{tabular}\par \rouge{chaque valeur de $y$ est multipliée par 3 par rapport à la
+précédente, donc $b = 3$} & \imgpaire{7.68cm}{mau4lesson04-gpimage03}{mau4lesson04-gpimage03-solution} \\\hline
+\end{tabular}\end{center}
+
+Ensuite, détermine la valeur initiale ($a$) en substituant les
+coordonnées d'un des points $(x,y)$ sur le graphique et le taux de
+croissance ($b$), puis résous pour $a$.
+
+\rep{56pt}{$y = a(b)^x \Rightarrow y = a(3)^x$\par
+$6 = a(3)^1 \Rightarrow a = \dfrac{6}{3} = 2$}
+
+\Needspace{12\baselineskip}
+Équation finale :
+
+\rep{27pt}{$y = 2(3)^x$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} Un échantillon radioactif a une demi-vie de 3 jours.
+L'échantillon initial est de 200 mg. Écris une fonction reliant la
+quantité restante, en milligrammes, au temps, en jours.
+
+\rep{86pt}{$y = a(b)^x$\par
+$y = 200\left(\dfrac{1}{2}\right)^{t/3}$\par
+$A(t) = 200\left(\dfrac{1}{2}\right)^{t/3}$}
+
+\Needspace{12\baselineskip}
+Que sais-tu jusqu'à présent sur le moment où une fonction de la forme
+$y = a(b)^x$ est croissante et celui où elle est décroissante ?
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\rouge{$a>0$, $b>1$}\par \imgsol{4.39cm}{mau4lesson04-gpimage04}\par \rouge{Croissante} & \rouge{$a>0$, $0<b<1$}\par \imgsol{4.39cm}{mau4lesson04-gpimage05}\par \rouge{Décroissante} \\\hline
+\rouge{$a<0$, $b>1$}\par \imgsol{4.39cm}{mau4lesson04-gpimage06}\par \rouge{Décroissante} & \rouge{$a<0$, $0<b<1$}\par \imgsol{4.39cm}{mau4lesson04-gpimage07}\par \rouge{Croissante} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 4 :} Fais une esquisse approximative du graphique des
+fonctions suivantes en te basant sur tes connaissances de leur caractère
+croissant ou décroissant.
+
+\Needspace{12\baselineskip}
+a) $y = 2\left(\dfrac{1}{2}\right)^x$
+
+\rep{27pt}{Décroissante}
+
+\begin{center}\imgpaire{7.13cm}{mau4lesson04-gpimage08-blank}{mau4lesson04-gpimage08}\end{center}
+
+\Needspace{12\baselineskip}
+b) $y = 2(4)^x$
+
+\rep{27pt}{Croissante}
+
+\begin{center}\imgpaire{7.13cm}{mau4lesson04-gpimage09-blank}{mau4lesson04-gpimage09}\end{center}
+
+\Needspace{12\baselineskip}
+c) $y = -2(4)^x$
+
+\rep{27pt}{Décroissante}
+
+\begin{center}\imgpaire{7.13cm}{mau4lesson04-gpimage10-blank}{mau4lesson04-gpimage10}\end{center}
+
+\Needspace{12\baselineskip}
+d) $y = -2\left(\dfrac{1}{2}\right)^x$
+
+\rep{27pt}{Croissante}
+
+\begin{center}\imgpaire{7.13cm}{mau4lesson04-gpimage11-blank}{mau4lesson04-gpimage11}\end{center}
+
+\end{document}

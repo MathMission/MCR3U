@@ -1,0 +1,61 @@
+\documentclass{mmebernatchez}
+\lecon{7.2}\titrelecon{Les séries arithmétiques et géométriques}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite7/}}
+\begin{document}
+
+\textbf{Formule générale d'une série arithmétique :}
+
+\rep{61pt}{\[S_n = \dfrac{n}{2}\left[2a+(n-1)d\right] \quad \text{OU} \quad S_n = \dfrac{n}{2}(a+t_n)\]}
+
+\textbf{Formule générale d'une série géométrique :}
+
+\rep{35pt}{\[S_n = \dfrac{a(r^n-1)}{r-1}\]}
+
+\Needspace{5\baselineskip}\num{1)} Trouve la somme désignée de la série arithmétique.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $S_{14}$ de $3+7+11+15+\cdots$\par \rouge{$a=3, d=4$}\par \rouge{$S_{14} = \dfrac{14}{2}\left[2(3)+(14-1)(4)\right] = 7(58) = 406$} & b) $S_{11}$ de $-13-11-9-7-\cdots$\par \rouge{$a=-13, d=2$}\par \rouge{$S_{11} = \dfrac{11}{2}\left[2(-13)+(11-1)(2)\right] = 5.5(-6) = -33$} \\\hline
+c) $S_9$ de $22+20+18+16+\cdots$\par \rouge{$a=22, d=-2$}\par \rouge{$S_9 = \dfrac{9}{2}\left[2(22)+(9-1)(-2)\right] = 4.5(28) = 126$} & d) $S_{35}$ de $-2-5-8-11-\cdots$\par \rouge{$a=-2, d=-3$}\par \rouge{$S_{35} = \dfrac{35}{2}\left[2(-2)+(35-1)(-3)\right] = 17.5(-106) = -1855$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{2)} Détermine la somme de chaque série arithmétique.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $6+13+20+\cdots+69$\par \rouge{$69 = 6+(n-1)(7) \Rightarrow n = 10$}\par \rouge{$S_{10} = \dfrac{10}{2}(6+69) = 5(75) = 375$} & b) $4+15+26+\cdots+213$\par \rouge{$213 = 4+(n-1)(11) \Rightarrow n = 20$}\par \rouge{$S_{20} = \dfrac{20}{2}(4+213) = 10(217) = 2170$} \\\hline
+c) $5-8-21-\cdots-190$\par \rouge{$-190 = 5+(n-1)(-13) \Rightarrow n = 16$}\par \rouge{$S_{16} = \dfrac{16}{2}(5-190) = 8(-185) = -1480$} & d) $100+90+80+\cdots-100$\par \rouge{$-100 = 100+(n-1)(-10) \Rightarrow n = 21$}\par \rouge{$S_{21} = \dfrac{21}{2}(100-100) = 0$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{3)} Trouve la somme désignée de la série géométrique.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $S_7$ de $4+8+16+32+\cdots$\par \rouge{$S_7 = \dfrac{4(2^7-1)}{2-1} = 508$} & b) $S_{13}$ de $1-6+36-216+\cdots$\par \rouge{$S_{13} = \dfrac{1\left[(-6)^{13}-1\right]}{-6-1} = 1\,865\,813\,431$} \\\hline
+c) $S_{17}$ de $486+162+54+18+\cdots$\par \rouge{$S_{17} = \dfrac{486\left[\left(\frac{1}{3}\right)^{17}-1\right]}{\frac{1}{3}-1} = 729$} & d) $S_6$ de $3+15+75+375+\cdots$\par \rouge{$S_6 = \dfrac{3\left[5^6-1\right]}{5-1} = 11\,718$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{4)} Détermine $S_n$ pour chaque série géométrique.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $a=6, r=2, n=9$\par \rouge{$S_9 = \dfrac{6\left[(2)^9-1\right]}{2-1} = 3066$} & b) $f(1)=2, r=-2, n=12$\par \rouge{$S_{12} = \dfrac{2\left[(-2)^{12}-1\right]}{-2-1} = -2730$} \\\hline
+c) $f(1)=729, r=-3, n=15$\par \rouge{$S_{15} = \dfrac{729\left[(-3)^{15}-1\right]}{-3-1} = 2\,615\,088\,483$} & d) $f(1)=2700, r=10, n=8$\par \rouge{$S_8 = \dfrac{2700\left[(10)^8-1\right]}{10-1} = 29\,999\,999\,700$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{12\baselineskip}
+\num{5)} Si le premier terme d'une série arithmétique est 2, le dernier
+terme est 20, et la raison est +2...
+
+\Needspace{5\baselineskip}a) Détermine le nombre de termes de la série.
+
+\rep{27pt}{$t_n = a+(n-1)d \Rightarrow 20 = 2+(n-1)(2) \Rightarrow n = 10$}
+
+\Needspace{5\baselineskip}b) Détermine la somme de tous les termes de la série.
+
+\rep{35pt}{$S_{10} = \dfrac{10}{2}\left[2+20\right] = 5(22) = 110$}
+
+\Needspace{5\baselineskip}\num{6)} Une série géométrique a une somme de 1365. Chaque terme
+augmente par un facteur de 4. S'il y a 6 termes, trouve la valeur du
+premier terme.
+
+\rep{56pt}{$1365 = \dfrac{a\left[(4)^6-1\right]}{4-1}$\par
+$1365(3) = a(4^6-1) \Rightarrow 4095 = a(4095) \Rightarrow a = 1$}
+
+\end{document}

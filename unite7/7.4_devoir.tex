@@ -1,0 +1,70 @@
+\documentclass{mmebernatchez}
+\lecon{7.4}\titrelecon{Les séries arithmétiques et géométriques (partie 2)}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite7/}}
+\begin{document}
+
+\Needspace{5\baselineskip}\num{1)} Le premier et le dernier terme de chaque série arithmétique
+sont donnés. Détermine la somme de la série.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $a=\dfrac{1}{2}$ et $t_8=4$\par \rouge{$S_8 = \dfrac{8}{2}\left(\dfrac{1}{2}+4\right) = 18$} & b) $a=11$ et $t_{20}=101$\par \rouge{$S_{20} = \dfrac{20}{2}(11+101) = 1120$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{2)} Détermine la somme de la série arithmétique
+$-1+2+5+\cdots+164$.
+
+\rep{56pt}{$164 = -1+(n-1)(3) \Rightarrow 165=(n-1)(3) \Rightarrow n=56$\par
+$S_{56} = \dfrac{56}{2}(-1+164) = 4564$}
+
+\Needspace{5\baselineskip}\num{3)} Le 15e terme d'une suite arithmétique est 43 et la somme des
+15 premiers termes de la série est 120. Détermine les trois premiers
+termes de la suite.
+
+\rep{98pt}{$43 = a+(15-1)d \Rightarrow 43=a+14d$\par
+$120 = \dfrac{15}{2}\left[2a+(15-1)d\right] \Rightarrow 120 = 15a+105d$\par
+En résolvant le système : $d=5, a=-27$\par
+$t_n = -27+(n-1)(5)$, donc les trois premiers termes sont
+$-27, -22, -17$.}
+
+\Needspace{5\baselineskip}\num{4)} Une voiture jouet dévale une piste inclinée en prenant de la
+vitesse. La voiture parcourt 4 cm la première seconde, 8 cm la
+deuxième seconde, 12 cm la seconde suivante, et ainsi de suite.
+Détermine la distance totale parcourue par la voiture en 30 secondes.
+
+\rep{77pt}{$a=4, d=4$\par
+$S_{30} = \dfrac{30}{2}\left[2(4)+(30-1)(4)\right] = 15(124) = 1860$\par
+La voiture parcourt 1860 cm en 30 secondes.}
+
+\Needspace{5\baselineskip}\num{5)} Pour chaque série géométrique, détermine les valeurs de
+$a$ et $r$. Ensuite, détermine la somme désignée.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $S_8$ pour $2+6+18+\cdots$\par \rouge{$a=2, r=3$}\par \rouge{$S_8 = \dfrac{2(3^8-1)}{3-1} = 6560$} & b) $S_{10}$ pour $24-12+6-\cdots$\par \rouge{$a=24, r=-\dfrac{1}{2}$}\par \rouge{$S_{10} = \dfrac{24\left[\left(-\frac{1}{2}\right)^{10}-1 \right]}{\left(-\frac{1}{2}\right)-1} = \dfrac{1023}{64}$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{6)} Détermine la somme de la série géométrique $\dfrac{1}{3}+ \dfrac{2}{9}+\dfrac{4}{27}+\dfrac{8}{81}+\cdots+\dfrac{128}{6561}$
+
+\rep{145pt}{$a=\dfrac{1}{3}, r=\dfrac{2}{3}$\par
+$\dfrac{128}{6561} = \dfrac{1}{3}\left(\dfrac{2}{3}\right)^{n-1} \Rightarrow \left(\dfrac{2}{3}\right)^7 = \left(\dfrac{2}{3}\right)^{n-1} \Rightarrow n=8$\par
+$S_8 = \dfrac{\left(\frac{1}{3}\right)\left[\left(\frac{2}{3} \right)^8-1\right]}{\left(\frac{2}{3}\right)-1} = \dfrac{6305}{6561}$}
+
+\Needspace{5\baselineskip}\num{7)} Détermine la somme de la série géométrique $5-15+45-\cdots +3645$
+
+\rep{86pt}{$a=5, r=-3$\par
+$3645 = 5(-3)^{n-1} \Rightarrow (-3)^6 = (-3)^{n-1} \Rightarrow n=7$\par
+$S_7 = \dfrac{5\left[(-3)^7-1\right]}{-3-1} = \dfrac{5(-2188)}{-4} = 2735$}
+
+\Needspace{5\baselineskip}\num{8)} La somme de $4+12+36+108+\cdots+t_n$ est 4372. Combien de
+termes compte cette série?
+
+\rep{56pt}{$a=4, r=3$\par
+$4372 = \dfrac{4(3^n-1)}{3-1} \Rightarrow 2187 = 3^n \Rightarrow n=7$}
+
+\Needspace{5\baselineskip}\num{9)} Le troisième terme d'une série géométrique est 24 et le
+quatrième terme est 36. Détermine la somme des 10 premiers termes.
+
+\rep{137pt}{$t_3 = ar^2 = 24 \qquad t_4 = ar^3 = 36$\par
+$r = \dfrac{36}{24} = \dfrac{3}{2}$, et $a = \dfrac{24} {\left(\frac{3}{2}\right)^2} = \dfrac{32}{3}$\par
+$S_{10} = \dfrac{\left(\frac{32}{3}\right)\left[\left(\frac{3}{2} \right)^{10}-1\right]}{\left(\frac{3}{2}\right)-1} = \dfrac{58\,025}{48}$}
+
+\end{document}

@@ -1,0 +1,96 @@
+\documentclass{mmebernatchez}
+\lecon{5.3}\titrelecon{Résoudre des équations trigonométriques}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite5/}}
+\begin{document}
+
+Dans cette section, tu apprendras à identifier différents angles ayant le
+même rapport trigonométrique, ainsi qu'à comprendre comment ils sont liés.
+
+Pour ce faire, tu devras visualiser le côté terminal tournant autour d'un
+cercle centré à l'origine d'une grille, de rayon $r$. Ceci nous
+permet d'étendre notre compréhension des fonctions trigonométriques à une
+plus large classe d'angles et de voir comment différents angles sont
+liés.
+
+\href{https://www.mathsisfun.com/geometry/unit-circle.html}{www.mathsisfun.com/geometry/unit-circle.html}
+
+Quelques rappels utiles :
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.376\linewidth}|>{\raggedright\arraybackslash}p{0.564\linewidth}|}\hline
+Pour tout point $P(x,y)$ dans le plan cartésien, les
+rapports trigonométriques pour des angles en position standard
+peuvent s'exprimer en fonction de $x$, $y$, et
+$r$.\par $\sin\theta =$ $\dfrac{y}{r}$\par $\cos\theta =$ $\dfrac{x}{r}$\par $\tan\theta =$ $\dfrac{y}{x}$ & \includegraphics[width=7.31cm]{mau5lesson03-gpimage01} \\\hline
+\end{tabular}\end{center}
+
+\begin{center}\includegraphics[width=7.77cm]{mau5lesson03-gpimage02-fr}\end{center}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.376\linewidth}|>{\raggedright\arraybackslash}p{0.564\linewidth}|}\hline
+Pour tout point $P(x,y)$ dans le plan cartésien qui coupe le
+\textbf{cercle trigonométrique}, les rapports trigonométriques pour des
+angles peuvent s'exprimer en fonction de $x$, $y$, et
+$r$.\par $\sin\theta =$ $\dfrac{y}{1} = y$\par $\cos\theta =$ $\dfrac{x}{1} = x$\par $\tan\theta =$ $\dfrac{y}{x}$ & \includegraphics[width=7.31cm]{mau5lesson03-gpimage03-fr} \\\hline
+\end{tabular}\end{center}
+
+Nous savons que la coordonnée $x$ du point où le côté terminal coupe
+le cercle trigonométrique équivaut au rapport cosinus, et que la
+coordonnée $y$ équivaut au rapport sinus.
+
+Remarque que $45\degree$ et $135\degree$ ont le même
+\blanc{9.0em}{angle de référence}. Puisque les angles se trouvent respectivement
+dans les quadrants \blanc{2.5em}{1} et \blanc{2.5em}{2}, ils auront exactement la même
+coordonnée $y$, mais les coordonnées $x$ auront la même
+valeur absolue, avec des signes opposés.
+
+\begin{center}\includegraphics[width=8.78cm]{mau5lesson03-gpimage04}\end{center}
+
+$\sin 135\degree =$
+\blanc{14.0em}{$\sin 45\degree = \dfrac{1}{\sqrt{2}} = \dfrac{\sqrt{2}}{2}$}
+
+Ce qu'il faut retenir, c'est qu'il y a \blanc{4.0em}{2 angles} entre
+$0\degree$ et $360\degree$ qui ont exactement le même
+rapport. En utilisant les angles de référence et la règle CAST, on peut
+s'assurer de toujours trouver les deux angles possibles entre
+$0\degree$ et $360\degree$ ayant le même rapport
+trigonométrique.
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Résous les équations suivantes pour
+$0\degree \leq \theta \leq 360\degree$. Arrondis les réponses au
+dixième de degré près.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $\sin\theta = -0.7$\par \rouge{$\theta_1 = \sin^{-1}(-0.7)$}\par \rouge{$\theta_1 \approx -44.4\degree + 360\degree$}\par \rouge{$\theta_1 \approx 315.6\degree$}\par \rouge{$\theta_2 = 180\degree + 44.4\degree$}\par \rouge{$\theta_2 \approx 224.4\degree$}\par \imgpaire{5.03cm}{mau5lesson03-gpimage05-blank}{mau5lesson03-gpimage05-fr} & b) $\tan\theta = 2.1$\par \rouge{$\theta_1 = \tan^{-1}(2.1)$}\par \rouge{$\theta_1 \approx 64.5\degree$}\par \rouge{$\theta_2 = 180\degree + 64.5\degree$}\par \rouge{$\theta_2 \approx 244.5\degree$}\par \imgpaire{5.03cm}{mau5lesson03-gpimage06-blank}{mau5lesson03-gpimage06-fr} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} Le point $(-7,19)$ se trouve sur le côté terminal.
+Détermine l'angle du côté terminal (angle principal, $\theta$) et
+détermine l'angle aigu associé (angle de référence, $\beta$).
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\rouge{$\beta = \tan^{-1}\left(\dfrac{19}{7}\right)$}\par \rouge{$\beta \approx 70\degree$}\par \rouge{$\theta = 180\degree - 70\degree$}\par \rouge{$\theta \approx 110\degree$} & \imgpaire{5.49cm}{mau5lesson03-gpimage07-blank}{mau5lesson03-gpimage07} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} Le point $P(5,11)$ se trouve sur le côté terminal
+de l'angle $\theta$, en position standard. Esquisse l'angle
+$\theta$, détermine la valeur exacte de $r$, détermine les
+rapports trigonométriques primaires pour l'angle $\theta$, puis
+calcule $\theta$ au dixième de degré près.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\rouge{$5^2 + 11^2 = r^2$}\par \rouge{$r^2 = 146$}\par \rouge{$r = \sqrt{146}$}\par \rouge{$\sin\theta = \dfrac{11}{\sqrt{146}}$}\par \rouge{$\cos\theta = \dfrac{5}{\sqrt{146}}$}\par \rouge{$\tan\theta = \dfrac{11}{5}$}\par \rouge{$\theta = \tan^{-1}\left(\dfrac{11}{5}\right)$}\par \rouge{$\theta \approx 65.6\degree$} & \imgpaire{5.94cm}{mau5lesson03-gpimage08-blank}{mau5lesson03-gpimage08} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 4 :} Résous l'équation suivante pour
+$0\degree \leq \theta \leq 360\degree$.
+
+$3\cos\theta + 1 = 0$
+
+\rep{128pt}{$\cos\theta = -\dfrac{1}{3}$\par
+$\theta_1 = \cos^{-1}\left(-\dfrac{1}{3}\right)$\par
+$\theta_1 \approx 109.5\degree$\par
+$\theta_2 = 360\degree - 109.5\degree$\par
+$\theta_2 \approx 250.5\degree$}
+
+\begin{center}\imgpaire{5.03cm}{mau5lesson03-gpimage09-blank}{mau5lesson03-gpimage09-fr}\end{center}
+
+\end{document}

@@ -1,0 +1,144 @@
+\documentclass{mmebernatchez}
+\lecon{4.1}\titrelecon{La croissance exponentielle}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite4/}}
+\begin{document}
+
+Un type de bactérie se multiplie par trois chaque jour. Le jour où nous
+commençons nos observations, la population de bactéries est de 100.
+
+\Needspace{5\baselineskip}a) Construis un tableau montrant la population sur 5 jours.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\rowcolor{papier}\textbf{Jour} & \textbf{Population} \\\hline
+0 & \rouge{100} \\\hline
+1 & \rouge{300} \\\hline
+2 & \rouge{900} \\\hline
+3 & \rouge{2700} \\\hline
+4 & \rouge{8100} \\\hline
+5 & \rouge{24 300} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}b) Calcule les différences finies et indique les motifs que tu observes.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|}\hline
+\rowcolor{papier}\textbf{Jour} & \textbf{Population} & \textbf{1res différences} & \textbf{2es différences} \\\hline
+0 & \rouge{100} & ~ & ~ \\\hline
+1 & \rouge{300} & \rouge{200} & ~ \\\hline
+2 & \rouge{900} & \rouge{600} & \rouge{400} \\\hline
+3 & \rouge{2700} & \rouge{1800} & \rouge{1200} \\\hline
+4 & \rouge{8100} & \rouge{5400} & \rouge{3600} \\\hline
+5 & \rouge{24 300} & \rouge{16 200} & \rouge{10 800} \\\hline
+\end{tabular}\end{center}
+
+\rep{27pt}{Les différences finies d'une relation exponentielle ont un \textbf{rapport}
+commun.}
+
+\Needspace{5\baselineskip}c) Trace le graphique de la relation.
+
+\begin{center}\imgpaire{11.00cm}{mau4lesson01-gpimage01-blank-fr}{mau4lesson01-gpimage01-fr}\end{center}
+
+\Needspace{5\baselineskip}d) Écris une équation qui modélise cette croissance.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.282\linewidth}|>{\raggedright\arraybackslash}p{0.658\linewidth}|}\hline
+\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{Jour} & \textbf{Population} \\\hline
+0 & $100 \times 3^0 = 100$ \\\hline
+1 & $100 \times 3^1 = 300$ \\\hline
+2 & $100 \times 3^2 = 900$ \\\hline
+3 & \rouge{$100 \times 3^3 = 2700$} \\\hline
+4 & \rouge{$100 \times 3^4 = 8100$} \\\hline
+5 & \rouge{$100 \times 3^5 = 24\,300$} \\\hline
+\end{tabular} & \emph{La relation entre les jours et la population est plus facile à voir
+si on regarde le nombre de fois que la population a triplé.} \\\hline
+\end{tabular}\end{center}
+
+\rep{65pt}{$y = 100(3)^x$\par
+Remarque : dans le tableau ci-dessus, la colonne « Jour » correspond à
+$x$ et la colonne « Population » correspond à $y$.}
+
+\soustitre{Propriétés générales de la croissance exponentielle}
+
+\textbf{Équation :}
+
+\rep{111pt}{$y = a(b)^x$\par
+$a =$ quantité initiale\par
+$b =$ facteur de croissance\par
+$y =$ quantité future\par
+$x =$ nombre de périodes de croissance}
+
+Pour calculer $x$, utilise l'équation :
+
+\rep{35pt}{$x = \dfrac{\text{temps}}{\text{temps d'une période de croissance}}$}
+
+\soustitre{Résumé des motifs des premières différences pour diverses fonctions}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.320\linewidth}|}\hline
+Linéaire ($y = x$) & Quadratique ($y = x^2$) & Exponentielle ($y = 2^x$) \\\hline
+\includegraphics[width=4.97cm]{mau4lesson01-gpimage02} & \includegraphics[width=4.97cm]{mau4lesson01-gpimage03} & \includegraphics[width=5.13cm]{mau4lesson01-gpimage04} \\\hline
+\rouge{1res différences constantes.} & \rouge{Les 1res différences sont liées par addition. Les 2es différences
+seraient constantes.} & \rouge{Les différences finies sont liées par \textbf{multiplication}.} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Ton frère te confie un secret. Tu ne vois pas de mal à le
+dire à deux amis. Après ce deuxième « passage » du secret, 4 personnes le
+connaissent maintenant (ton frère, toi et deux amis). Si chacun de ces amis
+le dit maintenant à deux nouvelles personnes, après le troisième « passage »
+du secret, huit personnes le sauront. Si ce motif de propagation du secret
+se poursuit, combien de personnes connaîtront le secret après 10 tels
+« passages » ?
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$x$ (nb de passages)} & \textbf{$y$ (nb de personnes qui le savent)} \\\hline
+0 & 1 \\\hline
+1 & \rouge{2} \\\hline
+2 & 4 \\\hline
+3 & \rouge{8} \\\hline
+\end{tabular} & \rouge{$y = a(b)^x$}\par \rouge{$y = 1(2)^x$}\par \rouge{$y = 1(2)^{10}$}\par \rouge{$y = 1024$ personnes} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :}
+
+\Needspace{5\baselineskip}a) Une colonie d'insectes a actuellement une population de 50 insectes. Sa
+population double tous les 3 jours. Quelle est la population après 12 jours ?
+
+\rep{77pt}{$y = ?$, $a = 50$, $b = 2$, $x = \dfrac{12}{3} = 4$\par
+$y = a(b)^x = 50(2)^4 = 50(16) = 800$\par
+$y = 800$}
+
+\Needspace{5\baselineskip}b) La colonie d'insectes est en fait remplie d'insectes mutants géants et
+intelligents. Ils complotent de pouvoir envahir la Terre lorsque leur
+population aura atteint 1 milliard. Quand notre perte arrivera-t-elle ?
+(Quand la population atteindra-t-elle 1 milliard ?)
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.940\linewidth}|}\hline
+\etiq{Remarque :} un logarithme est une fonction qui résout un exposant
+inconnu.\par Ex. : $\log_3 9 = 2$ car 2 est l'exposant qu'on applique à 3
+pour obtenir 9. \\\hline
+\end{tabular}\end{center}
+
+\rep{145pt}{$y = 1\,000\,000\,000$, $a = 50$, $b = 2$,
+$x = \dfrac{t}{3}$\par
+$y = a(b)^x \Rightarrow 1\,000\,000\,000 = 50(2)^{t/3}$\par
+$20\,000\,000 = 2^{t/3} \Rightarrow \dfrac{t}{3} = \log_2(20\,000\,000)$\par
+$t = 3\log_2(20\,000\,000) = 3 \times \dfrac{\log(20\,000\,000)}{\log(2)}$\par
+$t \approx 72,76$ jours}
+
+Si la croissance exponentielle est donnée sous forme de pourcentage, tu
+peux utiliser l'équation :
+
+\rep{90pt}{$y = a(1+r)^x$\par
+$a =$ quantité initiale\par
+$r =$ taux d'augmentation (sous forme décimale)\par
+$x =$ nombre de périodes de croissance}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} En 2005, il n'y avait que 285 partisans des Penguins de
+Pittsburgh à Oakville. Le nombre de partisans des Penguins a augmenté de 5 \%
+par année après 2005 (c'est l'année où Crosby a été repêché). Combien de
+partisans des Penguins y a-t-il maintenant à Oakville cette année ?
+
+\rep{77pt}{$y = ?$, $a = 285$, $r = 0,05$, $x = 19$\par
+$y = a(1+r)^x = 285(1+0,05)^{19}$\par
+$y \approx 720$ partisans}
+
+\end{document}

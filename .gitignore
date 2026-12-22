@@ -1,0 +1,4 @@
+build/
+graphiques/render.log
+*.aux
+*.log

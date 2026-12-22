@@ -1,0 +1,150 @@
+\documentclass{mmebernatchez}
+\lecon{1.5}\titrelecon{Résoudre des équations du second degré par factorisation}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite1/}}
+\begin{document}
+
+\soustitre{Fais-le maintenant}
+
+Simplifie chacune des expressions suivantes :
+
+\Needspace{5\baselineskip}1)
+
+$(\sqrt{2}+3\sqrt{3})(5\sqrt{3}-10)$
+
+\rep{94pt}{$= \sqrt{2}(5\sqrt{3})+\sqrt{2}(-10)+3\sqrt{3}(5\sqrt{3})+3\sqrt{3}(-10)$\par
+$= 5\sqrt{6}-10\sqrt{2}+15\sqrt{9}-30\sqrt{3}$\par
+$= 5\sqrt{6}-10\sqrt{2}-30\sqrt{3}+45$}
+
+\Needspace{5\baselineskip}2)
+
+$\dfrac{2-\sqrt{80}}{4}$
+
+\rep{61pt}{$= \dfrac{2-\sqrt{16}\sqrt{5}}{4} = \dfrac{2-4\sqrt{5}}{4} = \dfrac{2}{4}-\dfrac{4\sqrt{5}}{4} = \dfrac{1}{2}-\sqrt{5}$}
+
+\Needspace{5\baselineskip}3)
+
+$4\sqrt{10}(3+2\sqrt{2})$
+
+\rep{61pt}{$= 4\sqrt{10}(3)+4\sqrt{10}(2\sqrt{2}) = 12\sqrt{10}+8\sqrt{20} = 12\sqrt{10}+8\sqrt{4}\sqrt{5} = 12\sqrt{10}+16\sqrt{5}$}
+
+\soustitre{Plan de la leçon}
+
+\textbf{Section 1 :} Résoudre une quadratique dont la valeur de « a » est 1,
+ou qui peut être mise en évidence pour obtenir un « a » de 1
+
+\textbf{Section 2 :} Résoudre une quadratique dont la valeur de « a » n'est
+pas 1 et ne peut pas être mise en évidence.
+
+Dans tous les cas, nous partirons d'une équation sous la forme générale
+et nous la poserons égale à 0 :
+
+$ax^2+bx+c = 0$
+
+\textbf{REMARQUE :} Si l'équation n'est pas sous la forme générale, il faut la
+réorganiser avant de factoriser.
+
+\soustitre{Comment résoudre une quadratique}
+
+Résoudre une quadratique signifie trouver les abscisses à l'origine, ou
+les racines (zéros).
+
+Pour résoudre une équation quadratique :
+
+\begin{enumerate}[leftmargin=18pt,itemsep=2pt]
+\item Elle doit être posée égale à 0. Avant de factoriser, elle doit être
+sous la forme $ax^2+bx+c = 0$
+\item Factorise le membre de gauche de l'équation
+\item Pose chaque facteur égal à zéro et résous pour $x$.
+\end{enumerate}
+
+\textbf{Règle du produit nul :} si deux facteurs ont un produit de zéro, l'un
+des facteurs (ou les deux) doit être égal à zéro.
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Résous les quadratiques suivantes par factorisation
+
+Lorsqu'on factorise $ax^2+bx+c=0$ quand « a » est égal à 1 ou peut
+être mis en évidence, voici les étapes à suivre :
+
+\begin{enumerate}[leftmargin=18pt,itemsep=2pt]
+\item Vérifie s'il y a un facteur commun qui peut être divisé
+\item Observe les valeurs de « c » et de « b »
+\item Détermine quels facteurs se multiplient pour donner « c » et
+s'additionnent pour donner « b »
+\item Place ces facteurs dans $(x+r)(x+s)$ pour « r » et « s ».
+\item Assure-toi que rien d'autre ne peut être factorisé
+\end{enumerate}
+
+\Needspace{5\baselineskip}a) $0 = x^2-15x+56$
+
+\rep{48pt}{Produit : 56, somme : -15, donc les facteurs sont -8 et -7 :
+$0 = (x-8)(x-7)$\par
+$x-8=0$ ou $x-7=0$, donc $x=8$ ou $x=7$}
+
+\Needspace{5\baselineskip}b) $-6 = x^2-5x$
+
+\rep{65pt}{Réorganise sous la forme générale : $0 = x^2-5x+6$. Produit : 6,
+somme : -5, donc les facteurs sont -2 et -3 : $0 = (x-2)(x-3)$\par
+$x-2=0$ ou $x-3=0$, donc $x=2$ ou $x=3$}
+
+\Needspace{5\baselineskip}c) $0 = 2x^2-8x-42$
+
+\rep{65pt}{Facteur commun 2 : $0 = 2(x^2-4x-21)$. Produit : -21, somme : -4,
+donc les facteurs sont -7 et 3 : $0 = 2(x-7)(x+3)$\par
+$x-7=0$ ou $x+3=0$, donc $x=7$ ou $x=-3$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} Résous par factorisation
+
+Étapes pour factoriser $ax^2+bx+c$ quand « a » ne peut pas être mis
+en évidence et n'est pas égal à 1 :
+
+\begin{enumerate}[leftmargin=18pt,itemsep=2pt]
+\item Vérifie s'il y a un facteur commun qui peut être divisé
+\item Multiplie la valeur de « a » par la valeur de « c »
+\item Détermine quels facteurs de CE nombre s'additionnent pour donner la
+valeur de « b »
+\item Décompose la valeur de « b » en CES facteurs!
+\item Place des parenthèses autour des deux premiers termes et des deux
+derniers
+\item Factorise par regroupement
+\end{enumerate}
+
+\Needspace{5\baselineskip}a) $8x^2+2x-15=0$
+
+\rep{136pt}{Produit : $8\times(-15)=-120$, somme : 2, donc les facteurs sont
+12 et -10 : $8x^2+12x-10x-15=0$\par
+$(8x^2+12x)+(-10x-15)=0$ (factorise par regroupement)\par
+$4x(2x+3)-5(2x+3)=0$ (facteur commun de chaque groupe)\par
+$(2x+3)(4x-5)=0$ (facteur commun binomial, règle du produit nul)\par
+$2x+3=0$ ou $4x-5=0$, donc $x=-\dfrac{3}{2}$ ou
+$x=\dfrac{5}{4}$}
+
+\Needspace{5\baselineskip}b) $2x^2-11x = -15$
+
+\rep{136pt}{Réorganise : $2x^2-11x+15=0$. Produit : $2\times15=30$,
+somme : -11, donc les facteurs sont -6 et -5 : $2x^2-6x-5x+15=0$\par
+$(2x^2-6x)+(-5x+15)=0$\par
+$2x(x-3)-5(x-3)=0$\par
+$(x-3)(2x-5)=0$\par
+$x-3=0$ ou $2x-5=0$, donc $x=3$ ou $x=\dfrac{5}{2}$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} Pour la quadratique $y = 2x^2-4x-16$
+
+\Needspace{5\baselineskip}a) Trouve les racines de la quadratique par factorisation
+
+\rep{65pt}{$0 = 2(x^2-2x-8)$. Produit : -8, somme : -2, donc les facteurs
+sont -4 et 2 : $0 = 2(x-4)(x+2)$\par
+$x-4=0$ ou $x+2=0$, donc $x=4$ ou $x=-2$}
+
+\Needspace{5\baselineskip}b) Trouve l'axe de symétrie (moyenne des abscisses à l'origine)
+
+\rep{35pt}{$\text{a.d.s} = \dfrac{r+s}{2} = \dfrac{4+(-2)}{2} = \dfrac{2}{2} = 1$}
+
+\Needspace{5\baselineskip}c) Trouve les coordonnées du sommet et indique s'il s'agit d'un maximum
+ou d'un minimum
+
+\rep{86pt}{$x_{sommet} = 1$\par
+$y_{sommet} = 2(1)^2-4(1)-16 = 2-4-16 = -18$\par
+Le sommet est donc $(1,-18)$. Il s'agit d'un minimum, car la
+parabole s'ouvre vers le haut ($a>0$).}
+
+\end{document}

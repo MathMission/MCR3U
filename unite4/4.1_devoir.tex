@@ -1,0 +1,146 @@
+\documentclass{mmebernatchez}
+\lecon{4.1}\titrelecon{La croissance exponentielle}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite4/}}
+\begin{document}
+
+\Needspace{5\baselineskip}\num{1)} Une colonie d'insectes, avec une population initiale de 20,
+quadruple chaque jour.
+
+\Needspace{5\baselineskip}a) Complète le tableau.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|}\hline
+\rowcolor{papier}\textbf{Jour} & \textbf{Population} & \textbf{1res différences} & \textbf{2es différences} \\\hline
+0 & 20 & \rouge{60} & ~ \\\hline
+1 & 80 & \rouge{240} & \rouge{180} \\\hline
+\rouge{2} & \rouge{320} & \rouge{960} & \rouge{720} \\\hline
+\rouge{3} & \rouge{1280} & \rouge{3840} & \rouge{2880} \\\hline
+\rouge{4} & \rouge{5120} & \rouge{15 360} & \rouge{11 520} \\\hline
+\rouge{5} & \rouge{20 480} & ~ & ~ \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}b) La relation entre la population d'insectes et le nombre de jours
+est-elle exponentielle ? Explique comment tu peux le savoir.
+
+\rep{44pt}{Les valeurs consécutives de chaque colonne de différences ont un rapport
+de 4. Cela en fait une relation exponentielle.}
+
+\Needspace{5\baselineskip}\num{2)} Supposons qu'une rumeur circule dans ton école selon laquelle,
+l'année prochaine, toutes les fins de semaine seront prolongées à trois
+jours. Au départ, le jour 0, cinq élèves connaissent la rumeur. Supposons
+que chaque personne qui connaît la rumeur la dit à deux autres élèves le
+jour suivant où elle en a entendu parler. Suppose aussi que personne
+n'entend la rumeur plus d'une fois.
+
+Combien de personnes apprendront la rumeur...
+
+\rep{27pt}{$y = 5(2)^x$}
+
+\Needspace{5\baselineskip}i) le jour 1
+
+\rep{48pt}{$y = 5(2)^1$\par
+$y = 10$ personnes}
+
+\Needspace{5\baselineskip}ii) le jour 2
+
+\rep{48pt}{$y = 5(2)^2$\par
+$y = 20$ personnes}
+
+\Needspace{5\baselineskip}\num{3)} Une colonie de bactéries a une population initiale de 200. La
+population triple chaque semaine.
+
+\Needspace{5\baselineskip}a) Écris une équation reliant la population, $p$, au temps,
+$t$, en semaines.
+
+\rep{27pt}{$p(t) = 200(3)^t$}
+
+\Needspace{5\baselineskip}b) Détermine la population approximative après 10 jours.
+
+\rep{65pt}{10 jours $= \dfrac{10}{7}$ semaines\par
+$p\left(\dfrac{10}{7}\right) = 200(3)^{10/7} \approx 960,8$
+bactéries}
+
+\Needspace{5\baselineskip}c) Détermine la population approximative après 12 semaines.
+
+\rep{35pt}{$p(12) = 200(3)^{12} = 106\,288\,200$}
+
+\Needspace{5\baselineskip}\num{4)} Un placement de 4000 \$ rapporte de l'intérêt, ce qui le fait
+augmenter de 6 \% par année (facteur de croissance de 1,06).
+
+\Needspace{5\baselineskip}a) Écris une équation pour le montant, $A$, en dollars, que vaut le
+placement en fonction du temps, $n$, en années.
+
+\rep{27pt}{$A(n) = 4000(1,06)^n$}
+
+\Needspace{5\baselineskip}b) Détermine le montant que vaut le placement après
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.320\linewidth}|}\hline
+i) 2 ans\par \rouge{$A(2) = 4000(1,06)^2$}\par \rouge{$\approx 4494,40$ (4494,40 \$)} & ii) 10 ans\par \rouge{$A(10) = 4000(1,06)^{10}$}\par \rouge{$\approx 7163,39$ (7163,39 \$)} & iii) 20 ans\par \rouge{$A(20) = 4000(1,06)^{20}$}\par \rouge{$\approx 12\,828,54$ (12 828,54 \$)} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}c) Quelle est la valeur et la signification de la fonction à
+$n = 0$ ?
+
+\rep{27pt}{$A(0) = 4000(1,06)^0 = 4000$, c.-à-d. 4000 \$. C'est la valeur du
+placement initial.}
+
+\Needspace{5\baselineskip}d) Trace le graphique de la relation pour $n = 0$ à $n = 20$.
+
+\begin{center}\imgpaire{12.16cm}{mau4worksheet01-gpimage01-blank-fr}{mau4worksheet01-gpimage01-fr}\end{center}
+
+\Needspace{5\baselineskip}e) Combien de temps faut-il pour que le placement vaille 20 000 \$ ?
+
+\rep{90pt}{$20\,000 = 4000(1,06)^n$\par
+$5 = 1,06^n$\par
+$n = \log_{1,06}(5)$\par
+$n \approx 27,62$ ans}
+
+\Needspace{5\baselineskip}\num{5)} Une colonie de bactéries commence avec 400 cellules et double en
+nombre tous les deux jours. Une deuxième colonie de bactéries commence
+avec 200 cellules et quadruple en nombre chaque jour. Écris une équation
+qui modélise la population de chaque colonie, $A$, en fonction du
+temps, $t$, en jours.
+
+\rep{56pt}{Colonie 1 : $A = 400(2)^{t/2}$\par
+Colonie 2 : $A = 200(4)^t$}
+
+\Needspace{5\baselineskip}\textbf{BONUS :} La bactérie A a une population initiale de 500 et double
+chaque jour, tandis que la bactérie B a une population initiale de 50 et
+triple chaque jour. Après combien de temps la population de B dépassera-t-
+elle celle de A ? Quelles seront leurs populations à ce moment ?
+
+\emph{(Indice : règle de la puissance pour les logarithmes)}
+
+\rep{162pt}{Bactérie A : $A = 500(2)^t$ ; bactérie B : $A = 50(3)^t$\par
+$500(2)^t = 50(3)^t \Rightarrow 10 = \dfrac{3^t}{2^t} = \left(\dfrac{3}{2}\right)^t$\par
+$\log(10) = \log\left[\left(\dfrac{3}{2}\right)^t\right] = t\log\left(\dfrac{3}{2}\right)$\par
+$t = \dfrac{1}{\log(1,5)} \approx 5,68$ jours\par
+À 5,68 jours, leurs populations seront d'environ 25 614 bactéries.}
+
+\soustitre{Réponses}
+
+\num{1)} a)
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|}\hline
+\rowcolor{papier}\textbf{Jour} & \textbf{Population} & \textbf{1res différences} & \textbf{2es différences} \\\hline
+0 & 20 & 60 & ~ \\\hline
+1 & 80 & 240 & 180 \\\hline
+2 & 320 & 960 & 720 \\\hline
+3 & 1280 & 3840 & 2880 \\\hline
+4 & 5120 & 15 360 & 11 520 \\\hline
+5 & 20 480 & ~ & ~ \\\hline
+\end{tabular}\end{center}
+
+b) les valeurs de chaque colonne de différences augmentent par un
+facteur de 4.
+
+\num{2)} i) 10 ii) 20
+
+\num{3)} a) $p = 200(3)^t$ b) 961 c) 106 288 200
+
+\num{4)} a) $A = 4000(1,06)^n$ b) i) 4494,40 \$ ii) 7163,39 \$
+iii) 12 828,54 \$ c) À $n=0$, $A = 4000$ (4000 \$), ce qui est
+la valeur initiale du placement. e) environ 27,6 ans
+
+\num{5)} $A = 400(2)^{t/2}$ et $A = 200(4)^t$
+
+\end{document}

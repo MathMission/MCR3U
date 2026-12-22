@@ -1,0 +1,89 @@
+\documentclass{mmebernatchez}
+\lecon{7.3}\titrelecon{Les suites arithmétiques et géométriques (partie 2)}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite7/}}
+\begin{document}
+
+\soustitre{Questions sur les suites}
+
+Quelle est la différence entre une suite et une série?
+
+\rep{48pt}{\textbf{Suite} — une liste de nombres qui change selon une valeur constante.\par
+\textbf{Série} — la somme des valeurs d'une suite.}
+
+Quelle est la différence entre arithmétique et géométrique?
+
+\rep{48pt}{\textbf{Arithmétique :} $+$ ou $-$ pour obtenir les termes futurs.\par
+\textbf{Géométrique :} $\times$ pour obtenir les termes futurs.}
+
+\soustitre{Formules du terme général d'une suite}
+
+\rep{56pt}{\textbf{Suite arithmétique :} $t_n = a + (n-1)d$\par
+\textbf{Suite géométrique :} $t_n = a \cdot r^{n-1}$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} $-10, -4, 2, \ldots$
+
+\Needspace{5\baselineskip}a) Détermine si la suite est arithmétique ou géométrique.
+
+\rep{27pt}{Les termes consécutifs changent d'une constante $d=6$, donc la
+suite est arithmétique.}
+
+\Needspace{5\baselineskip}b) Détermine une équation pour la suite.
+
+\rep{27pt}{$t_n = a+(n-1)d = -10+(n-1)(6)$}
+
+\Needspace{5\baselineskip}c) Trouve la valeur de $t_{21}$.
+
+\rep{27pt}{$t_{21} = -10+(21-1)(6) = 110$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} Insère deux nombres entre 8 et 32 de sorte que les
+quatre nombres forment une suite arithmétique.
+
+\rep{35pt}{$d = \dfrac{32-8}{3} = 8$, donc la suite est $8, 16, 24, 32$.}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} Une suite arithmétique est $8, 14, 20, 26,\ldots$.
+Quel terme a la valeur 92? Démontre-le mathématiquement.
+
+\rep{69pt}{$a=8, d=6$\par
+$t_n = a+(n-1)d \Rightarrow 92 = 8+(n-1)(6) \Rightarrow 84=(n-1)(6) \Rightarrow n=15$\par
+$t_{15} = 92$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 4 :} $200, -100, 50, \ldots$
+
+\Needspace{5\baselineskip}a) La suite est-elle arithmétique ou géométrique?
+
+\rep{35pt}{$r = -\dfrac{1}{2}$, donc la suite est géométrique.}
+
+\Needspace{5\baselineskip}b) Trouve une équation pour représenter la suite.
+
+\rep{35pt}{$t_n = a \cdot r^{n-1} = 200\left(-\dfrac{1}{2}\right)^{n-1}$}
+
+\Needspace{5\baselineskip}c) Trouve $t_{14}$.
+
+\rep{35pt}{$t_{14} = 200\left(-\dfrac{1}{2}\right)^{13} = -\dfrac{25}{1024}$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 5 :} Complète la suite géométrique :
+
+\rep{35pt}{$r = \dfrac{1}{2}$}
+
+\blanc{2.0em}{$320$}, 160, \blanc{2.0em}{$80$}, \blanc{2.0em}{$40$}, \blanc{2.0em}{$20$}, 10
+
+\Needspace{5\baselineskip}\etiq{Exemple 6 :} Le 50e terme d'une suite arithmétique est 238 et le
+93e terme est 539. Trouve une équation générale pour représenter la
+suite.
+
+\rep{111pt}{$t_{50} = a+(50-1)d \Rightarrow 238 = a+49d$\par
+$t_{93} = a+(93-1)d \Rightarrow 539 = a+92d$\par
+En soustrayant la première équation de la deuxième : $301 = 43d \Rightarrow d=7$\par
+$238 = a+49(7) \Rightarrow a = -105$\par
+$t_n = -105+(n-1)(7)$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 7 :} Détermine le nombre de termes de la suite géométrique :
+$5, -10, 20, \ldots, -10\,240$
+
+\rep{158pt}{$a=5, r=-2$\par
+$t_n = a \cdot r^{n-1} \Rightarrow -10\,240 = 5(-2)^{n-1} \Rightarrow -2048 = (-2)^{n-1}$\par
+En écrivant $-2048$ comme une puissance de base $-2$ :
+$(-2)^{11} = (-2)^{n-1} \Rightarrow n-1=11 \Rightarrow n=12$\par
+La suite compte 12 termes.}
+
+\end{document}

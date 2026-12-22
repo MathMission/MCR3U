@@ -1,0 +1,175 @@
+\documentclass{mmebernatchez}
+\lecon{3.5}\titrelecon{La réciproque d'une fonction}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite3/}}
+\begin{document}
+
+\textbf{Réciproque d'une fonction :}
+
+\begin{itemize}[leftmargin=18pt,itemsep=2pt]
+\item La réciproque d'une fonction $f$ est notée $f^{-1}$
+\item La fonction et sa réciproque ont la propriété que si
+$f(a) = b$, alors $f^{-1}(b) = a$
+\item Donc si $f(5) = 13$, alors $f^{-1}(13) = 5$
+\item Plus simplement : la réciproque d'une fonction a tous les mêmes points
+que la fonction originale, sauf que les $x$ et les $y$ ont
+été inversés.
+\end{itemize}
+
+Il est important de noter que $f^{-1}(x)$ se lit « la réciproque de
+$f$ en $x$ ». Le $-1$ ne se comporte pas comme un
+exposant.
+
+$f^{-1}(x) \neq \dfrac{1}{f(x)}$
+
+\Needspace{5\baselineskip}Pour tracer une réciproque, il suffit d'inverser les coordonnées
+$x$ et $y$ de chaque point.
+
+\soustitre{Trouver des réciproques numériquement}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} La table montre des paires ordonnées appartenant à une
+fonction $f(x)$. Détermine $f^{-1}(x)$, puis énonce le
+domaine et l'image de $f(x)$ et de sa réciproque.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+$f(x)$ & $f^{-1}(x)$ & ~ \\\hline
+$(-5, 0)$ & \rouge{$(0, -5)$} & ~ \\\hline
+$(-4, 2)$ & \rouge{$(2, -4)$} & ~ \\\hline
+$(-3, 5)$ & \rouge{$(5, -3)$} & ~ \\\hline
+$(-2, 6)$ & \rouge{$(6, -2)$} & ~ \\\hline
+$(0, 7)$ & \rouge{$(7, 0)$} & ~ \\\hline
+\end{tabular}\end{center}
+
+\rep{99pt}{$f(x)$ : $D: \{x \in \mathbb{R} \mid x = -5,-4,-3,-2,0\}$,
+$I: \{y \in \mathbb{R} \mid y = 0,2,5,6,7\}$\par
+$f^{-1}(x)$ : $D: \{x \in \mathbb{R} \mid x = 0,2,5,6,7\}$,
+$I: \{y \in \mathbb{R} \mid y = -5,-4,-3,-2,0\}$}
+
+\Needspace{12\baselineskip}
+\etiq{Exemple 2 :}
+
+a) Trace le graphique de la fonction $f(x) = x^2$ et de sa
+réciproque $f^{-1}(x)$.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.282\linewidth}|>{\raggedright\arraybackslash}p{0.658\linewidth}|}\hline
+\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$f(x)$} & \textbf{$f^{-1}(x)$} \\\hline
+\rouge{$(-3,9)$} & \rouge{$(9,-3)$} \\\hline
+\rouge{$(-2,4)$} & \rouge{$(4,-2)$} \\\hline
+\rouge{$(-1,1)$} & \rouge{$(1,-1)$} \\\hline
+\rouge{$(0,0)$} & \rouge{$(0,0)$} \\\hline
+\rouge{$(1,1)$} & \rouge{$(1,1)$} \\\hline
+\rouge{$(2,4)$} & \rouge{$(4,2)$} \\\hline
+\rouge{$(3,9)$} & \rouge{$(9,3)$} \\\hline
+\end{tabular} & \imgpaire{10.89cm}{mau3lesson05-gpimage01-blank}{mau3lesson05-gpimage01} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}b) Énonce le domaine et l'image des deux fonctions.
+
+\rep{94pt}{$f(x)$ : $D: \{x \in \mathbb{R}\}$,
+$I: \{y \in \mathbb{R} \mid y \geq 0\}$\par
+$f^{-1}(x)$ : $D: \{x \in \mathbb{R} \mid x \geq 0\}$,
+$I: \{y \in \mathbb{R}\}$\par
+\etiq{Remarque :} le domaine et l'image des fonctions réciproques sont
+inversés l'un par rapport à l'autre.}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} Trace le graphique de
+$g(x) = -2\sqrt{-\dfrac{1}{2}x} + 3$, puis trace le graphique de
+$g^{-1}(x)$.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$x$} & \textbf{$y$} \\\hline
+\rouge{$0$} & \rouge{$0$} \\\hline
+\rouge{$1$} & \rouge{$1$} \\\hline
+\rouge{$4$} & \rouge{$2$} \\\hline
+\rouge{$9$} & \rouge{$3$} \\\hline
+\end{tabular} & \renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$-2x$} & \textbf{$-2y+3$} \\\hline
+\rouge{$0$} & \rouge{$3$} \\\hline
+\rouge{$-2$} & \rouge{$1$} \\\hline
+\rouge{$-8$} & \rouge{$-1$} \\\hline
+\rouge{$-18$} & \rouge{$-3$} \\\hline
+\end{tabular} & \renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.425\linewidth}|>{\raggedright\arraybackslash}p{0.425\linewidth}|}\hline
+\rowcolor{papier}\textbf{$x$} & \textbf{$y$} \\\hline
+\rouge{$3$} & \rouge{$0$} \\\hline
+\rouge{$1$} & \rouge{$-2$} \\\hline
+\rouge{$-1$} & \rouge{$-8$} \\\hline
+\rouge{$-3$} & \rouge{$-18$} \\\hline
+\end{tabular} \\\hline
+\end{tabular}\end{center}
+
+\begin{center}\imgpaire{12.16cm}{mau3lesson05-gpimage02-blank}{mau3lesson05-gpimage02}\end{center}
+
+\soustitre{Trouver des réciproques graphiquement}
+
+Le graphique de $f^{-1}(x)$ est le graphique de $f(x)$
+réfléchi par rapport à la droite $y = x$. Ceci est vrai pour toutes
+les fonctions et leurs réciproques. Si tu trouves le point milieu de
+chaque paire de points de l'exemple 2 et que tu les relies, tu peux
+démontrer ce théorème.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\includegraphics[width=7.25cm]{mau3lesson05-gpimage03} & \includegraphics[width=7.25cm]{mau3lesson05-gpimage04} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 4 :} Trace la réciproque de la fonction $f(x)$ montrée.
+
+\begin{center}\imgpaire{10.42cm}{mau3lesson05-gpimage05-blank}{mau3lesson05-gpimage05}\end{center}
+
+\soustitre{Trouver des réciproques algébriquement}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.940\linewidth}|}\hline
+\textbf{Méthode algébrique pour trouver la réciproque :}\par \textbf{1.} Remplace $f(x)$ par « $y$ »\par \textbf{2.} Inverse les variables $x$ et $y$\par \textbf{3.} Isole $y$\par \textbf{4.} Remplace $y$ par $f^{-1}(x)$ \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 5 :} Trouve la réciproque des fonctions suivantes...
+
+\Needspace{5\baselineskip}a) $g(x) = \dfrac{3x}{4}$
+
+\rep{90pt}{$y = \dfrac{3x}{4}$ $\Rightarrow$ $x = \dfrac{3y}{4}$
+$\Rightarrow$ $4x = 3y$ $\Rightarrow$
+$\dfrac{4x}{3} = y$\par
+$g^{-1}(x) = \dfrac{4x}{3}$}
+
+\Needspace{5\baselineskip}b) $h(x) = 4x + 3$
+
+\rep{65pt}{$y = 4x+3$ $\Rightarrow$ $x = 4y+3$
+$\Rightarrow$ $x-3 = 4y$ $\Rightarrow$
+$\dfrac{x-3}{4} = y$\par
+$h^{-1}(x) = \dfrac{x-3}{4}$}
+
+\Needspace{5\baselineskip}c) $f(x) = x^2 - 1$
+
+\rep{65pt}{$y = x^2-1$ $\Rightarrow$ $x = y^2-1$
+$\Rightarrow$ $x+1 = y^2$ $\Rightarrow$
+$\pm\sqrt{x+1} = y$\par
+$f^{-1}(x) = \pm\sqrt{x+1}$}
+
+\Needspace{5\baselineskip}d) $h(x) = \dfrac{4x+3}{5}$
+
+\rep{90pt}{$y = \dfrac{4x+3}{5}$ $\Rightarrow$ $x = \dfrac{4y+3}{5}$
+$\Rightarrow$ $5x = 4y+3$ $\Rightarrow$
+$\dfrac{5x-3}{4} = y$\par
+$h^{-1}(x) = \dfrac{5x-3}{4}$}
+
+\Needspace{5\baselineskip}e) $f(x) = 2x^2 + 16x + 29$
+
+\rep{111pt}{$y = 2(x^2+8x)+29 = 2(x^2+8x+16-16)+29 = 2(x+4)^2 - 3$\par
+$x = 2(y+4)^2 - 3$ $\Rightarrow$
+$\dfrac{x+3}{2} = (y+4)^2$ $\Rightarrow$
+$\pm\sqrt{\dfrac{x+3}{2}} = y+4$ $\Rightarrow$
+$-4 \pm \sqrt{\dfrac{x+3}{2}} = y$\par
+$f^{-1}(x) = -4 \pm \sqrt{\dfrac{x+3}{2}}$}
+
+\etiq{Remarque :} pour les réciproques algébriques des fonctions
+quadratiques, avant d'intervertir les $x$ et les $y$, tu dois
+réécrire la fonction sous la forme du sommet.
+
+\Needspace{5\baselineskip}f) $r(x) = \sqrt{x} + 2$
+
+\rep{90pt}{$y = \sqrt{x}+2$ $\Rightarrow$ $x = \sqrt{y}+2$
+$\Rightarrow$ $x-2 = \sqrt{y}$ $\Rightarrow$
+$(x-2)^2 = y$\par
+$r^{-1}(x) = (x-2)^2$}
+
+\end{document}

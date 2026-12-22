@@ -1,0 +1,90 @@
+\documentclass{mmebernatchez}
+\lecon{6.4}\titrelecon{Les transformations des fonctions sinus et cosinus (partie 2)}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite6/}}
+\begin{document}
+
+\soustitre{Section 1 : Comment déterminer l'équation d'une fonction sinus ou cosinus à partir de son graphique}
+
+Pour déterminer l'équation d'une fonction sinus ou cosinus transformée,
+tu dois utiliser le graphique pour déterminer la valeur des paramètres
+$a, k, d,$ et $c$, puis écrire l'équation transformée sous
+la forme :
+
+$y = a\sin[k(x-d)]+c$ OU $y = a\cos[k(x-d)]+c$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|}\hline
+\rowcolor{papier}\textbf{$a$} & \textbf{$k$} & \textbf{$d$} & \textbf{$c$} \\\hline
+Trouve l'amplitude de la fonction :\par $a = \dfrac{y_{max}-y_{min}}{2}$ & Trouve la période (en degrés) de la fonction à l'aide d'un point
+de départ et d'un point d'arrivée d'un cycle complet.\par $k = \dfrac{360}{\text{période}}$ & pour $\sin x$ : coordonnée x d'une ligne médiane croissante.\par pour $\cos x$ : coordonnée x d'un point maximum.\par $d_{sin} = d_{cos} - \dfrac{90}{|k|}$\par $d_{cos} = d_{sin} + \dfrac{90}{|k|}$ & Trouve le décalage vertical\par $c = max - amplitude$\par OU\par $c = \dfrac{max+min}{2}$ (ceci trouve le « milieu » de la
+fonction) \\\hline
+\end{tabular}\end{center}
+
+\soustitre{Section 2 : Déterminer l'équation d'une fonction sinusoïdale à partir de son graphique}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Pour chacun des graphiques suivants, détermine l'équation
+d'une fonction sinus et cosinus qui représente chaque graphique :
+
+\Needspace{5\baselineskip}a)
+
+\begin{center}\includegraphics[width=11.58cm]{mau6lesson04-gpimage01-fr}\end{center}
+
+\rep{128pt}{$a = \dfrac{3-(-1)}{2} = 2$\par
+$k = \dfrac{360}{30-20} = \dfrac{360}{10} = 36$\par
+$c = 3-2 = 1$\par
+$d_{cos} = 10$, $d_{sin} = 7.5$\par
+$y = 2\cos[36(x-10)]+1$ ET $y = 2\sin[36(x-7.5)]+1$}
+
+\Needspace{5\baselineskip}b)
+
+\begin{center}\includegraphics[width=12.80cm]{mau6lesson04-gpimage02}\end{center}
+
+\rep{136pt}{$a = \dfrac{5-1}{2} = 2$\par
+$k = \dfrac{360}{210-120} = \dfrac{360}{90} = 4$\par
+$c = 5-2 = 3$\par
+$d_{sin} = 30$, $d_{cos} = 30+\dfrac{90}{4} = 52.5$\par
+$y = 2\cos[4(x-52.5)]+3$ ET $y = 2\sin[4(x-30)]+3$}
+
+\Needspace{5\baselineskip}c)
+
+\begin{center}\includegraphics[width=12.80cm]{mau6lesson04-gpimage03}\end{center}
+
+\rep{128pt}{$a = \dfrac{3-(-5)}{2} = 4$\par
+$k = \dfrac{360}{210-90} = \dfrac{360}{120} = 3$\par
+$c = 3-4 = -1$\par
+$d_{sin} = 60$, $d_{cos} = -30$\par
+$y = 4\cos[3(x+30)]-1$ ET $y = 4\sin[3(x-60)]-1$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} Une fonction sinusoïdale a une amplitude de 3 unités,
+une période de 180 degrés et un point maximum à (0, 5). Représente la
+fonction avec une équation de deux façons différentes.
+
+\begin{center}\includegraphics[width=13.41cm]{mau6lesson04-gpimage04}\end{center}
+
+\emph{Note : la valeur x du point maximum n'était pas évidente à partir du
+graphique. Tu dois savoir que les points maximums sont toujours à}
+$\frac{90}{|k|}$ \emph{à droite du point de la ligne médiane croissante.
+De plus, si tu connaissais l'emplacement du point maximum, le point de
+la ligne médiane croissante serait à} $\frac{90}{|k|}$ \emph{à gauche
+du maximum.}
+
+$d_{cos} = d_{sin}+\dfrac{90}{|k|}$ OU $d_{sin} = d_{cos}-\dfrac{90}{|k|}$
+
+\rep{128pt}{$a = 3$\par
+$k = \dfrac{360}{180} = 2$\par
+$c = 5-3 = 2$\par
+$d_{cos} = 0$, $d_{sin} = 0-\dfrac{90}{2} = -45$\par
+$y = 3\cos(2x)+2$ ET $y = 3\sin[2(x+45)]+2$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} Une fonction sinusoïdale a une amplitude de 5 unités,
+une période de 120 degrés et un maximum à (0, 3). Représente la fonction
+avec une équation de deux façons différentes.
+
+\begin{center}\includegraphics[width=12.80cm]{mau6lesson04-gpimage05}\end{center}
+
+\rep{128pt}{$a = 5$\par
+$k = \dfrac{360}{120} = 3$\par
+$c = 3-5 = -2$\par
+$d_{cos} = 0$, $d_{sin} = 0-\dfrac{90}{3} = -30$\par
+$y = 5\cos(3x)-2$ ET $y = 5\sin[3(x+30)]-2$}
+
+\end{document}

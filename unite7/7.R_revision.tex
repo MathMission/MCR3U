@@ -1,0 +1,196 @@
+\documentclass{mmebernatchez}
+\lecon{7.R}\titrelecon{Les fonctions discrètes}\typedoc{Révision}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite7/}}
+\begin{document}
+
+\textbf{Écris les formules requises :}
+
+Formule du terme arithmétique :
+
+\rep{27pt}{$t_n = a+(n-1)d$}
+
+Formule de la série arithmétique :
+
+\rep{35pt}{$S_n = \dfrac{n}{2}[2a+(n-1)d]$ OU $S_n = \dfrac{n}{2}(a+t_n)$}
+
+Formule du terme géométrique :
+
+\rep{35pt}{$t_n = a\cdot r^{n-1}$}
+
+Formule de la série géométrique :
+
+\rep{35pt}{$S_n = \dfrac{a(r^n-1)}{r-1}$}
+
+\soustitre{Section 1 : Suites}
+
+\Needspace{5\baselineskip}\num{1)} Détermine si chaque suite est arithmétique, géométrique, ou ni
+l'une ni l'autre.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.320\linewidth}|}\hline
+a) $-1,9,19,29,\ldots$\par \rouge{arithmétique} & b) $3,12,19,44,\ldots$\par \rouge{ni l'une ni l'autre} & c) $-2,6,-18,54,\ldots$\par \rouge{géométrique} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{2)} Pour chaque suite arithmétique, écris les trois premiers
+termes, puis calcule le terme 13.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $t_n = 2n-10$\par \rouge{$t_1 = 2(1)-10=-8$}\par \rouge{$t_2 = 2(2)-10=-6$}\par \rouge{$t_3 = 2(3)-10=-4$}\par \rouge{$t_{13} = 2(13)-10=16$} & b) $t_n = 40+13n$\par \rouge{$t_1 = 40+13(1)=53$}\par \rouge{$t_2 = 40+13(2)=66$}\par \rouge{$t_3 = 40+13(3)=79$}\par \rouge{$t_{13} = 40+13(13)=209$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{3)} Pour chaque suite géométrique, écris les quatre premiers
+termes.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $t_n = 3\left(\sqrt{2}^{\,n-1}\right)$\par \rouge{$t_1 = 3\left(\sqrt{2}^{\,0}\right)=3$}\par \rouge{$t_2 = 3\left(\sqrt{2}^{\,1}\right)=3\sqrt{2}$}\par \rouge{$t_3 = 3\left(\sqrt{2}^{\,2}\right)=6$}\par \rouge{$t_4 = 3\left(\sqrt{2}^{\,3}\right)=3(2)^{3/2}=3\sqrt{2^3}=3\sqrt{8}$} & b) $a=800,\ r=-\dfrac{1}{4}$\par \rouge{$t_n = 800\left(-\dfrac{1}{4}\right)^{n-1}$}\par \rouge{$t_1 = 800\left(-\dfrac{1}{4}\right)^0=800$}\par \rouge{$t_2 = 800\left(-\dfrac{1}{4}\right)^1=-200$}\par \rouge{$t_3 = 800\left(-\dfrac{1}{4}\right)^2=50$}\par \rouge{$t_4 = 800\left(-\dfrac{1}{4}\right)^3=-12.5$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{4)} Pour chaque suite arithmétique, détermine les valeurs de
+$a$ et $d$ et la formule du terme général. Ensuite, écris
+les quatre prochains termes.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $3,1,-1,-3,\ldots$\par \rouge{$a=3,\ d=-2$}\par \rouge{$t_n = 3+(n-1)(-2)$}\par \rouge{$t_5=-5,\ t_6=-7,\ t_7=-9,\ t_8=-11$} & b) $\dfrac{2}{3},\dfrac{11}{12},\dfrac{7}{6},\dfrac{17}{12}, \ldots$\par \rouge{$a=\dfrac{2}{3},\ d=\dfrac{1}{4}$}\par \rouge{$t_n = \dfrac{2}{3}+(n-1)\left(\dfrac{1}{4}\right)$}\par \rouge{$t_5=\dfrac{5}{3},\ t_6=\dfrac{23}{12},\ t_7=\dfrac{13}{6},\ t_8=\dfrac{29}{12}$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{5)} Écris les trois premiers termes de chaque suite géométrique.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $f(n) = 2(-1)^n$\par \rouge{$-2,2,-2$} & b) $t_n = -3(2)^{n+1}$\par \rouge{$-12,-24,-48$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{6)} Pour chaque suite géométrique, détermine les valeurs de
+$a$ et $r$ et la formule du terme général.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $64,32,16,8,\ldots$\par \rouge{$a=64,\ r=\dfrac{1}{2}$}\par \rouge{$t_n = 64\left(\dfrac{1}{2}\right)^{n-1}$} & b) $-4000,1000,-250,62.5,\ldots$\par \rouge{$a=-4000,\ r=-\dfrac{1}{4}$}\par \rouge{$t_n = -4000\left(-\dfrac{1}{4}\right)^{n-1}$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{7)} Étant donné $t_8=72$ et $t_{14}=54$ d'une suite
+arithmétique, détermine $a$ et $d$, écris la formule du
+terme général $t_n$, et calcule $t_{21}$.
+
+\rep{69pt}{$72=a+7d$ et $54=a+13d$; en soustrayant on obtient
+$18=-6d$, donc $d=-3$ et $a=93$.\par
+$t_n = 93+(n-1)(-3)$\par
+$t_{21} = 93+(21-1)(-3) = 93-60 = 33$}
+
+\Needspace{5\baselineskip}\num{8)} Étant donné $t_5=72$ et $t_3=8$ d'une suite
+géométrique, détermine $a$ et $r$, écris la formule du
+terme général $t_n$, et calcule $t_8$.
+
+\rep{120pt}{$72=ar^4$ et $8=ar^2$; en substituant $a=\dfrac{72}{r^4}$
+dans la deuxième équation on obtient $8=\dfrac{72}{r^2}$, donc
+$r^2=9$ et $r=3$. Ensuite, $a=\dfrac{72}{81}=\dfrac{8}{9}$.\par
+$t_n = \dfrac{8}{9}(3)^{n-1}$\par
+$t_8 = \dfrac{8}{9}(3)^{8-1} = 1944$}
+
+\Needspace{5\baselineskip}\num{9)} Détermine le nombre de termes de chaque suite. Démontre-le
+mathématiquement.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $5,8,11,\ldots,62$\par \rouge{$a=5,\ d=3,\ t_n=62$}\par \rouge{$62=5+(n-1)(3) \Rightarrow 19=n-1 \Rightarrow n=20\ \text{termes}$} & b) $-4,12,-36,\ldots,-19\,131\,876$\par \rouge{$a=-4,\ r=-3$}\par \rouge{$-19\,131\,876=(-4)(-3)^{n-1} \Rightarrow 4\,782\,969=(-3)^{n-1}$}\par \rouge{$(-3)^{14}=(-3)^{n-1} \Rightarrow n=15\ \text{termes}$} \\\hline
+\end{tabular}\end{center}
+
+\soustitre{Section 2 : Séries}
+
+\Needspace{5\baselineskip}\num{10)} Trouve la somme des 28 premiers termes de la série
+arithmétique qui commence ainsi : $-6-1+4+9+\ldots$
+
+\rep{56pt}{$a=-6,\ d=5,\ n=28$\par
+$S_{28} = \dfrac{28}{2}[2(-6)+(28-1)(5)] = 14[123] = 1722$}
+
+\Needspace{5\baselineskip}\num{11)} Trouve la somme des 11 premiers termes de la série qui
+commence par : $1024+512+256+\ldots$
+
+\rep{90pt}{$a=1024,\ r=\dfrac{1}{2},\ n=11$\par
+$S_{11} = \dfrac{1024\left[\left(\frac{1}{2}\right)^{11}-1\right]} {\frac{1}{2}-1} = 1024\left(\dfrac{-2047}{2048}\right)\div\left( -\dfrac{1}{2}\right) = 2047$}
+
+\Needspace{5\baselineskip}\num{12)} Trouve $S_{14}$ étant donné $t_n = 5+\dfrac{3}{2}n$
+
+\rep{90pt}{arithmétique; $t_1 = 5+\dfrac{3}{2}(1)=\dfrac{13}{2}$,
+$t_{14} = 5+\dfrac{3}{2}(14)=26$\par
+$S_{14} = \dfrac{14}{2}\left(\dfrac{13}{2}+26\right) = 7\left(\dfrac{65}{2}\right) = \dfrac{455}{2}$}
+
+\Needspace{5\baselineskip}\num{13)} Trouve $S_7$ étant donné $t_n = 5(2^{n-1})$.
+
+\rep{56pt}{géométrique; $a=5,\ r=2,\ n=7$\par
+$S_7 = \dfrac{5(2^7-1)}{2-1} = 5(127) = 635$}
+
+\Needspace{5\baselineskip}\num{14)} Quelle est la somme de la série arithmétique $2\sqrt{3}+5 \sqrt{3}+8\sqrt{3}+\cdots+83\sqrt{3}$
+
+\rep{145pt}{$a=2\sqrt{3},\ d=3\sqrt{3},\ t_n=83\sqrt{3}$\par
+$83\sqrt{3}=2\sqrt{3}+(n-1)(3\sqrt{3}) \Rightarrow 81\sqrt{3}= (n-1)(3\sqrt{3}) \Rightarrow n=28$\par
+$S_{28} = \dfrac{28}{2}\left(2\sqrt{3}+83\sqrt{3}\right) = 14\left(85\sqrt{3}\right) = 1190\sqrt{3}$}
+
+\Needspace{5\baselineskip}\num{15)} Détermine la somme de la série géométrique $5+10+20+\cdots +2560$
+
+\rep{86pt}{$a=5,\ r=2,\ t_n=2560$\par
+$2560=5(2)^{n-1} \Rightarrow 512=2^{n-1} \Rightarrow 2^9=2^{n-1} \Rightarrow n=10$\par
+$S_{10} = \dfrac{5(2^{10}-1)}{2-1} = 5(1023) = 5115$}
+
+\Needspace{5\baselineskip}\num{16)} Le 23e terme d'une suite arithmétique est 95. Le 31e terme est
+127. Trouve la somme des 31 premiers termes de la série.
+
+\rep{56pt}{$95=a+22d$ et $127=a+30d$; en soustrayant on obtient
+$32=8d$, donc $d=4$ et $a=7$.\par
+$S_{31} = \dfrac{31}{2}(7+127) = \dfrac{31}{2}(134) = 31(67) = 2077$}
+
+\Needspace{5\baselineskip}\num{17)} La somme des 10 premiers termes d'une suite arithmétique est
+145. Le 5e terme de la série est 16. Trouve la somme des 20 premiers
+termes de la série.
+
+\rep{90pt}{$145=\dfrac{10}{2}[2a+9d] \Rightarrow 29=2a+9d$ et $16=a+4d$;
+en résolvant le système : $a=28,\ d=-3$.\par
+$S_{20} = \dfrac{20}{2}[2(28)+(20-1)(-3)] = 10(56-57) = -10$}
+
+\Needspace{5\baselineskip}\num{18)} Le troisième terme d'une série géométrique est 24 et le
+quatrième terme est 36. Détermine la somme des 10 premiers termes.
+
+\rep{116pt}{$r=\dfrac{36}{24}=\dfrac{3}{2}$; $24=a\left(\dfrac{3}{2} \right)^2 \Rightarrow a=\dfrac{96}{9}=\dfrac{32}{3}$\par
+$S_{10} = \dfrac{\frac{32}{3}\left[\left(\frac{3}{2}\right)^{10}-1 \right]}{\frac{3}{2}-1} = \dfrac{58\,025}{48}$}
+
+\Needspace{5\baselineskip}\num{19)} Une loterie remet des prix tels que le grand gagnant reçoit
+100 000 \$, et le gagnant suivant reçoit la moitié de ce que le gagnant
+précédent a reçu. Si la loterie remet un total de 11 prix, combien
+d'argent doit-elle verser?
+
+\rep{90pt}{$a=100\,000,\ r=\dfrac{1}{2},\ n=11$\par
+$S_{11} = \dfrac{100\,000\left[\left(\frac{1}{2}\right)^{11}-1 \right]}{\frac{1}{2}-1} = 199\,902{,}34$ \$}
+
+\soustitre{Section 3 : Fonctions récursives}
+
+\Needspace{5\baselineskip}\num{20)} Écris les 4 premiers termes de la suite, étant donné la
+formule de récurrence.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $t_n = 13-2t_{n-1},\ t_1=4$\par \rouge{$t_1=4,\ t_2=13-2(4)=5,\ t_3=13-2(5)=3,\ t_4=13-2(3)=7$}\par \rouge{$4,5,3,7$} & b) $f(n)=f(n-1)+3n,\ f(1)=1$\par \rouge{$f(1)=1,\ f(2)=1+3(2)=7$}\par \rouge{$f(3)=7+3(3)=16,\ f(4)=16+3(4)=28$}\par \rouge{$1,7,16,28$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{21)} Détermine une formule de récurrence pour chaque suite.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $-2,7,16,25,\ldots$\par \rouge{$t_1=-2,\ t_n=t_{n-1}+9$} & b) $1,-3,9,-27,\ldots$\par \rouge{$t_1=1,\ t_n=-3\cdot t_{n-1}$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{22)} Développe ce qui suit à l'aide du triangle de Pascal.
+
+\Needspace{5\baselineskip}a) $(3x+5x^2)^4$
+
+\rep{69pt}{$= 1(3x)^4+4(3x)^3(5x^2)^1+6(3x)^2(5x^2)^2$\par
+$+4(3x)^1(5x^2)^3+1(5x^2)^4$\par
+$= 81x^4+540x^5+1350x^6+1500x^7+625x^8$}
+
+\Needspace{5\baselineskip}b) $(2x^2+y)^7$
+
+\rep{98pt}{$= 1(2x^2)^7+7(2x^2)^6(y)^1+21(2x^2)^5(y)^2+35(2x^2)^4(y)^3$\par
+$+35(2x^2)^3(y)^4+21(2x^2)^2(y)^5+7(2x^2)^1(y)^6+1(y)^7$\par
+$= 128x^{14}+448x^{12}y+672x^{10}y^2+560x^8y^3+280x^6y^4$\par
+$+84x^4y^5+14x^2y^6+y^7$}
+
+\Needspace{5\baselineskip}\num{23)} Quel est le 5e terme du développement de $(5xy+y)^6$?
+
+\rep{69pt}{$= 15(5xy)^2(y)^4$\par
+$= 15(25)x^2y^2y^4$\par
+$= 375x^2y^6$}
+
+\end{document}

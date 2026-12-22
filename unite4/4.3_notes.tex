@@ -1,0 +1,84 @@
+\documentclass{mmebernatchez}
+\lecon{4.3}\titrelecon{L'intérêt composé et la valeur initiale}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite4/}}
+\begin{document}
+
+\soustitre{Propriétés générales de la décroissance exponentielle}
+
+\textbf{Équation :}
+
+\rep{111pt}{$y = a(b)^x$\par
+$a =$ quantité initiale\par
+$b =$ facteur de croissance ($b>1$) ou de décroissance
+($0<b<1$)\par
+$y =$ quantité future\par
+$x =$ nombre de périodes de croissance/décroissance}
+
+Pour calculer $x$, utilise l'équation :
+
+\rep{61pt}{$x = \dfrac{\text{temps total}}{\text{temps d'une période de croissance/décroissance}}$}
+
+\soustitre{Trouver la quantité initiale}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Tu dois expédier de l'U-239, qui a une demi-vie de 2 ans.
+Il doit y en avoir 500 g à l'arrivée. Si l'expédition prendra 4 mois,
+quelle quantité devrais-tu emballer au départ ?
+
+\rep{94pt}{$y = 500$, $a = ?$, $b = \dfrac{1}{2}$,
+$x = \dfrac{4}{24} = \dfrac{1}{6}$\par
+$y = a(b)^x \Rightarrow 500 = a\left(\dfrac{1}{2}\right)^{1/6}$\par
+$a = \dfrac{500}{(1/2)^{1/6}} \approx 561,23$ g}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} Nous (en tant que classe) avons été engagés par un
+chirurgien pour faire croître une greffe de peau. Il faut 3 jours pour que
+la quantité de peau double. Si nous avons besoin de 2 kg de peau en une
+semaine, par quelle quantité devrions-nous commencer ?
+
+\rep{94pt}{$y = 2$, $a = ?$, $b = 2$,
+$x = \dfrac{7}{3}$\par
+$y = a(b)^x \Rightarrow 2 = a(2)^{7/3}$\par
+$a = \dfrac{2}{2^{7/3}} \approx 0,4$ kg}
+
+\soustitre{Intérêt composé}
+
+\textbf{Formule :}
+
+\rep{140pt}{$A = P\left(1 + \dfrac{i}{n}\right)^{nt}$\par
+$A :$ quantité future\par
+$P :$ montant principal\par
+$i :$ taux d'intérêt (décimal)\par
+$n :$ nombre de fois que l'intérêt est composé chaque année\par
+$t :$ nombre d'années}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} Tu viens de passer GO et tu reçois 200 \$. Tu décides de
+l'investir pendant 4 ans dans un compte qui rapporte 5 \% d'intérêt par
+année. Combien auras-tu après 4 ans si...
+
+\Needspace{5\baselineskip}a) l'intérêt est composé annuellement ?
+
+\rep{77pt}{$A = P\left(1+\dfrac{i}{n}\right)^{nt} = 200\left(1+\dfrac{0,05}{1}\right)^{1(4)}$\par
+$A = 200(1,05)^4$\par
+$A = 243,10$, donc $243,10$ \$}
+
+\Needspace{5\baselineskip}b) l'intérêt est composé semestriellement ?
+
+\rep{56pt}{$A = 200\left(1+\dfrac{0,05}{2}\right)^{2(4)} = 200(1,025)^8$\par
+$A = 243,68$, donc $243,68$ \$}
+
+\Needspace{5\baselineskip}c) l'intérêt est composé mensuellement ?
+
+\rep{56pt}{$A = 200\left(1+\dfrac{0,05}{12}\right)^{12(4)}$\par
+$A = 244,18$, donc $244,18$ \$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 4 :} Tu es sur le point d'aller à l'université. Lorsque tu
+auras terminé dans 4 ans, tu veux acheter une nouvelle voiture. Celle que
+tu regardes coûte 16 000 \$. Si tu trouves un placement qui rapporte
+10,9 \% d'intérêt par année, composé annuellement, combien devrais-tu
+investir maintenant ?
+
+\rep{94pt}{$A = P\left(1+\dfrac{i}{n}\right)^{nt}$\par
+$16\,000 = P(1+0,109)^{1(4)} = P(1,109)^4$\par
+$P = \dfrac{16\,000}{1,109^4} \approx 10\,577,76$, donc
+$10\,577,76$ \$}
+
+\end{document}

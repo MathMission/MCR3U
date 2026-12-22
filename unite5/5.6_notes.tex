@@ -1,0 +1,72 @@
+\documentclass{mmebernatchez}
+\lecon{5.6}\titrelecon{Le cas ambigu de la loi des sinus}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite5/}}
+\begin{document}
+
+Si on te donne \blanc{13.0em}{2 côtés et un angle opposé} dans un triangle, il y
+a plusieurs scénarios à considérer.
+
+Si $\angle A$, $a$, et $b$ sont donnés et que
+$\angle A$ est aigu, il y a 4 scénarios à considérer :
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+Si $\angle A$ est aigu et $a < h$, aucun triangle
+n'existe.\par \includegraphics[width=7.53cm]{mau5lesson06-gpimage01} & Si $\angle A$ est aigu et $a = h$, un triangle
+rectangle existe.\par \includegraphics[width=7.53cm]{mau5lesson06-gpimage02} \\\hline
+Si $\angle A$ est aigu et $a > b$, un triangle
+existe.\par \includegraphics[width=7.53cm]{mau5lesson06-gpimage03} & Si $\angle A$ est aigu et $h < a < b$, deux
+triangles existent.\par \includegraphics[width=7.53cm]{mau5lesson06-gpimage04} \\\hline
+\end{tabular}\end{center}
+
+Si $\angle A$, $a$, et $b$ sont donnés et que
+$\angle A$ est obtus, il y a 2 scénarios à considérer :
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+Si $\angle A$ est obtus et $a < b$ ou $a = b$,
+aucun triangle n'existe.\par \includegraphics[width=7.53cm]{mau5lesson06-gpimage05} & Si $\angle A$ est obtus et $a > b$, un triangle
+existe.\par \includegraphics[width=7.53cm]{mau5lesson06-gpimage06} \\\hline
+\end{tabular}\end{center}
+
+Le cas ambigu ne se produit que lorsque deux triangles possibles
+existent pour la même information donnée. Cela signifie que le cas
+ambigu doit être considéré si \blanc{3.6em}{$\angle A$} \blanc{5.5em}{est aigu et}
+\blanc{4.0em}{$h < a < b$}.
+
+\rep{56pt}{$\sin A = \dfrac{h}{b}$\par
+$h = b\sin A$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Dans le triangle ABC, le côté a = 12 cm, le côté
+b = 17 cm, et A = 21\textdegree{}. Détermine la mesure de l'angle B.
+
+\rep{77pt}{$\sin(21\degree) = \dfrac{h}{17}$\par
+$h = 17\sin(21\degree) \approx 6.1$\par
+Puisque h < a < b, deux triangles sont possibles (le cas ambigu).}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{Cas 1 :}\par \imgpaire{5.12cm}{mau5lesson06-gpimage07-blank}{mau5lesson06-gpimage07}\par \rouge{$\dfrac{12}{\sin(21\degree)} = \dfrac{17}{\sin B}$}\par \rouge{$\sin B = \dfrac{17\sin(21\degree)}{12}$}\par \rouge{$\angle B = \sin^{-1}\left(\dfrac{17\sin(21\degree)}{12}\right) \approx 30.5\degree$} & \textbf{Cas 2 :}\par \imgpaire{5.12cm}{mau5lesson06-gpimage08-blank}{mau5lesson06-gpimage08}\par \rouge{$\angle B = 180\degree - 30.5\degree$}\par \rouge{$\angle B \approx 149.5\degree$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} Dans le triangle ABC, le côté a = 8 cm, le côté
+c = 10 cm, et A = 34\textdegree{}. Détermine l'angle C.
+
+\rep{77pt}{$\sin(34\degree) = \dfrac{h}{10}$\par
+$h = 10\sin(34\degree) \approx 5.6$\par
+Puisque h < a < c, deux triangles sont possibles (le cas ambigu).}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{Cas 1 :}\par \imgpaire{5.12cm}{mau5lesson06-gpimage09-blank}{mau5lesson06-gpimage09}\par \rouge{$\dfrac{10}{\sin C} = \dfrac{8}{\sin(34\degree)}$}\par \rouge{$\sin C = \dfrac{10\sin(34\degree)}{8}$}\par \rouge{$\angle C = \sin^{-1}\left(\dfrac{10\sin(34\degree)}{8}\right) \approx 44.3\degree$} & \textbf{Cas 2 :}\par \imgpaire{5.12cm}{mau5lesson06-gpimage10-blank}{mau5lesson06-gpimage10}\par \rouge{$\angle C = 180\degree - 44.3\degree$}\par \rouge{$\angle C \approx 135.7\degree$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} Dans le triangle ABC, le côté a = 14 cm, le côté
+b = 17 cm, et A = 54\textdegree{}. Détermine la mesure de tous les côtés et angles
+manquants.
+
+\rep{77pt}{$\sin(54\degree) = \dfrac{h}{17}$\par
+$h = 17\sin(54\degree) \approx 13.8$\par
+Puisque h < a < b, deux triangles sont possibles (le cas ambigu).}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{Cas 1 :}\par \imgpaire{5.12cm}{mau5lesson06-gpimage11-blank}{mau5lesson06-gpimage11}\par \rouge{$\dfrac{14}{\sin(54\degree)} = \dfrac{17}{\sin B}$}\par \rouge{$\sin B = \dfrac{17\sin(54\degree)}{14}$}\par \rouge{$\angle B \approx 79.2\degree$}\par \rouge{$\angle C = 180\degree - 79.2\degree - 54\degree \approx 46.8\degree$}\par \rouge{$c^2 = 14^2 + 17^2 - 2(14)(17)\cos(46.8\degree)$}\par \rouge{$c^2 \approx 159.1555776$}\par \rouge{$c \approx 12.6$ cm} & \textbf{Cas 2 :}\par \imgpaire{5.12cm}{mau5lesson06-gpimage12-blank}{mau5lesson06-gpimage12}\par \rouge{$\angle B = 180\degree - 79.2\degree \approx 100.8\degree$}\par \rouge{$\angle C = 180\degree - 100.8\degree - 54\degree \approx 25.2\degree$}\par \rouge{$c^2 = 14^2 + 17^2 - 2(14)(17)\cos(25.2\degree)$}\par \rouge{$c^2 \approx 54.30232303$}\par \rouge{$c \approx 7.4$ cm} \\\hline
+\end{tabular}\end{center}
+
+\end{document}

@@ -1,0 +1,99 @@
+\documentclass{mmebernatchez}
+\lecon{2.3}\titrelecon{Simplifier, multiplier et diviser des expressions rationnelles}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite2/}}
+\begin{document}
+
+\soustitre{Qu'est-ce qu'une expression rationnelle ?}
+
+\rep{61pt}{\textbf{Expression rationnelle :} le quotient de deux polynômes,
+$\dfrac{p(x)}{q(x)}$, où $q(x) \neq 0$.}
+
+\Needspace{5\baselineskip}\etiq{Exemple d'un graphique d'une expression rationnelle :}
+
+\begin{center}\imgpaire{9.84cm}{mau2lesson03-gpimage01-blank}{mau2lesson03-gpimage01}\end{center}
+
+Le cercle ouvert est utilisé pour représenter un trou dans le graphique.
+Celui-ci correspond à toute restriction sur la variable (le dénominateur
+ne peut pas être 0).
+
+\soustitre{Énoncer les restrictions}
+
+\textbf{Note :} il faut toujours vérifier les restrictions d'une expression
+rationnelle en déterminant où le dénominateur est égal à \blanc{2.5em}{zéro}. Ces
+restrictions doivent être énoncées lorsque l'expression est simplifiée.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.940\linewidth}|}\hline
+\rouge{\emph{le dénominateur d'une fraction ne peut PAS être égal à 0.}} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Énonce les restrictions pour les expressions rationnelles
+suivantes
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.320\linewidth}|}\hline
+a) $\dfrac{x+2}{x-2}$\par \rouge{$x-2 \neq 0 \Rightarrow x \neq 2$} & b) $\dfrac{x+2}{(x-3)(x+4)}$\par \rouge{$x-3 \neq 0 \Rightarrow x \neq 3$;
+$x+4 \neq 0 \Rightarrow x \neq -4$} & c) $\dfrac{5}{x(x+3)}$\par \rouge{$x \neq 0$; $x+3 \neq 0 \Rightarrow x \neq -3$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\textbf{Règle :} On peut annuler SEULEMENT lors de la multiplication de
+fractions.
+
+\rep{137pt}{Tu peux annuler des facteurs.\par
+$\text{p. ex. } \dfrac{\cancel{x}(x+1)}{\cancel{x}} = x+1$
+est un exemple où l'annulation est permise.\par
+$\text{p. ex. } \dfrac{\cancel{3}\cancel{x}(x+3)}{2\cancel{4}\cancel{x}} = \dfrac{3x+9}{2}$ est un exemple où l'annulation est permise.}
+
+\Needspace{5\baselineskip}\textbf{Règle :} On ne peut \textbf{PAS} annuler lors de l'addition ou de la
+soustraction de fractions.
+
+\rep{65pt}{$\text{p. ex. } \dfrac{x+8}{x}$—NON ! Ne fais pas ça !\par
+$\text{p. ex. } \dfrac{2x+3}{4x}$—aucune annulation !}
+
+\soustitre{Simplifier les expressions rationnelles}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} Simplifie chaque expression et détermine toute restriction
+sur la variable.
+
+\textbf{Note :} factorise lorsque possible, puis énonce les restrictions avant
+d'annuler les facteurs.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $\dfrac{3x^2}{yx}$\par \rouge{$= \dfrac{3x}{y}$ ; $y \neq 0$, $x \neq 0$} & b) $\dfrac{x-3}{x^2+3x-18}$\par \rouge{$= \dfrac{\cancel{x-3}}{(x+6)\cancel{(x-3)}}$ ;
+$x \neq -6, 3$}\par \rouge{$= \dfrac{1}{x+6}$ ; $x \neq -6, 3$} \\\hline
+c) $\dfrac{x^2+10x+21}{x+3}$\par \rouge{$= \dfrac{(x+7)\cancel{(x+3)}}{\cancel{x+3}}$ ;
+$x \neq -3$}\par \rouge{$= x+7$ ; $x \neq -3$} & d) $\dfrac{x+1}{x^2+3x+2}$\par \rouge{$= \dfrac{\cancel{x+1}}{(x+2)\cancel{(x+1)}}$ ;
+$x \neq -2, -1$}\par \rouge{$= \dfrac{1}{x+2}$} \\\hline
+e) $\dfrac{x^2-9}{x^2+7x+12}$\par \rouge{différence de carrés : $a^2-b^2 = (a-b)(a+b)$}\par \rouge{$= \dfrac{(x-3)\cancel{(x+3)}}{(x+4)\cancel{(x+3)}}$ ;
+$x \neq -4, -3$}\par \rouge{$= \dfrac{x-3}{x+4}$ ; $x \neq -4, -3$} & f) $\dfrac{6x^2-7x-5}{3x^2+x-10}$\par \rouge{Factorise le numérateur : $6x^2-10x+3x-5 = 2x(3x-5)+1(3x-5) = (2x+1)(3x-5)$}\par \rouge{Factorise le dénominateur : $3x^2+6x-5x-10 = 3x(x+2)-5(x+2) = (x+2)(3x-5)$}\par \rouge{$= \dfrac{(2x+1)\cancel{(3x-5)}}{(x+2)\cancel{(3x-5)}}$ ;
+$x \neq -2, \dfrac{5}{3}$}\par \rouge{$= \dfrac{2x+1}{x+2}$ ; $x \neq -2, \dfrac{5}{3}$} \\\hline
+\end{tabular}\end{center}
+
+\soustitre{Multiplier des expressions rationnelles}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.940\linewidth}|}\hline
+\textbf{1.} factorise lorsque possible\par \textbf{2.} annule les facteurs communs\par \textbf{3.} multiplie les numérateurs et les dénominateurs\par \textbf{4.} énonce les restrictions (tout au long du processus) \\\hline
+\end{tabular}\end{center}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $\dfrac{4x^2}{3x} \cdot \dfrac{12x^3}{2x}$\par \rouge{$x \neq 0$}\par \rouge{$= 8x^3$ ; $x \neq 0$} & b) $\dfrac{4x+24}{x^2+8x} \cdot \dfrac{12x^2}{3x+18}$\par \rouge{$= \dfrac{4(x+6)}{x(x+8)} \cdot \dfrac{12x^2}{3(x+6)}$ ;
+$x \neq 0, -8, -6$}\par \rouge{$= \dfrac{16x}{x+8}$ ; $x \neq 0, -8, -6$} \\\hline
+c) $\dfrac{x+1}{2x} \cdot \dfrac{3x}{x^2+4x+3}$\par \rouge{$x \neq 0$}\par \rouge{$= \dfrac{x+1}{2x} \cdot \dfrac{3x}{(x+1)(x+3)}$ ;
+$x \neq 0, -1, -3$}\par \rouge{$= \dfrac{3}{2(x+3)}$ ; $x \neq 0, -1, -3$} & d) $\dfrac{5x^2-13x+8}{x-7} \cdot \dfrac{1}{5x-8}$\par \rouge{Factorise : $5x^2-13x+8 = 5x^2-8x-5x+8 = x(5x-8)-1(5x-8) = (5x-8)(x-1)$}\par \rouge{$= \dfrac{(5x-8)(x-1)}{x-7} \cdot \dfrac{1}{5x-8}$ ;
+$x \neq 7, \dfrac{8}{5}$}\par \rouge{$= \dfrac{x-1}{x-7}$ ; $x \neq 7, \dfrac{8}{5}$} \\\hline
+\end{tabular}\end{center}
+
+\soustitre{Diviser des expressions rationnelles}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.940\linewidth}|}\hline
+\textbf{1.} renverse la deuxième fraction et change en multiplication\par \textbf{2.} factorise lorsque possible\par \textbf{3.} annule les facteurs communs\par \textbf{4.} multiplie les numérateurs et les dénominateurs\par \textbf{5.} énonce les restrictions (tout au long du processus) \\\hline
+\end{tabular}\end{center}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $\dfrac{10ab^2}{4a} \div \dfrac{15a^2}{12b^2}$\par \rouge{\emph{aucune annulation en croix avant que la deuxième fraction ait été
+renversée}}\par \rouge{$= \dfrac{10ab^2}{4a} \times \dfrac{12b^2}{15a^2}$ ;
+$a \neq 0$, $b \neq 0$}\par \rouge{$= \dfrac{2b^4}{a^2}$ ; $a \neq 0$, $b \neq 0$} & b) $\dfrac{a^2+2a}{3a} \div \dfrac{5a^2+10a}{20a^2}$\par \rouge{$= \dfrac{a^2+2a}{3a} \times \dfrac{20a^2}{5a^2+10a}$ ;
+$a \neq 0$}\par \rouge{$= \dfrac{a(a+2)}{3a} \times \dfrac{20a^2}{5a(a+2)}$ ;
+$a \neq 0, -2$}\par \rouge{$= \dfrac{4a}{3}$ ; $a \neq 0, -2$} \\\hline
+c) $\dfrac{2x^2-8x}{x^2-3x-10} \div \dfrac{4x^2}{x^2-9x+20}$\par \rouge{$= \dfrac{2x^2-8x}{x^2-3x-10} \times \dfrac{x^2-9x+20}{4x^2}$}\par \rouge{$= \dfrac{2x(x-4)}{(x-5)(x+2)} \times \dfrac{(x-5)(x-4)}{4x^2}$ ; $x \neq -2, 0, 4, 5$}\par \rouge{$= \dfrac{(x-4)^2}{2x(x+2)}$ ; $x \neq -2, 0, 4, 5$} & ~ \\\hline
+\end{tabular}\end{center}
+
+\end{document}

@@ -1,0 +1,106 @@
+\documentclass{mmebernatchez}
+\lecon{6.6}\titrelecon{Les applications des fonctions sinusoïdales (partie 2)}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite6/}}
+\begin{document}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} La hauteur, h, en mètres, au-dessus du sol d'un passager
+sur une grande roue après t secondes peut être modélisée par la fonction
+sinus :
+
+$h(t) = 10\sin[3(t-30)]+12$
+
+\Needspace{5\baselineskip}a) Trace la fonction à l'aide de transformations
+
+\begin{center}\imgpaire{12.80cm}{mau6lesson06-gpimage01-blank}{mau6lesson06-gpimage01}\end{center}
+
+\Needspace{5\baselineskip}b) Détermine la hauteur max, la hauteur min, et le temps pour une
+révolution.
+
+\rep{69pt}{$max = 22$ m\par
+$min = 2$ m\par
+$période = 150-30 = 120$ secondes}
+
+\Needspace{5\baselineskip}c) Représente la fonction à l'aide de l'équation d'une fonction cosinus
+
+\rep{77pt}{$a = 10$, $k = 3$, $c = 12$\par
+$d_{cos} = d_{sin}+\dfrac{90}{|k|} = 30+\dfrac{90}{3} = 60$\par
+$h(t) = 10\cos[3(t-60)]+12$}
+
+\Needspace{5\baselineskip}d) Quelle est la hauteur du passager après 35 secondes? Utilise les
+deux équations pour vérifier ta réponse.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\rouge{$h(35) = 10\cos[3(35-60)]+12$}\par \rouge{$h(35) = 10\cos[-75]+12$}\par \rouge{$h(35) = 14.6$ m} & \rouge{$h(35) = 10\sin[3(35-30)]+12$}\par \rouge{$h(35) = 10\sin[15]+12$}\par \rouge{$h(35) = 14.6$ m} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} Les gratte-ciel oscillent en conditions de vents forts.
+Dans un cas, à $t=2$ secondes, le dernier étage d'un immeuble a
+oscillé de 30 cm vers la gauche (-30 cm) et à $t=12$ secondes, le
+dernier étage a oscillé de 30 cm vers la droite (+30 cm) par rapport à
+sa position de départ.
+
+\Needspace{5\baselineskip}a) Quelle est l'équation d'une fonction cosinus qui décrit le mouvement
+de l'immeuble en fonction du temps?
+
+\rep{128pt}{$a = \dfrac{30-(-30)}{2} = 30$\par
+$k = \dfrac{360}{période} = \dfrac{360}{20} = 18$\par
+$c = 30-30 = 0$\par
+$d_{cos} = 12$\par
+$y = 30\cos[18(t-12)]$}
+
+\Needspace{5\baselineskip}b) Quelle est l'équation d'une fonction sinus qui décrit le mouvement de
+l'immeuble en fonction du temps?
+
+\rep{56pt}{$d_{sin} = d_{cos}-\dfrac{90}{|k|} = 12-\dfrac{90}{18} = 7$\par
+$y = 30\sin[18(t-7)]$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} La hauteur de la marée un jour donné à « t » heures après
+minuit est modélisée par :
+
+$h(t) = 5\sin[30(t-5)]+7$
+
+\begin{center}\includegraphics[width=12.80cm]{mau6lesson06-gpimage02}\end{center}
+
+\Needspace{5\baselineskip}a) Trouve les valeurs max et min de la hauteur de la profondeur de l'eau.
+
+\rep{48pt}{$max = c+|a| = 7+5 = 12$\par
+$min = c-|a| = 7-5 = 2$}
+
+\Needspace{5\baselineskip}b) À quelle heure est la marée haute? À quelle heure est la marée basse?
+
+\rep{315pt}{Note : $période = \dfrac{360}{k} = \dfrac{360}{30} = 12$; il y a
+donc 2 cycles dans une période de 24 heures.\par
+La première ligne médiane croissante est à $t=5$. Un max se
+produira $\dfrac{90}{k}$ à droite de la ligne médiane croissante.
+Donc, il y a un max à $5+\dfrac{90}{30} = 8$. Il y aura une autre
+marée haute dans 12 heures (puisque c'est la période de la fonction).\par
+\textbf{Marée haute = 8h ET 20h}\par
+La première ligne médiane croissante est à $t=5$. Un min se
+produira $\dfrac{90}{k}$ à gauche de la ligne médiane croissante.
+Donc, il y a un min à $5-\dfrac{90}{30} = 2$. Il y aura une autre
+marée basse dans 12 heures (puisque c'est la période de la fonction).\par
+\textbf{Marée basse = 2h ET 14h}}
+
+\Needspace{5\baselineskip}c) Quelle est la profondeur de l'eau à 9h?
+
+\rep{69pt}{$h(9) = 5\sin[30(9-5)]+7$\par
+$h(9) = 5\sin[120]+7$\par
+$h(9) = 11.3$ m}
+
+\Needspace{5\baselineskip}\etiq{Exemple 4a :} Une éolienne a une hauteur de 55m du sol jusqu'au centre
+de l'éolienne. Trace un cycle du déplacement vertical d'une pale de 10m
+tournant dans le sens antihoraire. Suppose que la pale commence pointant
+droit vers le bas.
+
+\begin{center}\imgpaire{12.80cm}{mau6lesson06-gpimage03-blank}{mau6lesson06-gpimage03}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 4b :} Modélise la hauteur du passager au-dessus du sol en
+fonction de l'angle à l'aide d'une fonction sinus et cosinus transformée.
+
+\rep{128pt}{$a = \dfrac{65-45}{2} = 10$\par
+$k = \dfrac{360}{360} = 1$\par
+$c = 65-10 = 55$\par
+$d_{cos} = 180$, $d_{sin} = 90$\par
+$h = 10\cos(x-180)+55$ ET $y = 10\sin(x-90)+55$}
+
+\end{document}

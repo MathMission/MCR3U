@@ -1,0 +1,159 @@
+\documentclass{mmebernatchez}
+\lecon{Révision}\titrelecon{Unité 7 — les fonctions discrètes}\typedoc{Révision d'examen}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/examen/}}
+\begin{document}
+
+\Needspace{5\baselineskip}\num{1)} Trouve la formule du terme général $t_n$, puis utilise-la
+pour calculer $t_{12}$ pour chacune des suites suivantes :
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $9, 15, 21, \ldots$\par \rouge{$a=9,\ d=6$ $\quad$ $t_n = 9+(n-1)(6)$}\par \rouge{$t_{12} = 9+(12-1)(6) = 75$} & b) $-1, 2, -4, 8, \ldots$\par \rouge{$a=-1,\ r=-2$ $\quad$ $t_n = -1(-2)^{n-1}$}\par \rouge{$t_{12} = -1(-2)^{12-1} = 2048$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{2)} Détermine le terme général de chacune de ces suites. Sont-elles
+arithmétiques, géométriques ou ni l'une ni l'autre?
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $1, 4, 7, 10, 13$\par \rouge{Arithmétique. $a=1,\ d=3$ $\quad$ $t_n = 1+(n-1)(3)$} & b) $2187, 729, 243, 81, 27$\par \rouge{Géométrique. $a=2187,\ r=\dfrac{1}{3}$ $\quad$
+$t_n = 2187\left(\dfrac{1}{3}\right)^{n-1}$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{3)} Pour celles des suites de la question 2 qui sont arithmétiques ou
+géométriques :
+
+\Needspace{5\baselineskip}i) détermine la valeur du 10e terme, $t_{10}$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\rouge{a) $t_{10} = 1+(10-1)(3) = 28$} & \rouge{b) $t_{10} = 2187\left(\dfrac{1}{3}\right)^{10-1} = \dfrac{1}{9}$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}ii) détermine la somme de la série jusqu'au 12e terme, $S_{12}$.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\rouge{a) $S_{12} = \dfrac{12}{2}\left[2(1)+(12-1)(3)\right] = 6(35) = 210$} & \rouge{b) $S_{12} = \dfrac{2187\left[\left(\tfrac{1}{3}\right)^{12} -1\right]}{\tfrac{1}{3}-1} = \dfrac{265\,720}{81}$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{4)} Dans une série arithmétique de 50 termes, le 17e terme est 53 et
+le 28e terme est 86. Détermine a, d et $S_{50}$.
+
+\rep{77pt}{$t_{17}=53 \implies a+16d=53$ $\quad$ $t_{28}=86 \implies a+27d=86$\par
+En soustrayant : $11d=33 \implies d=3$, et $a+16(3)=53 \implies a=5$\par
+$S_{50} = \dfrac{50}{2}\left[2(5)+(50-1)(3)\right] = 25(157) = 3925$}
+
+\Needspace{5\baselineskip}\num{5)} Dans une série arithmétique, le 12e terme est 15 et la somme des
+15 premiers termes est 105. Détermine la somme des trois premiers termes
+de la série.
+
+\rep{111pt}{$t_{12}=15 \implies a+11d=15$ $\quad$ $S_{15}=105 \implies \dfrac{15}{2}\left[2a+14d\right]=105 \implies a+7d=7$\par
+En soustrayant : $4d=8 \implies d=2$, et $a+7(2)=7 \implies a=-7$\par
+$S_3 = \dfrac{3}{2}\left[2(-7)+(3-1)(2)\right] = -15$}
+
+\Needspace{5\baselineskip}\num{6)} Le cinquième terme d'une série géométrique est 405 et le sixième
+terme est 1215. Trouve la somme des neuf premiers termes.
+
+\rep{94pt}{$t_5=405=ar^4$ $\quad$ $t_6=1215=ar^5$ $\quad$
+$\dfrac{t_6}{t_5} = r = \dfrac{1215}{405} = 3$\par
+$a = \dfrac{405}{3^4} = 5$\par
+$S_9 = \dfrac{5\left[(3)^9-1\right]}{3-1} = 49\,205$}
+
+\Needspace{5\baselineskip}\num{7)} Trouve la somme de chacune des séries suivantes :
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $251 + 243 + 235 + \ldots -205$\par \rouge{$a=251,\ d=-8$ $\quad$ $-205=251+(n-1)(-8) \implies n=58$}\par \rouge{$S_{58} = \dfrac{58}{2}(251-205) = 1334$} & b) $-4 - 12 - 36 - \ldots -8748$\par \rouge{$a=-4,\ r=3$ $\quad$ $-8748=-4(3)^{n-1} \implies 2187=3^{n-1} \implies n=8$}\par \rouge{$S_8 = \dfrac{-4\left[3^8-1\right]}{3-1} = -13\,120$} \\\hline
+c) $21 + 23 + 25 + \ldots + 43$\par \rouge{$a=21,\ d=2$ $\quad$ $43=21+(n-1)(2) \implies n=12$}\par \rouge{$S_{12} = \dfrac{12}{2}(21+43) = 384$} & d) $1280 - 640 + 320 - \ldots + 5$\par \rouge{$a=1280,\ r=-\dfrac{1}{2}$ $\quad$ $5=1280 \left(-\dfrac{1}{2}\right)^{n-1} \implies n=9$}\par \rouge{$S_9 = \dfrac{1280\left[\left(-\tfrac{1}{2}\right)^9-1 \right]}{-\tfrac{1}{2}-1} = 855$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{8)} Écris les 4 premiers termes de chacune des suites suivantes :
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $t_1 = -6;\ \ t_n = t_{n-1}+5$\par \rouge{$t_2=-6+5=-1,\ t_3=-1+5=4,\ t_4=4+5=9$}\par \rouge{$-6, -1, 4, 9$} & b) $t_1 = -2;\ \ t_2 = -1;\ \ t_n = t_{n-1} \times t_{n-2}$\par \rouge{$t_3=(-1)(-2)=2,\ t_4=(2)(-1)=-2$}\par \rouge{$-2, -1, 2, -2$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{9)} Détermine la formule de récurrence de chacune de ces suites.
+Sont-elles arithmétiques, géométriques ou ni l'une ni l'autre?
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $1, 1, 2, 3, 5, 8, \ldots$\par \rouge{$t_n = t_{n-1}+t_{n-2}$; ni l'une ni l'autre (les différences
+et les rapports entre termes consécutifs ne sont pas constants)} & b) $3, 8, 13, 18, 23, 28, 33, 38$\par \rouge{$t_n = t_{n-1}+5$; arithmétique ($d=5$)} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{10)} Dans une suite arithmétique, le 3e terme est 25 et le 9e terme
+est 43. Combien de termes sont inférieurs à 100?
+
+\rep{90pt}{$t_3=25 \implies a+2d=25$ $\quad$ $t_9=43 \implies a+8d=43$\par
+En soustrayant : $6d=18 \implies d=3$, et $a+2(3)=25 \implies a=19$\par
+$t_n = 19+(n-1)(3) < 100 \implies (n-1)(3) < 81 \implies n < 28$\par
+Donc 27 termes sont inférieurs à 100.}
+
+\Needspace{5\baselineskip}\num{11)} La somme des 6 premiers termes est 297 et la somme des 8
+premiers termes est 500. Détermine le 5e terme si la suite est
+arithmétique.
+
+\rep{86pt}{$S_6=297 \implies 3(2a+5d)=297 \implies 2a+5d=99$ $\quad$
+$S_8=500 \implies 4(2a+7d)=500 \implies 2a+7d=125$\par
+En soustrayant : $2d=26 \implies d=13$, et $2a+5(13)=99 \implies a=17$\par
+$t_5 = 17+(5-1)(13) = 69$}
+
+\Needspace{5\baselineskip}\num{12)} Pour $(1-x)^{11}$ : utilise la rangée 11 du triangle de
+Pascal.
+
+\Needspace{5\baselineskip}a) trouve $t_3$
+
+\rep{27pt}{$t_3 = \dbinom{11}{2}(1)^9(-x)^2 = 55x^2$}
+
+\Needspace{5\baselineskip}b) combien y a-t-il de termes dans le développement?
+
+\rep{27pt}{12 (un de plus que l'exposant, 11)}
+
+\Needspace{5\baselineskip}c) explique d'où proviennent les coefficients numériques du
+développement
+
+\rep{27pt}{La rangée 11 du triangle de Pascal.}
+
+\Needspace{5\baselineskip}\num{13)} Développe $(x^2-2y)^4$ à l'aide du théorème du binôme;
+tire les coefficients de la rangée 4 du triangle de Pascal
+
+\rep{48pt}{$= 1(x^2)^4(-2y)^0+4(x^2)^3(-2y)^1+6(x^2)^2(-2y)^2+4(x^2)^1(-2y)^3 +1(x^2)^0(-2y)^4$\par
+$= x^8-8x^6y+24x^4y^2-32x^2y^3+16y^4$}
+
+\Needspace{5\baselineskip}\num{14)} Développe $(4x+2x^3)^3$ à l'aide du théorème du binôme.
+
+\rep{48pt}{$= 1(4x)^3(2x^3)^0+3(4x)^2(2x^3)^1+3(4x)^1(2x^3)^2+1(4x)^0(2x^3)^3$\par
+$= 64x^3+96x^5+48x^7+8x^9$}
+
+\soustitre{Corrigé}
+
+1) a) $t_n = 9+(n-1)(6)$, $t_{12}=75$ b)
+$t_n = -1(-2)^{n-1}$, $t_{12}=2048$
+
+2) a) arithmétique; $t_n = 1+(n-1)(3)$ b) géométrique;
+$t_n = 2187\left(\dfrac{1}{3}\right)^{n-1}$
+
+3) i) a) 28 b) $\dfrac{1}{9}$ ii) a) 210 b)
+$\dfrac{265\,720}{81}$
+
+4) $a=5,\ d=3,\ S_{50}=3925$
+
+5) $S_3=-15$
+
+6) $S_9=49\,205$
+
+7) a) $S_{58}=1334$ b) $S_8=-13\,120$ c) $S_{12}=384$
+d) $S_9=855$
+
+8) a) -6, -1, 4, 9 b) -2, -1, 2, -2
+
+9) a) $t_n = t_{n-1}+t_{n-2}$; ni l'une ni l'autre b)
+$t_n = t_{n-1}+5$; arithmétique
+
+10) 27 termes
+
+11) $t_5=69$
+
+12) a) $55x^2$ b) 12 c) la rangée 11 du triangle de Pascal
+
+13) $x^8-8x^6y+24x^4y^2-32x^2y^3+16y^4$
+
+14) $64x^3+96x^5+48x^7+8x^9$
+
+\end{document}

@@ -1,0 +1,113 @@
+\documentclass{mmebernatchez}
+\lecon{1.7}\titrelecon{Les systèmes linéaires-quadratiques}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite1/}}
+\begin{document}
+
+\partie{1}{Fais-le maintenant}
+
+\Needspace{5\baselineskip}Résous le système linéaire suivant à l’aide de la méthode de
+substitution :
+
+$y = 3x + 7$
+
+$y = 2x - 5$
+
+\rep{86pt}{Égale les deux expressions pour $y$ : $3x+7 = 2x-5$, donc
+$3x-2x = -5-7$, ce qui donne $x=-12$.\par
+Substitue $x=-12$ dans l’une des équations originales :
+$y = 3(-12)+7 = -29$.\par
+Le point d’intersection est $(-12,-29)$.}
+
+\textbf{Rappel :} résoudre un système linéaire signifie trouver le point
+d’intersection (PI).
+
+\textbf{Méthode de substitution :} résoudre un système linéaire en
+substituant une variable d’une équation dans l’autre équation.
+
+\partie{2}{Solutions possibles pour un système linéaire-quadratique}
+
+\begin{center}\includegraphics[width=16.50cm]{mau1lesson07-gpimage01-fr}\end{center}
+
+\textbf{Sécante :} une droite qui croise une courbe en deux points distincts
+(discriminant $>0$).
+
+\textbf{Droite tangente :} une droite qui touche une courbe en un seul point
+et qui a la pente de la courbe en ce point (discriminant $=0$).
+
+\soustitre{Étapes pour résoudre un système linéaire-quadratique}
+
+\textbf{1.} Égaler les équations entre elles (droite = parabole)
+
+\textbf{2.} Réarranger pour égaler l’équation à zéro
+
+\textbf{3.} Résoudre pour $x$ par factorisation ou à l’aide de la
+formule quadratique (la solution indique pour quelle valeur de $x$
+les fonctions ont la même valeur de $y$)
+
+\textbf{4.} Substituer cette valeur de $x$ dans l’une des fonctions
+originales pour résoudre pour $y$.
+
+\partie{3}{Résoudre des systèmes linéaires-quadratiques}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :}
+
+\Needspace{5\baselineskip}a) Combien de points d’intersection y a-t-il pour le système
+d’équations suivant ?
+
+$f(x) = \dfrac{1}{2}x^2+2x-8$ ~ ~ ~
+$g(x) = 4x-10$
+
+\rep{157pt}{Pose $f(x)=g(x)$ : $\dfrac{1}{2}x^2+2x-8 = 4x-10$
+(égaler les deux fonctions)\par
+$\dfrac{1}{2}x^2+2x-4x-8+10=0$ (égaler à zéro)\par
+$\dfrac{1}{2}x^2-2x+2=0$ ~ ~ ~
+$\dfrac{1}{2}(x^2-4x+4)=0$ (facteur commun)\par
+$x^2-4x+4=0$\par
+$b^2-4ac = (-4)^2-4(1)(4) = 0$ (vérifier le discriminant)\par
+Puisque le discriminant est 0, il y a \textbf{1 solution}.}
+
+\Needspace{5\baselineskip}b) Résous le système linéaire-quadratique (donne des réponses exactes)
+
+\rep{86pt}{$x^2-4x+4=0$ est un trinôme carré parfait : $(x-2)^2=0$,
+donc $x=2$.\par
+Substitue $x=2$ dans l’une des équations originales (la linéaire
+est habituellement plus simple) : $g(2) = 4(2)-10 = -2$.\par
+Le PI est $(2,-2)$.}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} résous le système linéaire-quadratique suivant
+
+$y = 3x^2+21x-5$
+
+$y = 10x-1$
+
+\rep{153pt}{$3x^2+21x-5 = 10x-1$\par
+$3x^2+11x-4=0$\par
+Factorise : $(x+4)(3x-1)=0$, donc $x_1=-4$ ou
+$x_2=\dfrac{1}{3}$.\par
+PI \#1 : $y = 10(-4)-1 = -41$, ce qui donne $(-4,-41)$.\par
+PI \#2 : $y = 10\left(\dfrac{1}{3}\right)-1 = \dfrac{10}{3}-\dfrac{3}{3} = \dfrac{7}{3}$, ce qui donne $\left(\dfrac{1}{3},\dfrac{7}{3}\right)$.}
+
+\partie{4}{Application}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} si une droite de pente 4 a un seul point d’intersection
+avec la fonction quadratique $y = \dfrac{1}{2}x^2+2x-8$, quelle est
+l’ordonnée à l’origine de la droite ? Écris l’équation de la droite sous
+la forme pente-ordonnée à l’origine.
+
+\rep{157pt}{Soit la droite $y=4x+k$. Égale-la à la quadratique :
+$4x+k = \dfrac{1}{2}x^2+2x-8$\par
+$0 = \dfrac{1}{2}x^2-2x-8-k$, donc $a=\dfrac{1}{2}$,
+$b=-2$, $c=-8-k$.\par
+Pour un seul point d’intersection, le discriminant doit être égal à
+zéro : $b^2-4ac=0$\par
+$(-2)^2-4\left(\dfrac{1}{2}\right)(-8-k)=0$\par
+$4-2(-8-k)=0 \Rightarrow 4+16+2k=0 \Rightarrow 2k=-20 \Rightarrow k=-10$\par
+L’équation de la droite doit être $y=4x-10$.}
+
+\textbf{Rappel :} l’équation d’une droite est $y=mx+k$, où $k$ est
+l’ordonnée à l’origine et $m$ est la pente.
+
+\textbf{Rappel :} pour qu’un système linéaire-quadratique ait 1 solution, le
+discriminant doit être égal à zéro.
+
+\end{document}

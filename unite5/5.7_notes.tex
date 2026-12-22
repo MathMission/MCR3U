@@ -1,0 +1,130 @@
+\documentclass{mmebernatchez}
+\lecon{5.7}\titrelecon{Les identités trigonométriques}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite5/}}
+\begin{document}
+
+\blanc{5.0em}{Identité :} Une équation mathématique qui est vraie pour TOUTES
+les valeurs des variables données.
+
+\partie{1}{Prouver les identités de Pythagore et de quotient}
+
+Pour cette partie, tu devras te rappeler que les rapports
+trigonométriques peuvent s'écrire en fonction de $x$ et $y$
+
+\begin{center}\includegraphics[width=9.26cm]{mau5lesson07-gpimage01}\end{center}
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Prouve l'identité de quotient
+$\tan\theta = \dfrac{\sin\theta}{\cos\theta}$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+MG\par \rouge{$= \tan\theta$}\par \rouge{$= \dfrac{y}{x}$} & MD\par \rouge{$= \dfrac{\sin\theta}{\cos\theta}$}\par \rouge{$= \dfrac{(y/r)}{(x/r)}$}\par \rouge{$= \left(\dfrac{y}{r}\right)\left(\dfrac{r}{x}\right)$}\par \rouge{$= \dfrac{y}{x}$} \\\hline
+\end{tabular}\end{center}
+
+\blanc{3.5em}{MG = MD}
+
+\Needspace{5\baselineskip}\etiq{Exemple 2 :} Prouve l'identité de Pythagore
+$\sin^2\theta + \cos^2\theta = 1$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+MG\par \rouge{$= \sin^2\theta + \cos^2\theta$}\par \rouge{$= \left(\dfrac{y}{r}\right)^2 + \left(\dfrac{x}{r}\right)^2$}\par \rouge{$= \dfrac{y^2}{r^2} + \dfrac{x^2}{r^2}$}\par \rouge{$= \dfrac{y^2+x^2}{r^2}$}\par \rouge{$= \dfrac{r^2}{r^2}$}\par \rouge{$= 1$} & MD\par \rouge{$= 1$} \\\hline
+\end{tabular}\end{center}
+
+\blanc{3.5em}{MG = MD}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.320\linewidth}|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.310\linewidth}|}\hline
+\rowcolor{papier}\textbf{\Needspace{12\baselineskip}
+Identités trigonométriques fondamentales} & \rule{0pt}{14pt} & \rule{0pt}{14pt} \\\hline
+Identités inverses & Identités de quotient & Identités de Pythagore \\\hline
+$\csc\theta = \dfrac{1}{\sin\theta}$\par $\sec\theta = \dfrac{1}{\cos\theta}$\par $\cot\theta = \dfrac{1}{\tan\theta}$ & $\dfrac{\sin\theta}{\cos\theta} = \tan\theta$\par $\dfrac{\cos\theta}{\sin\theta} = \cot\theta$ & $\sin^2\theta + \cos^2\theta = 1$ \\\hline
+\end{tabular}\end{center}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.320\linewidth}|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.310\linewidth}|}\hline
+\rowcolor{papier}\textbf{\Needspace{12\baselineskip}
+Trucs et astuces} & \rule{0pt}{14pt} & \rule{0pt}{14pt} \\\hline
+Identités inverses & Identités de quotient & Identités de Pythagore \\\hline
+Mets les deux côtés au carré\par $\csc^2\theta = \dfrac{1}{\sin^2\theta}$\par $\sec^2\theta = \dfrac{1}{\cos^2\theta}$\par $\cot^2\theta = \dfrac{1}{\tan^2\theta}$ & Mets les deux côtés au carré\par $\dfrac{\sin^2\theta}{\cos^2\theta} = \tan^2\theta$\par $\dfrac{\cos^2\theta}{\sin^2\theta} = \cot^2\theta$ & Réarrange l'identité\par $\sin^2\theta = 1 - \cos^2\theta$\par $\cos^2\theta = 1 - \sin^2\theta$ \\\hline
+\end{tabular}\end{center}
+
+\textbf{Conseils généraux pour prouver des identités :}
+
+i) Essaie de tout exprimer en fonction de $\sin\theta$ ou
+$\cos\theta$
+
+ii) Si tu as deux fractions qui s'additionnent ou se soustraient,
+trouve un dénominateur commun et combine les fractions
+
+iii) Utilise la différence de carrés $\rightarrow$
+$1-\sin^2\theta = (1-\sin\theta)(1+\sin\theta)$
+
+iv) Utilise la règle de la puissance $\rightarrow$ $\sin^6\theta = (\sin^2\theta)^3$
+
+Nous utiliserons les identités précédentes pour nous aider à prouver
+des identités plus complexes dans les exemples suivants.
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :} Prouve chacune des identités suivantes
+
+\Needspace{5\baselineskip}a) $\dfrac{\cos\theta\tan\theta}{\sin\theta} = 1$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+MG\par \rouge{$= \dfrac{\cos\theta\tan\theta}{\sin\theta}$}\par \rouge{$= \dfrac{\cos\theta\left(\dfrac{\sin\theta}{\cos\theta}\right)}{\sin\theta}$}\par \rouge{$= \dfrac{\sin\theta}{\sin\theta}$}\par \rouge{$= 1$} & MD\par \rouge{$= 1$} \\\hline
+\end{tabular}\end{center}
+
+\blanc{3.5em}{MG = MD}
+
+\Needspace{5\baselineskip}b) $\tan^2\theta + 1 = \sec^2\theta$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+MG\par \rouge{$= \tan^2\theta + 1$}\par \rouge{$= \dfrac{\sin^2\theta}{\cos^2\theta} + \dfrac{\cos^2\theta}{\cos^2\theta}$}\par \rouge{$= \dfrac{\sin^2\theta+\cos^2\theta}{\cos^2\theta}$}\par \rouge{$= \dfrac{1}{\cos^2\theta}$} & MD\par \rouge{$= \sec^2\theta$}\par \rouge{$= \dfrac{1}{\cos^2\theta}$} \\\hline
+\end{tabular}\end{center}
+
+\blanc{3.5em}{MG = MD}
+
+\Needspace{5\baselineskip}c) $\cos^2 x = (1-\sin x)(1+\sin x)$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+MG\par \rouge{$= \cos^2 x$} & MD\par \rouge{$= (1-\sin x)(1+\sin x)$}\par \rouge{$= 1-\sin^2 x$}\par \rouge{$= \cos^2 x$} \\\hline
+\end{tabular}\end{center}
+
+\blanc{3.5em}{MG = MD}
+
+\Needspace{5\baselineskip}d) $\dfrac{\sin^2 x}{1-\cos x} = 1+\cos x$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+MG\par \rouge{$= \dfrac{\sin^2 x}{1-\cos x}$}\par \rouge{$= \dfrac{1-\cos^2 x}{1-\cos x}$}\par \rouge{$= \dfrac{(1-\cos x)(1+\cos x)}{1-\cos x}$}\par \rouge{$= 1+\cos x$} & MD\par \rouge{$= 1+\cos x$} \\\hline
+\end{tabular}\end{center}
+
+\blanc{3.5em}{MG = MD}
+
+\Needspace{5\baselineskip}e) $\sin\theta\sec\theta\cot\theta = 1$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+MG\par \rouge{$= \sin\theta\sec\theta\cot\theta$}\par \rouge{$= \sin\theta\left(\dfrac{1}{\cos\theta}\right)\left(\dfrac{\cos\theta}{\sin\theta}\right)$}\par \rouge{$= \dfrac{\sin\theta\cos\theta}{\sin\theta\cos\theta}$}\par \rouge{$= 1$} & MD\par \rouge{$= 1$} \\\hline
+\end{tabular}\end{center}
+
+\blanc{3.5em}{MG = MD}
+
+\Needspace{5\baselineskip}f) $\dfrac{1}{1-\sin x} - \dfrac{1}{1+\sin x} = \dfrac{2\tan x}{\cos x}$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+MG\par \rouge{$= \dfrac{1}{1-\sin x} - \dfrac{1}{1+\sin x}$}\par \rouge{$= \dfrac{(1+\sin x)-(1-\sin x)}{(1+\sin x)(1-\sin x)}$}\par \rouge{$= \dfrac{1+\sin x-1+\sin x}{1-\sin^2 x}$}\par \rouge{$= \dfrac{2\sin x}{\cos^2 x}$} & MD\par \rouge{$= \dfrac{2\tan x}{\cos x}$}\par \rouge{$= \dfrac{2\left(\dfrac{\sin x}{\cos x}\right)}{\cos x}$}\par \rouge{$= \dfrac{2\sin x}{\cos x}\cdot\dfrac{1}{\cos x}$}\par \rouge{$= \dfrac{2\sin x}{\cos^2 x}$} \\\hline
+\end{tabular}\end{center}
+
+\blanc{3.5em}{MG = MD}
+
+\Needspace{5\baselineskip}g) $(\sin x+\cos x)^2 + (\sin x-\cos x)^2 = 2$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+MG\par \rouge{$= (\sin x+\cos x)^2 + (\sin x-\cos x)^2$}\par \rouge{$= \sin^2 x+2\sin x\cos x+\cos^2 x+\sin^2 x-2\sin x\cos x+\cos^2 x$}\par \rouge{$= 2\sin^2 x+2\cos^2 x$}\par \rouge{$= 2(\sin^2 x+\cos^2 x)$}\par \rouge{$= 2(1)$}\par \rouge{$= 2$} & MD\par \rouge{$= 2$} \\\hline
+\end{tabular}\end{center}
+
+\blanc{3.5em}{MG = MD}
+
+\Needspace{5\baselineskip}h) $\tan x + \dfrac{\cos x}{1+\sin x} = \sec x$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+MG\par \rouge{$= \dfrac{(1+\sin x)\sin x}{(1+\sin x)\cos x} + \dfrac{\cos x(\cos x)}{(1+\sin x)(\cos x)}$}\par \rouge{$= \dfrac{\sin x(1+\sin x)+\cos x(\cos x)}{(1+\sin x)(\cos x)}$}\par \rouge{$= \dfrac{\sin x+\sin^2 x+\cos^2 x}{(1+\sin x)(\cos x)}$}\par \rouge{$= \dfrac{\sin x+1}{(1+\sin x)(\cos x)}$}\par \rouge{$= \dfrac{1}{\cos x}$} & MD\par \rouge{$= \sec x$}\par \rouge{$= \dfrac{1}{\cos x}$} \\\hline
+\end{tabular}\end{center}
+
+\blanc{3.5em}{MG = MD}
+
+\end{document}

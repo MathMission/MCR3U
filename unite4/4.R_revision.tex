@@ -1,0 +1,215 @@
+\documentclass{mmebernatchez}
+\lecon{4.R}\titrelecon{Les fonctions exponentielles}\typedoc{Révision}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite4/}}
+\begin{document}
+
+Cette révision couvre toute l'Unité 4 : Fonctions exponentielles, et vise
+à préparer le test de l'unité.
+
+\soustitre{Section 1 : Croissance et décroissance exponentielles}
+
+\Needspace{5\baselineskip}\num{1)} La population d'un groupe de baleines franches australes a
+récemment doublé sur une période de 9 ans. Elles ont une population
+actuelle de 38 individus. Quelle pourrait être la population après 25
+années supplémentaires ?
+
+\rep{56pt}{$y = 38(2)^{\frac{25}{9}}$\par
+$y = 260,6$ ; la population sera d'environ 261 baleines}
+
+\Needspace{5\baselineskip}\num{2)} Une culture de bactéries double toutes les 15 minutes. Il y avait
+20 individus au départ.
+
+\Needspace{5\baselineskip}\textbf{a)} Combien de bactéries seront présentes après 2 heures ?
+
+\rep{56pt}{$y = 20(2)^{\frac{120}{15}} = 20(2)^8$\par
+$y = 5120$ ; il y aura 5120 bactéries}
+
+\Needspace{5\baselineskip}\textbf{b)} Combien de temps faudra-t-il pour atteindre une population de
+163 840 ?
+
+\rep{90pt}{$163\,840 = 20(2)^x \Rightarrow 8192 = 2^x \Rightarrow x = \dfrac{\log 8192}{\log 2} = 13$\par
+$13 = \dfrac{t}{15} \Rightarrow t = 195$ ; cela prendra 195 minutes}
+
+\Needspace{5\baselineskip}\num{3)} Un programme de perte de poids vise à ce que ses clients perdent
+5 \% de leur poids chaque semaine. Si Hélène pèse actuellement 280 livres,
+à quoi peut-elle s'attendre à peser à la fin du programme de 12 semaines ?
+
+\rep{56pt}{$y = 280(0,95)^{12}$\par
+$y = 151,3$ ; Hélène peut s'attendre à peser 151,3 lb}
+
+\Needspace{5\baselineskip}\num{4)} La population d'une ville en développement augmente de 8 \% par
+année. En 2005, 125 000 personnes vivaient dans la ville.
+
+\Needspace{5\baselineskip}\textbf{a)} Quelle population est prévue en 2020 ?
+
+\rep{56pt}{$y = 125\,000(1,08)^{15}$\par
+$y = 396\,521,1$ ; la population prévue est d'environ 396 521}
+
+\Needspace{5\baselineskip}\textbf{b)} En quelle année la population devrait-elle atteindre un demi-
+million ?
+
+\rep{82pt}{$500\,000 = 125\,000(1,08)^x \Rightarrow 4 = 1,08^x \Rightarrow x = \dfrac{\log 4}{\log 1,08} = 18,0$\par
+la population atteindra un demi-million vers l'année 2005 + 18 = 2023}
+
+\Needspace{5\baselineskip}\num{5)} La demi-vie du carbone-14 est d'environ 6000 ans. Un fossile de
+carbone-14 pesait 100 grammes. Combien pèserait-il après 18 000 ans ?
+
+\rep{82pt}{$y = 100\left(\dfrac{1}{2}\right)^{\frac{18000}{6000}} = 100\left(\dfrac{1}{2}\right)^3$\par
+$y = 12,5$ ; il pèsera 12,5 grammes}
+
+\Needspace{5\baselineskip}\num{6)} Un isotope radioactif se désintègre rapidement avec une demi-vie
+de 4 minutes. Pour un test de 12 minutes, les techniciens ont besoin
+qu'il reste au moins 6 grammes de l'isotope à la fin du test. Avec
+combien doivent-ils commencer ?
+
+\rep{90pt}{$6 = a\left(\dfrac{1}{2}\right)^{\frac{12}{4}} = a\left(\dfrac{1}{2}\right)^3$\par
+$a = \dfrac{6}{\left(\frac{1}{2}\right)^3} = 48$ ; ils doivent
+commencer avec 48 grammes}
+
+\Needspace{5\baselineskip}\num{7)} Une centrale nucléaire a un stock de 100 tonnes de déchets
+radioactifs. Les déchets radioactifs ont une demi-vie de 15 ans. Combien
+de temps faudra-t-il pour qu'il n'en reste qu'une tonne ?
+
+\rep{116pt}{$1 = 100\left(\dfrac{1}{2}\right)^x \Rightarrow 0,01 = \left(\dfrac{1}{2}\right)^x \Rightarrow x = \dfrac{\log 0,01}{\log 0,5} = 6,64$\par
+$6,64 = \dfrac{t}{15} \Rightarrow t = 99,6$ ans ; il faudra près de
+100 ans pour qu'il n'en reste qu'une tonne}
+
+\Needspace{5\baselineskip}\num{8)} Si le Canada arrêtait d'accepter des immigrants, la population
+commencerait à diminuer de 0,5 \% par année. La population actuelle du
+Canada est de 34 482 779. S'il arrêtait d'accepter de nouveaux immigrants
+aujourd'hui, quelle serait la population dans 50 ans ?
+
+\rep{56pt}{$y = 34\,482\,779(0,995)^{50}$\par
+$y = 26\,838\,379,9$ ; dans 50 ans, la population sera d'environ
+26 838 380 personnes}
+
+\Needspace{5\baselineskip}\num{9)} La quantité de lumière du soleil qu'une plongeuse peut voir est
+réduite de moitié tous les 11 mètres de plongée. Quel pourcentage de
+lumière reste-t-il lorsque la plongeuse est à 60 mètres sous la surface ?
+(Indice : à la surface, c'est 100 \% de la lumière)
+
+\rep{56pt}{$y = 100\left(\dfrac{1}{2}\right)^{\frac{60}{11}}$\par
+$y = 2,28$ ; 2,28 \% de la lumière reste à 60 m sous la surface}
+
+\Needspace{5\baselineskip}\num{10)} Le plomb-210 se désintègre très lentement, avec une demi-vie de
+180 ans. Après 1000 ans, combien reste-t-il d'un échantillon de 40 kg ?
+
+\rep{56pt}{$y = 40\left(\dfrac{1}{2}\right)^{\frac{1000}{180}}$\par
+$y = 0,85$ ; environ 0,85 kg reste après 1000 ans}
+
+\soustitre{Section 2 : Intérêt}
+
+\Needspace{5\baselineskip}\num{11)} Une pension augmente chaque année de 6 \%. Si Opa a 24 300 \$
+dans sa pension actuellement, combien sa pension vaudra-t-elle dans
+10 ans ?
+
+\rep{56pt}{$A = P(1+i)^n = 24\,300(1,06)^{10}$\par
+$A = 43\,517,60$ ; sa pension vaudra 43 517,60 \$}
+
+\Needspace{5\baselineskip}\num{12)} Un investisseur investit 1000 \$ dans un fonds commun pendant
+4 ans à un taux de croissance de 2,5 \% par année. Combien vaut le
+placement après 4 ans ?
+
+\rep{48pt}{$A = 1000(1,025)^4$\par
+$A = 1103,81$ ; le placement vaudra 1103,81 \$}
+
+\Needspace{5\baselineskip}\num{13)} Tu as trouvé un placement à la banque qui rapporte 2,4 \% par
+année pendant 10 ans. Combien devrais-tu investir maintenant pour avoir
+2000 \$ après les 10 ans ?
+
+\rep{56pt}{$2000 = P(1,024)^{10} \Rightarrow P = \dfrac{2000}{(1,024)^{10}}$\par
+$P = 1577,72$ ; tu devrais investir 1577,72 \$}
+
+\Needspace{5\baselineskip}\num{14)} Les grands-parents de Jeremiah ont placé 3000 \$ dans un compte
+pour lui à sa naissance. Le placement doit être versé lorsqu'il aura 25
+ans. Le compte rapporte un taux d'intérêt annuel de 8 \%, composé
+semestriellement. Combien y aura-t-il dans le compte au 25e anniversaire
+de Jeremiah ?
+
+\rep{65pt}{$P = 3000$, $i = \dfrac{0,08}{2} = 0,04$,
+$n = 25 \times 2 = 50$\par
+$A = 3000(1,04)^{50} = 21\,320,05$ ; il y aura 21 320,05 \$}
+
+\soustitre{Section 3 : Graphiques et transformations}
+
+\Needspace{12\baselineskip}
+\num{15)} Trace le graphique de ces deux fonctions sur le graphique
+ci-dessous en utilisant les transformations des fonctions parentes.
+Indique si chaque fonction est croissante ou décroissante :
+
+\Needspace{5\baselineskip}a) $y = 2(2)^{-(x-2)} + 3$
+
+\Needspace{5\baselineskip}b) $y = -3\left(\dfrac{1}{2}\right)^{x+1} - 5$
+
+\begin{center}\imgpaire{11.52cm}{mau4review06-gpimage01-blank}{mau4review06-gpimage01-fr}\end{center}
+
+\rep{27pt}{a) décroissante  b) croissante}
+
+\Needspace{12\baselineskip}
+\num{16)} Trace le graphique de la fonction parente $y = 1.5^x$
+et de la fonction transformée $y = -2(1.5)^{x+1} + 4$ sur le
+graphique ci-dessous :
+
+\begin{center}\imgpaire{11.52cm}{mau4review06-gpimage02-blank}{mau4review06-gpimage02}\end{center}
+
+\Needspace{5\baselineskip}\num{17)} Associe les graphiques qui sont identiques :
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+a) $f(x) = 4^{2x}$\par b) $g(x) = 25^x$\par c) $p(x) = 2^{3x}$\par d) $h(x) = 32^x$\par e) $z(x) = 10^x$ & i) $r(x) = 5^{2x}$\par \rouge{b}\par ii) $u(x) = 8^x$\par \rouge{c}\par iii) $b(x) = 2^{5x}$\par \rouge{d}\par iv) $a(x) = 16^x$\par \rouge{a}\par v) aucune correspondance\par \rouge{e} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{18)} Esquisse le graphique en utilisant tes connaissances des
+fonctions exponentielles croissantes et décroissantes.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|}\hline
+a) $f(x) = 5\left(\dfrac{1}{2}\right)^x$\par \imgpaire{3.69cm}{mau4review06-gpimage03-blank}{mau4review06-gpimage03} & b) $h(x) = -5\left(\dfrac{1}{2}\right)^x$\par \imgpaire{3.69cm}{mau4review06-gpimage04-blank}{mau4review06-gpimage04} & c) $g(x) = -3(4)^x$\par \imgpaire{3.69cm}{mau4review06-gpimage05-blank}{mau4review06-gpimage05} & d) $b(x) = 3(4)^x$\par \imgpaire{3.69cm}{mau4review06-gpimage06-blank}{mau4review06-gpimage06} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{19)} Écris une fonction pour le graphique exponentiel montré.
+
+\begin{center}\includegraphics[width=8.78cm]{mau4review06-gpimage07}\end{center}
+
+\rep{65pt}{$a = 3$, $b = \dfrac{1}{2}$\par
+$y = 3\left(\dfrac{1}{2}\right)^x$}
+
+\soustitre{Réponses}
+
+\num{1)} 261 baleines
+
+\num{2)} a) 5120 bactéries  b) 195 minutes
+
+\num{3)} 151,3 lb
+
+\num{4)} a) 396 521  b) 2023
+
+\num{5)} 12,5 grammes
+
+\num{6)} 48 grammes
+
+\num{7)} presque 100 ans
+
+\num{8)} 26 838 380
+
+\num{9)} 2,28 \%
+
+\num{10)} 0,85 kg
+
+\num{11)} 43 517,60 \$
+
+\num{12)} 1103,81 \$
+
+\num{13)} 1577,72 \$
+
+\num{14)} 21 320,05 \$
+
+\num{15)} voir les graphiques ci-dessus
+
+\num{16)} voir les graphiques ci-dessus
+
+\num{17)} a) iv  b) i  c) ii  d) iii  e) v
+
+\num{18)} voir les graphiques ci-dessus
+
+\num{19)} $y = 3\left(\dfrac{1}{2}\right)^x$
+
+\end{document}

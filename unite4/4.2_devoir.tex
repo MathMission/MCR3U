@@ -1,0 +1,141 @@
+\documentclass{mmebernatchez}
+\lecon{4.2}\titrelecon{La décroissance exponentielle}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite4/}}
+\begin{document}
+
+\Needspace{5\baselineskip}\num{1)} Pendant un traitement médical, le nombre de cellules bactériennes
+chez un patient diminue par un facteur de $\dfrac{1}{2}$ chaque
+jour. Un patient a 1 000 000 de cellules bactériennes le lundi, le premier
+jour du traitement.
+
+\Needspace{5\baselineskip}a) Combien de cellules bactériennes resteront le jeudi ?
+
+\rep{86pt}{$A(t) = 1\,000\,000\left(\dfrac{1}{2}\right)^t$\par
+$A(3) = 1\,000\,000\left(\dfrac{1}{2}\right)^3$\par
+$A(3) = 125\,000$}
+
+\Needspace{5\baselineskip}b) Combien de cellules bactériennes resteront le dimanche ?
+
+\rep{56pt}{$A(6) = 1\,000\,000\left(\dfrac{1}{2}\right)^6$\par
+$A(6) = 15\,625$}
+
+\Needspace{5\baselineskip}c) À quel jour le nombre de cellules bactériennes restantes sera-t-il de
+1950 ?
+
+\rep{107pt}{$1950 = 1\,000\,000\left(\dfrac{1}{2}\right)^t$\par
+$0,00195 = \left(\dfrac{1}{2}\right)^t$\par
+$t = \log_{1/2}(0,00195)$\par
+$t \approx 9$ jours (le mercredi de la semaine suivante)}
+
+\Needspace{5\baselineskip}\num{2)} Le tungstène-187 (W-187) est un isotope radioactif ayant une
+demi-vie de 1 jour. Suppose que tu commences avec un échantillon de
+100 mg...
+
+\Needspace{5\baselineskip}a) construis un tableau de valeurs donnant la quantité de tungstène
+restante à la fin de chaque jour pour les 4 prochains jours.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\rowcolor{papier}\textbf{Temps (jours)} & \textbf{Quantité de W-187 restante} \\\hline
+0 & \rouge{100} \\\hline
+1 & \rouge{50} \\\hline
+2 & \rouge{25} \\\hline
+3 & \rouge{12,5} \\\hline
+4 & \rouge{6,25} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}b) Écris une équation de la forme $f(x) = ab^x$ reliant la
+quantité de W-187 restante et le temps.
+
+\rep{35pt}{$f(x) = 100\left(\dfrac{1}{2}\right)^x$}
+
+\Needspace{5\baselineskip}c) Esquisse un graphique de la relation.
+
+\begin{center}\includegraphics[width=9.84cm]{mau4worksheet02-gpimage01-fr}\end{center}
+
+\Needspace{5\baselineskip}d) Combien de W-187 restera-t-il après 1 semaine ?
+
+\rep{35pt}{$f(7) = 100\left(\dfrac{1}{2}\right)^7 = 0,78125$ mg}
+
+\Needspace{5\baselineskip}e) Combien de temps faudra-t-il pour que le W-187 se désintègre jusqu'à
+5 \% de sa quantité initiale ?
+
+\rep{107pt}{$5 = 100\left(\dfrac{1}{2}\right)^x$\par
+$0,05 = \left(\dfrac{1}{2}\right)^x$\par
+$x = \log_{1/2}(0,05)$\par
+$x \approx 4,32$ jours}
+
+\Needspace{5\baselineskip}\num{3)} Shylo est très excitée par sa toute nouvelle voiture ! Bien
+qu'elle ait payé 20 000 \$ pour la voiture, sa valeur de revente se
+dépréciera (diminuera) de 30 \% de sa valeur courante chaque année.
+
+\rep{27pt}{facteur de décroissance de $1 - 0,3 = 0,7$}
+
+\Needspace{5\baselineskip}a) Écris une équation reliant la valeur dépréciée de la voiture,
+$v$, en dollars, au temps, $t$, en années depuis son achat.
+
+\rep{27pt}{$v(t) = 20\,000(0,7)^t$}
+
+\Needspace{5\baselineskip}b) Combien vaudra la voiture de Shylo dans...
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+i) 1 an ?\par \rouge{$v(1) = 20\,000(0,7)^1$}\par \rouge{$= 14\,000$ (14 000 \$)} & ii) 2 ans ?\par \rouge{$v(2) = 20\,000(0,7)^2$}\par \rouge{$= 9800$ (9800 \$)} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}c) Trace le graphique de la fonction de dépréciation.
+
+\begin{center}\includegraphics[width=11.00cm]{mau4worksheet02-gpimage02-fr}\end{center}
+
+\Needspace{5\baselineskip}d) Combien de temps faudra-t-il pour que la voiture de Shylo se
+déprécie jusqu'à 10 \% de son prix d'origine ?
+
+\rep{90pt}{$2000 = 20\,000(0,7)^t$\par
+$0,1 = (0,7)^t$\par
+$t = \log_{0,7}(0,1)$\par
+$t \approx 6,46$ ans}
+
+\Needspace{5\baselineskip}\num{4)} Un isotope d'une substance radioactive a une demi-vie de 23 jours.
+Suppose que tu commences avec un échantillon de 800 mg de ce matériau.
+
+\Needspace{5\baselineskip}a) Trouve une équation qui modélise ces données.
+
+\rep{35pt}{$A(t) = 800\left(\dfrac{1}{2}\right)^{t/23}$}
+
+\Needspace{5\baselineskip}b) Utilise l'équation pour déterminer la quantité de substance restante
+après 100 jours.
+
+\rep{35pt}{$A(100) = 800\left(\dfrac{1}{2}\right)^{100/23} \approx 39,29$ mg}
+
+\soustitre{Réponses}
+
+\num{1)} a) 125 000 b) 15 625 c) le mercredi suivant
+
+\num{2)} a)
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\rowcolor{papier}\textbf{Temps (jours)} & \textbf{Quantité de W-187 restante (mg)} \\\hline
+0 & 100 \\\hline
+1 & 50 \\\hline
+2 & 25 \\\hline
+3 & 12,5 \\\hline
+4 & 6,25 \\\hline
+\end{tabular}\end{center}
+
+b) $f(x) = 100\left(\dfrac{1}{2}\right)^x$
+
+c)
+
+\begin{center}\includegraphics[width=7.25cm]{mau4worksheet02-gpimage01-fr}\end{center}
+
+d) 0,781 25 mg e) 4,3 jours
+
+\num{3)} a) $v(t) = 20000(0,7)^t$ b) i) 14 000 ii) 9800
+
+c)
+
+\begin{center}\includegraphics[width=8.11cm]{mau4worksheet02-gpimage02-fr}\end{center}
+
+d) environ 6,5 ans
+
+\num{4)} a) $A = 800\left(\dfrac{1}{2}\right)^{t/23}$ b) 39,29 mg
+
+\end{document}

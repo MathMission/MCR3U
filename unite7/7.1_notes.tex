@@ -1,0 +1,148 @@
+\documentclass{mmebernatchez}
+\lecon{7.1}\titrelecon{Les suites arithmétiques et géométriques}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\graphicspath{{./}{graphiques/unite7/}}
+\begin{document}
+
+\soustitre{Section 1 : Définitions}
+
+\textbf{Formule du terme général (formule explicite) :}
+
+\rep{44pt}{Une formule qui représente n'importe quel terme d'une suite en
+fonction du rang du terme ($n$).}
+
+\textbf{Suite :}
+
+\rep{44pt}{Une liste ordonnée de nombres déterminée par un modèle ou une règle,
+qui peut s'arrêter à un certain nombre ou continuer indéfiniment.}
+
+Ex.
+
+3, 7, 11, 15
+
+2, 6, 18, 54, ... les trois points indiquent que la suite continue indéfiniment
+
+\etiq{Remarque :} les termes d'une suite représentent l'ensemble image
+(les valeurs de $y$) d'une fonction.
+
+\Needspace{5\baselineskip}\etiq{Exemple 1 :} Écris les trois premiers termes de chaque suite, à
+partir de la formule explicite du $n$-ième terme de la suite.
+
+\Needspace{12\baselineskip}
+a) $t_n = 3n^2-1$
+
+\rep{90pt}{$t_1 = 3(1)^2-1 = 2$\par
+$t_2 = 3(2)^2-1 = 11$\par
+$t_3 = 3(3)^2-1 = 26$\par
+Les trois premiers termes sont 2, 11, 26.}
+
+\Needspace{12\baselineskip}
+b) $t_n = \dfrac{n-1}{n}$
+
+\rep{124pt}{$t_1 = \dfrac{1-1}{1} = 0$\par
+$t_2 = \dfrac{2-1}{2} = \dfrac{1}{2}$\par
+$t_3 = \dfrac{3-1}{3} = \dfrac{2}{3}$\par
+Les trois premiers termes sont $0, \dfrac{1}{2}, \dfrac{2}{3}$.}
+
+\soustitre{Section 2 : Suites arithmétiques}
+
+Exemples de suites :
+
+a) 14, 18, 22, 26, ... (chaque terme est 4 de plus que le terme précédent)
+
+b) 7, 3, -1, -5, ... (chaque terme est 4 de moins que le terme précédent)
+
+On appelle ces suites des suites \emph{arithmétiques}, car elles augmentent
+ou diminuent par une différence constante (+ ou -).
+
+Formule du terme général d'une suite arithmétique
+
+\[t_n = a + (n-1)d\]
+
+$n$ : le rang du terme
+
+$a$ : la valeur du premier terme
+
+$t_n$ : un terme de la suite
+
+$d$ : la raison (différence commune)
+
+\Needspace{5\baselineskip}\etiq{Exemple 2}
+
+a) Détermine une formule pour le terme général de la suite
+arithmétique suivante.
+
+14, 18, 22, 26, ...
+
+\rep{48pt}{$a = 14, d = 4$\par
+$t_n = a + (n-1)d = 14 + (n-1)(4)$}
+
+\Needspace{5\baselineskip}b) Quelle est la valeur de $t_{30}$?
+
+\rep{27pt}{$t_{30} = 14 + (30-1)(4) = 14 + 116 = 130$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 3 :}
+
+a) Détermine une formule pour le terme général de la suite
+arithmétique suivante.
+
+7, 3, -1, -5, ...
+
+\rep{48pt}{$a = 7, d = -4$\par
+$t_n = a + (n-1)d = 7 + (n-1)(-4)$}
+
+\Needspace{5\baselineskip}b) Quelle est la valeur de $t_{41}$?
+
+\rep{27pt}{$t_{41} = 7 + (41-1)(-4) = 7 - 160 = -153$}
+
+\soustitre{Section 3 : Suites géométriques}
+
+Exemples de suites :
+
+a) 2, 6, 18, 54, ... (chaque terme est 3 fois le terme précédent)
+
+b) 80, 40, 20, 10, ... (chaque terme est $\dfrac{1}{2}$ fois le
+terme précédent — remarque : aucune division n'est utilisée)
+
+On appelle ces suites des suites \emph{géométriques}, car le rapport entre
+deux termes consécutifs est constant. Elles augmentent ou diminuent
+par un multiple constant.
+
+Formule du terme général d'une suite géométrique
+
+\[t_n = a \cdot r^{n-1}\]
+
+$n$ : le rang du terme
+
+$a$ : le premier terme
+
+$t_n$ : un terme de la suite
+
+$r$ : le multiple constant (raison)
+
+\etiq{Remarque :} aucune division n'est utilisée — $\div 2 = \times \dfrac{1}{2}$
+
+\Needspace{5\baselineskip}\etiq{Exemple 4 :} Détermine une formule pour le terme général de la
+suite géométrique suivante.
+
+2, 6, 18, 54, 162, ...
+
+\rep{56pt}{$a = 2, r = 3$\par
+$t_n = a \cdot r^{n-1} = 2(3)^{n-1}$}
+
+\Needspace{5\baselineskip}b) Quelle est la valeur de $t_9$?
+
+\rep{35pt}{$t_9 = 2(3)^{9-1} = 13\,122$}
+
+\Needspace{5\baselineskip}\etiq{Exemple 5 :} Détermine une formule pour le terme général de la
+suite géométrique suivante.
+
+270, 90, 30, 10, ...
+
+\rep{65pt}{$a = 270, r = \dfrac{1}{3}$\par
+$t_n = a \cdot r^{n-1} = 270\left(\dfrac{1}{3}\right)^{n-1}$}
+
+\Needspace{5\baselineskip}b) Quelle est la valeur de $t_9$?
+
+\rep{61pt}{$t_9 = 270\left(\dfrac{1}{3}\right)^{9-1} = 270\left(\dfrac{1}{6561}\right) = \dfrac{10}{243}$}
+
+\end{document}
