@@ -3,7 +3,7 @@
 # Usage : ./build.sh unite1   (ou ./build.sh pour toutes les unités et la révision d'examen)
 set -e
 C=MCR3U
-./graphiques/render.sh
+[ -d graphiques ] && ./graphiques/render.sh || true
 units=${1:-$(ls -d unite*/ examen/ | tr -d /)}
 for U in $units; do
   OUT=pdf/$U; mkdir -p $OUT build dist

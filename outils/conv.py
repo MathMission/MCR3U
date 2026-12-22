@@ -67,21 +67,31 @@ def img_list(doc):
 class Ctx:
     pass
 
+def gp_path(base):
+    g = glob.glob(os.path.join(SRC, '*-gp', base + '.gp'))
+    return g[0] if g else None
+
 def image_tex(ctx, n, force_teacher=False):
+    import gp2tikz
     name = os.path.basename(n['uri']); base = name[:-4]
     sc = n.get('scale', 85) / 100.0
     w = ctx.imgw.get(base, 300)
     wcm = min(16.5, max(3.5, w * sc * 0.0265 * 1.15))
     if getattr(ctx, 'maxw', None): wcm = min(wcm, ctx.maxw)
-    width = '%.2fcm' % wcm
     ctx.used.add(base)
     kind = ctx.imgmap.get(name, ('shared', None))
+    gs = gp_path(base)
+    if not gs:
+        print('GP MANQUANT', base)
+        return ''
     if kind[0] == 'shared' and not force_teacher:
-        return r'\begin{center}\includegraphics[width=%s]{%s}\end{center}' % (width, base)
-    if kind[0] == 'pair':
-        b = kind[1][:-4]; ctx.used.add(b)
-        return r'\begin{center}\imgpaire{%s}{%s}{%s}\end{center}' % (width, b, base)
-    return r'\begin{center}\imgsol{%s}{%s}\end{center}' % (width, base)
+        t = gp2tikz.tikz_shared(gs, wcm)
+    elif kind[0] == 'pair':
+        gb = gp_path(kind[1][:-4])
+        t = gp2tikz.tikz_pair(gb, gs, wcm) if gb else gp2tikz.tikz_solo(gs, wcm)
+    else:
+        t = gp2tikz.tikz_solo(gs, wcm)
+    return '\\begin{center}\n' + t + '\n\\end{center}'
 
 # ---------- inline ----------
 def inl(ctx, n, sol=False):
@@ -97,7 +107,9 @@ def inl(ctx, n, sol=False):
     if cl == 'inline':
         t = ''.join(inl(ctx, c, sol or s) for c in n.children)
         if s:
-            return r'\blanc{%.1fem}{%s}' % (max(2.5, min(30, len(n.astext()) * 0.5)), t)
+            if len(n.astext()) > 44:
+                return r'\blanclong{%s}' % t
+            return r'\blanc{%.1fem}{%s}' % (max(2.5, len(n.astext()) * 0.5), t)
         return t
     if cl == 'strong':
         return r'\textbf{' + ''.join(inl(ctx, c, sol) for c in n.children) + '}'
@@ -306,7 +318,6 @@ def convert(solf, outf, num, typedoc, titre, unitdir):
     body = blocks(ctx, dsol.children)
     tex = [r'\documentclass{mmebernatchez}',
            r'\lecon{%s}\titrelecon{%s}\typedoc{%s}\credit{Kyle Jensen (jensenmath.ca)}' % (num, esc(titre), typedoc),
-           r'\graphicspath{{./}{graphiques/%s/}}' % unitdir,
            r'\begin{document}', '', body, '', r'\end{document}', '']
     s = '\n'.join(tex)
     s = re.sub(r'\n{3,}', '\n\n', s)
@@ -339,15 +350,3 @@ if __name__ == '__main__':
             used = convert(f, out, num if tag != 'fc' else ('Révision' if kd == 'revision' else 'Examen blanc'), td, tt, unit)
             allused.setdefault(unit, set()).update(used)
             print(out, '|', tt)
-    # copie des scripts gnuplot utilisés
-    for unit, used in allused.items():
-        gdir = os.path.join(DEST, 'graphiques', unit); os.makedirs(gdir, exist_ok=True)
-        for b in used:
-            gp = glob.glob(os.path.join(SRC, '*-gp', b + '.gp'))
-            if not gp: print('GP MANQUANT', b); continue
-            s = open(gp[0]).read()
-            s = re.sub(r"set output .*", "set output '%s.pdf'" % b, s)
-            s = re.sub(r'set terminal pngcairo size (\d+)\s*,\s*(\d+)\s*font\s*",(\d+)"',
-                       lambda m: 'set terminal pdfcairo size %.2fin,%.2fin font "Atkinson Hyperlegible,%s" fontscale 1.25 linewidth 1.5' % (int(m.group(1))/96, int(m.group(2))/96, m.group(3)), s)
-            s = s.replace("rgb 'red'", "rgb '#C62828'").replace('rgb "red"', "rgb '#C62828'")
-            open(os.path.join(gdir, b + '.gp'), 'w').write(s)

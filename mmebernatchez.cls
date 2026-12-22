@@ -175,4 +175,8 @@
 \newcommand{\etiq}[1]{{\sffamily\bfseries\color{sarcelle}#1}}
 \newcommand{\num}[1]{{\sffamily\bfseries\color{sarcelle}#1}}
 \newcommand{\soustitre}[1]{\par\Needspace{5\baselineskip}\vspace{8pt}{\fontsize{14}{17}\selectfont\titrefont\color{sarcelle}#1}\par\nobreak\vspace{4pt}}
+% \blanclong{réponse} : longue réponse dans le texte — rouge (enseignante), lignes (élève)
+\newcommand{\blanclong}[1]{\ifenseignant\textcolor{reponse}{#1}\else\begingroup\setbox0\hbox{#1}\dimen0=\wd0\relax
+  \leavevmode\hrulefill\par\advance\dimen0 by -0.45\linewidth
+  \loop\ifdim\dimen0>0pt \noindent\rule{0pt}{1.8em}\hrulefill\par\advance\dimen0 by -\linewidth\repeat\endgroup\fi}
 \endinput
