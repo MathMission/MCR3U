@@ -1,12 +1,24 @@
 \documentclass{mmebernatchez}
 \lecon{5.5}\titrelecon{Problèmes en deux et en trois dimensions}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
-\graphicspath{{./}{graphiques/unite5/}}
 \begin{document}
 
 \Needspace{5\baselineskip}\num{1)} L'ombre d'un arbre de 12 mètres de haut mesure 9 mètres de
 longueur. Détermine l'angle d'élévation du soleil.
 
-\begin{center}\includegraphics[width=7.13cm]{mau5worksheet05-gpimage01}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.8,xmax=10.5,ymin=-0.8,ymax=13.5,xtick=\empty,ytick=\empty,hide axis,width=6.13cm,height=5.19cm]
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:0,12);
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:9,0);
+\draw[color=black,line width=0.91pt,dashed] (axis cs:0,12) -- (axis cs:9,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,0) -- (axis cs:0.8,0);
+\draw[color=black,line width=0.91pt] (axis cs:0.8,0) -- (axis cs:0.8,0.8);
+\node[anchor=east,inner sep=1pt,font=\footnotesize] at (axis cs:-0.5,6) {12 m};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:4.5,-0.9) {9 m};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:7.6,0.6) {θ};
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 \rep{86pt}{$\tan\theta = \dfrac{12}{9}$\par
 $\theta = \tan^{-1}\left(\dfrac{12}{9}\right)$\par
@@ -20,7 +32,25 @@ point de départ.
 \Needspace{5\baselineskip}a) Représente le trajet de vol à l'aide d'un diagramme approprié, en
 indiquant toute l'information.
 
-\begin{center}\includegraphics[width=8.69cm]{mau5worksheet05-gpimage02}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=6.5,ymin=-4.3,ymax=1.3,xtick=\empty,ytick=\empty,hide axis,width=7.47cm,height=5.73cm]
+\draw[color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:5,0);
+\draw[color=reponse,line width=1.40pt] (axis cs:5,0) -- (axis cs:2.0375,-3.53);
+\draw[color=reponse,line width=1.40pt] (axis cs:2.0375,-3.53) -- (axis cs:0,0);
+\draw[color=reponse,line width=0.84pt,dashed] (axis cs:5,0) -- (axis cs:6.2,0);
+\draw[color=reponse,line width=0.84pt,dashed] (axis cs:2.0375,-3.53) -- (axis cs:1.55,-4.15);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:2.5,0.25) {100 km};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.55,-0.35) {60°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:4.5,-0.35) {50°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:5.7,-0.4) {130°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:2.15,-3) {70°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:1.4,-3.75) {110°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:3.7,-1.95) {x};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:0.75,-1.95) {y};
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 b) Détermine la longueur totale du vol, au km près.
 
@@ -41,14 +71,61 @@ angle de 45\textdegree{} avec le sol. Détermine une expression exacte de la
 distance entre les points où les deux haubans sont attachés à
 l'antenne.
 
-\begin{center}\imgpaire{7.13cm}{mau5worksheet05-gpimage03-blank}{mau5worksheet05-gpimage03}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.5,xmax=3.2,ymin=-0.5,ymax=4.6,xtick=\empty,ytick=\empty,hide axis,width=6.13cm,height=6.13cm]
+\draw[color=black,line width=1.05pt] (axis cs:-0.3,0) -- (axis cs:3,0);
+\draw[color=black,line width=1.75pt] (axis cs:0,0) -- (axis cs:0,4.2);
+\draw[color=black,line width=0.91pt] (axis cs:2,0) -- (axis cs:0,3.46);
+\draw[color=black,line width=0.91pt] (axis cs:2,0) -- (axis cs:0,2);
+\node[anchor=center,inner sep=1pt,rotate=60,font=\footnotesize] at (axis cs:1.3,2.05) {100 m};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:1.35,0.42) {60°};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:1.62,0.18) {45°};
+\ifenseignant
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.28,3.6) {y\textsubscript{1}};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.28,2.15) {y\textsubscript{2}};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
-\rep{438pt}{\begin{center}\imgsol{3.50cm}{mau5worksheet05-gpimage04}\end{center}\par
+\rep{438pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.5,xmax=3,ymin=-0.5,ymax=5,xtick=\empty,ytick=\empty,hide axis,width=3.01cm,height=3.36cm]
+\ifenseignant
+\draw[color=reponse,line width=1.05pt] (axis cs:0,0) -- (axis cs:2,0);
+\draw[color=reponse,line width=1.05pt] (axis cs:2,0) -- (axis cs:2,4);
+\draw[color=reponse,line width=1.05pt] (axis cs:0,0) -- (axis cs:2,4);
+\draw[color=reponse,line width=0.70pt] (axis cs:1.65,0) -- (axis cs:1.65,0.35);
+\draw[color=reponse,line width=0.70pt] (axis cs:1.65,0.35) -- (axis cs:2,0.35);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:0.75,2.3) {100};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.55,0.55) {60°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1,-0.4) {x};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:2.35,2) {y\textsubscript{1}};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\sin(60\degree) = \dfrac{y_1}{100}$,
 $\cos(60\degree) = \dfrac{x}{100}$\par
 $y_1 = 100\sin(60\degree) = \dfrac{100\sqrt{3}}{2} = 50\sqrt{3}$;
 $x = 100\cos(60\degree) = 50$\par
-\begin{center}\imgsol{3.50cm}{mau5worksheet05-gpimage05}\end{center}\par
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.5,xmax=3,ymin=-0.5,ymax=3.5,xtick=\empty,ytick=\empty,hide axis,width=3.01cm,height=3.36cm]
+\ifenseignant
+\draw[color=reponse,line width=1.05pt] (axis cs:0,0) -- (axis cs:2,0);
+\draw[color=reponse,line width=1.05pt] (axis cs:2,0) -- (axis cs:2,2);
+\draw[color=reponse,line width=1.05pt] (axis cs:0,0) -- (axis cs:2,2);
+\draw[color=reponse,line width=0.70pt] (axis cs:1.65,0) -- (axis cs:1.65,0.35);
+\draw[color=reponse,line width=0.70pt] (axis cs:1.65,0.35) -- (axis cs:2,0.35);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.55,0.35) {45°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1,-0.4) {x = 50};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:2.35,1) {y\textsubscript{2}};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\tan(45\degree) = \dfrac{y_2}{50}$\par
 $y_2 = 50\tan(45\degree) = 50$\par
 La distance entre les points où les câbles sont attachés est
@@ -59,7 +136,24 @@ distances égales sur la circonférence. Si les nacelles sont numérotées
 dans l'ordre, quelle est la distance directe entre la première nacelle
 et la cinquième nacelle?
 
-\rep{327pt}{\begin{center}\imgsol{7.53cm}{mau5worksheet05-gpimage06-fr}\end{center}\par
+\rep{327pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=6.47cm,height=6.47cm]
+\ifenseignant
+\addplot[color=reponse,line width=1.05pt,no marks] coordinates {(1,0) (0.9995,0.0314) (0.998,0.0628) (0.9956,0.0941) (0.9921,0.1253) (0.9877,0.1564) (0.9823,0.1874) (0.9759,0.2181) (0.9686,0.2487) (0.9603,0.279) (0.9511,0.309) (0.9409,0.3387) (0.9298,0.3681) (0.9178,0.3971) (0.9048,0.4258) (0.891,0.454) (0.8763,0.4818) (0.8607,0.509) (0.8443,0.5358) (0.8271,0.5621) (0.809,0.5878) (0.7902,0.6129) (0.7705,0.6374) (0.7501,0.6613) (0.729,0.6845) (0.7071,0.7071) (0.6845,0.729) (0.6613,0.7501) (0.6374,0.7705) (0.6129,0.7902) (0.5878,0.809) (0.5621,0.8271) (0.5358,0.8443) (0.509,0.8607) (0.4818,0.8763) (0.454,0.891) (0.4258,0.9048) (0.3971,0.9178) (0.3681,0.9298) (0.3387,0.9409) (0.309,0.9511) (0.279,0.9603) (0.2487,0.9686) (0.2181,0.9759) (0.1874,0.9823) (0.1564,0.9877) (0.1253,0.9921) (0.0941,0.9956) (0.0628,0.998) (0.0314,0.9995) (0,1) (-0.0314,0.9995) (-0.0628,0.998) (-0.0941,0.9956) (-0.1253,0.9921) (-0.1564,0.9877) (-0.1874,0.9823) (-0.2181,0.9759) (-0.2487,0.9686) (-0.279,0.9603) (-0.309,0.9511) (-0.3387,0.9409) (-0.3681,0.9298) (-0.3971,0.9178) (-0.4258,0.9048) (-0.454,0.891) (-0.4818,0.8763) (-0.509,0.8607) (-0.5358,0.8443) (-0.5621,0.8271) (-0.5878,0.809) (-0.6129,0.7902) (-0.6374,0.7705) (-0.6613,0.7501) (-0.6845,0.729) (-0.7071,0.7071) (-0.729,0.6845) (-0.7501,0.6613) (-0.7705,0.6374) (-0.7902,0.6129) (-0.809,0.5878) (-0.8271,0.5621) (-0.8443,0.5358) (-0.8607,0.509) (-0.8763,0.4818) (-0.891,0.454) (-0.9048,0.4258) (-0.9178,0.3971) (-0.9298,0.3681) (-0.9409,0.3387) (-0.9511,0.309) (-0.9603,0.279) (-0.9686,0.2487) (-0.9759,0.2181) (-0.9823,0.1874) (-0.9877,0.1564) (-0.9921,0.1253) (-0.9956,0.0941) (-0.998,0.0628) (-0.9995,0.0314) (-1,0) (-0.9995,-0.0314) (-0.998,-0.0628) (-0.9956,-0.0941) (-0.9921,-0.1253) (-0.9877,-0.1564) (-0.9823,-0.1874) (-0.9759,-0.2181) (-0.9686,-0.2487) (-0.9603,-0.279) (-0.9511,-0.309) (-0.9409,-0.3387) (-0.9298,-0.3681) (-0.9178,-0.3971) (-0.9048,-0.4258) (-0.891,-0.454) (-0.8763,-0.4818) (-0.8607,-0.509) (-0.8443,-0.5358) (-0.8271,-0.5621) (-0.809,-0.5878) (-0.7902,-0.6129) (-0.7705,-0.6374) (-0.7501,-0.6613) (-0.729,-0.6845) (-0.7071,-0.7071) (-0.6845,-0.729) (-0.6613,-0.7501) (-0.6374,-0.7705) (-0.6129,-0.7902) (-0.5878,-0.809) (-0.5621,-0.8271) (-0.5358,-0.8443) (-0.509,-0.8607) (-0.4818,-0.8763) (-0.454,-0.891) (-0.4258,-0.9048) (-0.3971,-0.9178) (-0.3681,-0.9298) (-0.3387,-0.9409) (-0.309,-0.9511) (-0.279,-0.9603) (-0.2487,-0.9686) (-0.2181,-0.9759) (-0.1874,-0.9823) (-0.1564,-0.9877) (-0.1253,-0.9921) (-0.0941,-0.9956) (-0.0628,-0.998) (-0.0314,-0.9995) (0,-1) (0.0314,-0.9995) (0.0628,-0.998) (0.0941,-0.9956) (0.1253,-0.9921) (0.1564,-0.9877) (0.1874,-0.9823) (0.2181,-0.9759) (0.2487,-0.9686) (0.279,-0.9603) (0.309,-0.9511) (0.3387,-0.9409) (0.3681,-0.9298) (0.3971,-0.9178) (0.4258,-0.9048) (0.454,-0.891) (0.4818,-0.8763) (0.509,-0.8607) (0.5358,-0.8443) (0.5621,-0.8271) (0.5878,-0.809) (0.6129,-0.7902) (0.6374,-0.7705) (0.6613,-0.7501) (0.6845,-0.729) (0.7071,-0.7071) (0.729,-0.6845) (0.7501,-0.6613) (0.7705,-0.6374) (0.7902,-0.6129) (0.809,-0.5878) (0.8271,-0.5621) (0.8443,-0.5358) (0.8607,-0.509) (0.8763,-0.4818) (0.891,-0.454) (0.9048,-0.4258) (0.9178,-0.3971) (0.9298,-0.3681) (0.9409,-0.3387) (0.9511,-0.309) (0.9603,-0.279) (0.9686,-0.2487) (0.9759,-0.2181) (0.9823,-0.1874) (0.9877,-0.1564) (0.9921,-0.1253) (0.9956,-0.0941) (0.998,-0.0628) (0.9995,-0.0314) (1,0)};
+\draw[color=reponse,line width=0.84pt,dashed] (axis cs:0,0) -- (axis cs:0,1);
+\draw[color=reponse,line width=0.84pt,dashed] (axis cs:0,0) -- (axis cs:0.5878,-0.809);
+\draw[color=reponse,line width=1.40pt] (axis cs:0,1) -- (axis cs:0.5878,-0.809);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.35,1.08) {1re};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.9378,-0.729) {5e};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.2439,0.2455) {x};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:0.05,0.28) {144°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:-0.08,0.62) {20};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:0.3739,-0.2845) {20};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 L'angle entre la 1\textsuperscript{re} et la 5\textsuperscript{e} nacelle (4 intervalles
 de $\dfrac{360\degree}{10} = 36\degree$ chacun) est
 $4 \times 36\degree = 144\degree$.\par
@@ -68,7 +162,29 @@ $x \approx 38$ m}
 
 \Needspace{5\baselineskip}\num{5)} Détermine la valeur de $x$ au cm près.
 
-\begin{center}\imgpaire{7.13cm}{mau5worksheet05-gpimage07-blank}{mau5worksheet05-gpimage07}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.8,xmax=4.3,ymin=-0.6,ymax=3.3,xtick=\empty,ytick=\empty,hide axis,width=6.13cm,height=4.95cm]
+\draw[color=black,line width=1.40pt] (axis cs:-0.3,0) -- (axis cs:1.7,3);
+\draw[color=black,line width=1.40pt] (axis cs:1.7,3) -- (axis cs:3.7,0);
+\draw[color=black,line width=1.40pt] (axis cs:-0.3,0) -- (axis cs:3.7,0);
+\draw[color=black,line width=0.84pt,dashed] (axis cs:1.7,3) -- (axis cs:1.7,0);
+\draw[color=black,line width=0.70pt] (axis cs:1.58,0) -- (axis cs:1.58,0.12);
+\draw[color=black,line width=0.70pt] (axis cs:1.58,0.12) -- (axis cs:1.7,0.12);
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1.7,3.22) {D};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:-0.45,-0.1) {E};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1.7,-0.22) {F};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3.85,-0.1) {G};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:0.15,0.18) {35°};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:3.25,0.18) {45°};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:0.7,-0.22) {15 cm};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:2.9,1.5) {x};
+\ifenseignant
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.52,1.5) {y};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 \rep{86pt}{$\tan(35\degree) = \dfrac{y}{15}$;
 $15\tan(35\degree) = y$; $y \approx 10.5$ cm\par
@@ -78,7 +194,32 @@ $x \approx 15$ cm}
 
 \Needspace{5\baselineskip}\num{6)} Détermine la mesure de $\theta$ au degré près.
 
-\begin{center}\imgpaire{8.23cm}{mau5worksheet05-gpimage08-blank-fr}{mau5worksheet05-gpimage08-fr}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1,xmax=4.5,ymin=-0.8,ymax=3.8,xtick=\empty,ytick=\empty,hide axis,width=7.08cm,height=6.13cm]
+\draw[color=black,line width=1.40pt] (axis cs:1.7,3.3) -- (axis cs:-0.3,0);
+\draw[color=black,line width=1.40pt] (axis cs:1.7,3.3) -- (axis cs:3.7,0);
+\draw[color=black,line width=1.40pt] (axis cs:-0.3,0) -- (axis cs:3.7,0);
+\draw[color=black,line width=0.84pt,dashed] (axis cs:1.7,3.3) -- (axis cs:1.7,1.1);
+\draw[color=black,line width=0.84pt,dashed] (axis cs:-0.3,0) -- (axis cs:1.7,1.1);
+\draw[color=black,line width=0.84pt,dashed] (axis cs:1.7,1.1) -- (axis cs:3.7,0);
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1.7,3.55) {A};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:2.8,3.25) {θ dans ΔABC};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:-0.5,-0.12) {B};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3.9,-0.12) {C};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1.92,1.1) {D};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:1.25,2.2) {15 cm};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:0.35,1.65) {18 cm};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:3.05,1.65) {14 cm};
+\node[anchor=center,inner sep=1pt,font=\tiny] at (axis cs:1.7,0.82) {95°};
+\ifenseignant
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.55,0.65) {y};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:2.85,0.65) {z};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:1.7,-0.22) {x};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 \rep{145pt}{$x^2 = 18^2 + 14^2 - 2(18)(14)\cos(95\degree)$;
 $x \approx 23.75$\par
@@ -93,7 +234,25 @@ opposée d'une rivière. Pour ce faire, il établit une ligne de base de
 d'élévation depuis A jusqu'au sommet de l'arbre est de 28\textdegree{}. Calcule la
 hauteur de l'arbre au mètre près.
 
-\begin{center}\includegraphics[width=9.26cm]{mau5worksheet05-gpimage09}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.5,xmax=6.5,ymin=-0.8,ymax=4.5,xtick=\empty,ytick=\empty,hide axis,width=7.97cm,height=5.48cm]
+\draw[color=black,line width=1.05pt] (axis cs:2,0) -- (axis cs:5.8,0.6);
+\draw[color=black,line width=1.05pt] (axis cs:2,0) -- (axis cs:2.3,2.6);
+\draw[color=black,line width=1.05pt] (axis cs:5.8,0.6) -- (axis cs:2.3,2.6);
+\draw[color=black,line width=1.05pt] (axis cs:2.3,2.6) -- (axis cs:2.3,4.1);
+\draw[color=black,line width=0.84pt,dashed] (axis cs:2,0) -- (axis cs:2.3,4.1);
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:1.75,-0.15) {A};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:6.05,0.6) {B};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:2.5,2.6) {C};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:2,3.35) {h};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:2.55,0.65) {85°};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:2.35,0.2) {28°};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:5.05,0.95) {30°};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:3.9,-0.05) {80 m};
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 \rep{132pt}{Dans le triangle ABC, $\angle ACB = 180\degree - 85\degree - 30\degree = 65\degree$\par
 $\dfrac{80}{\sin(65\degree)} = \dfrac{AC}{\sin(30\degree)}$;
@@ -108,7 +267,28 @@ vers le haut à 15 m. Quel est l'angle d'élévation maximal de la balle,
 au degré près, tel que vu par le lanceur s'il se trouve au centre du
 losange?
 
-\rep{331pt}{\begin{center}\imgsol{7.53cm}{mau5worksheet05-gpimage10}\end{center}\par
+\rep{331pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-2.6,xmax=2.6,ymin=-2.4,ymax=2.8,xtick=\empty,ytick=\empty,hide axis,width=6.47cm,height=6.47cm]
+\ifenseignant
+\draw[color=reponse,line width=1.05pt] (axis cs:0,-1.9) -- (axis cs:1.9,0);
+\draw[color=reponse,line width=1.05pt] (axis cs:1.9,0) -- (axis cs:0,1.9);
+\draw[color=reponse,line width=1.05pt] (axis cs:0,1.9) -- (axis cs:-1.9,0);
+\draw[color=reponse,line width=1.05pt] (axis cs:-1.9,0) -- (axis cs:0,-1.9);
+\draw[color=reponse,line width=0.70pt,dashed] (axis cs:0,-1.9) -- (axis cs:0,1.9);
+\draw[color=reponse,line width=0.70pt,dashed] (axis cs:0,-1.9) -- (axis cs:-1.7,0.2);
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-0.6) {15m};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.25,-1.05) {27.4};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.25,1.05) {27.4};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.25,1.05) {27.4};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.25,-1.05) {27.4};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-0.15,0.95) {y};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-0.15,-0.95) {x};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-0.5,-1.45) {θ};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $y^2 = 27.4^2 + 27.4^2$; $y \approx 38.75$\par
 $x = \dfrac{38.75}{2} \approx 19.4$\par
 $\tan\theta = \dfrac{15}{19.4}$;
@@ -124,7 +304,29 @@ mesure 4 m de hauteur. Depuis la fenêtre de son bureau, Ranjeet peut
 voir sa voiture dans le stationnement. À quelle distance Ranjeet
 se trouve-t-il de sa voiture, en ligne directe, au mètre près?
 
-\rep{272pt}{\begin{center}\imgsol{9.26cm}{mau5worksheet05-gpimage11-fr}\end{center}\par
+\rep{272pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.8,xmax=7.7,ymin=-0.8,ymax=6,xtick=\empty,ytick=\empty,hide axis,width=7.97cm,height=6.47cm]
+\ifenseignant
+\draw[color=reponse,line width=1.05pt] (axis cs:0,0) -- (axis cs:4.5,0);
+\draw[color=reponse,line width=1.05pt] (axis cs:4.5,0) -- (axis cs:6.5,1.6);
+\draw[color=reponse,line width=1.05pt] (axis cs:6.5,1.6) -- (axis cs:6.5,5.6);
+\draw[color=reponse,line width=0.70pt,dashed] (axis cs:0,0) -- (axis cs:6.5,1.6);
+\draw[color=reponse,line width=0.70pt,dashed] (axis cs:0,0) -- (axis cs:6.5,5.6);
+\draw[color=reponse,line width=0.70pt,dotted] (axis cs:3.2,0) -- (axis cs:4.5,0);
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-0.2,-0.4) {P0 (voiture)};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:2.25,-0.3) {80 m};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:4.4,0.4) {150°};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:4.85,0.15) {30°};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:5.8,1) {100 m};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:3.4,0.45) {x};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:6.7,3.6) {60 m};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:2.7,2.8) {y};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:6.7,5.6) {bureau};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $x^2 = 80^2 + 100^2 - 2(80)(100)\cos(150\degree)$;
 $x \approx 174$ m\par
 $y^2 = 174^2 + 60^2$; $y \approx 184$ m}
@@ -135,7 +337,25 @@ $y^2 = 174^2 + 60^2$; $y \approx 184$ m}
 
 \num{2)} a)
 
-\begin{center}\includegraphics[width=8.23cm]{mau5worksheet05-gpimage02}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=6.5,ymin=-4.3,ymax=1.3,xtick=\empty,ytick=\empty,hide axis,width=7.08cm,height=5.43cm]
+\draw[color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:5,0);
+\draw[color=reponse,line width=1.40pt] (axis cs:5,0) -- (axis cs:2.0375,-3.53);
+\draw[color=reponse,line width=1.40pt] (axis cs:2.0375,-3.53) -- (axis cs:0,0);
+\draw[color=reponse,line width=0.84pt,dashed] (axis cs:5,0) -- (axis cs:6.2,0);
+\draw[color=reponse,line width=0.84pt,dashed] (axis cs:2.0375,-3.53) -- (axis cs:1.55,-4.15);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:2.5,0.25) {100 km};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.55,-0.35) {60°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:4.5,-0.35) {50°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:5.7,-0.4) {130°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:2.15,-3) {70°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:1.4,-3.75) {110°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:3.7,-1.95) {x};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:0.75,-1.95) {y};
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 \begin{enumerate}[leftmargin=18pt,itemsep=2pt]
 \item 274 km

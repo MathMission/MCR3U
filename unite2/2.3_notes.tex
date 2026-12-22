@@ -1,6 +1,5 @@
 \documentclass{mmebernatchez}
 \lecon{2.3}\titrelecon{Simplifier, multiplier et diviser des expressions rationnelles}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
-\graphicspath{{./}{graphiques/unite2/}}
 \begin{document}
 
 \soustitre{Qu'est-ce qu'une expression rationnelle ?}
@@ -10,7 +9,15 @@ $\dfrac{p(x)}{q(x)}$, où $q(x) \neq 0$.}
 
 \Needspace{5\baselineskip}\etiq{Exemple d'un graphique d'une expression rationnelle :}
 
-\begin{center}\imgpaire{9.84cm}{mau2lesson03-gpimage01-blank}{mau2lesson03-gpimage01}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-2.5,xmax=4.5,ymin=-2.5,ymax=4.5,xtick={-2,0,2,4},ytick={-2,0,2,4},grid=both,width=8.47cm,height=7.57cm]
+\ifenseignant
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-2.3,3.3) {f(x) = (x\textsuperscript{2}-2x)/(x-2)};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 Le cercle ouvert est utilisé pour représenter un trou dans le graphique.
 Celui-ci correspond à toute restriction sur la variable (le dénominateur

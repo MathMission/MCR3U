@@ -1,6 +1,5 @@
 \documentclass{mmebernatchez}
 \lecon{7.5}\titrelecon{Les définitions par récurrence}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
-\graphicspath{{./}{graphiques/unite7/}}
 \begin{document}
 
 Dans les sections précédentes, nous avons utilisé la notation
@@ -67,7 +66,13 @@ précédents. C'est la suite de Fibonacci!}
 \Needspace{5\baselineskip}b) La suite $2, 6, 10, 14, \ldots$ montrée ci-dessous (valeur du
 terme $f(n)$ en fonction du rang du terme $n$) :
 
-\begin{center}\includegraphics[width=7.25cm]{mau7lesson05-gpimage01}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.5,xmax=5.5,ymin=-1,ymax=15.5,xtick={0,2,4},ytick={0,4,8,12},grid=both,xlabel={n},ylabel={f(n)},width=6.24cm,height=7.13cm]
+\addplot[only marks,mark=*,mark size=1.9pt,color={rgb,255:red,0;green,0;blue,128}] coordinates {(1,2) (2,6) (3,10) (4,14)};
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 \rep{27pt}{$t_n = t_{n-1}+4$}
 

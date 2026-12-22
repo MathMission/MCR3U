@@ -1,6 +1,5 @@
 \documentclass{mmebernatchez}
 \lecon{5.3}\titrelecon{Résoudre des équations trigonométriques}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
-\graphicspath{{./}{graphiques/unite5/}}
 \begin{document}
 
 Dans cette section, tu apprendras à identifier différents angles ayant le
@@ -20,16 +19,74 @@ Quelques rappels utiles :
 Pour tout point $P(x,y)$ dans le plan cartésien, les
 rapports trigonométriques pour des angles en position standard
 peuvent s'exprimer en fonction de $x$, $y$, et
-$r$.\par $\sin\theta =$ $\dfrac{y}{r}$\par $\cos\theta =$ $\dfrac{x}{r}$\par $\tan\theta =$ $\dfrac{y}{x}$ & \includegraphics[width=7.31cm]{mau5lesson03-gpimage01} \\\hline
+$r$.\par $\sin\theta =$ $\dfrac{y}{r}$\par $\cos\theta =$ $\dfrac{x}{r}$\par $\tan\theta =$ $\dfrac{y}{x}$ & 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=6.29cm,height=6.29cm]
+\path[fill={rgb,255:red,128;green,208;blue,192},fill opacity=0.5,draw=black,line width=0.70pt] (axis cs:0,0) -- (axis cs:0.7782,0) -- (axis cs:0.7782,0.5449) -- (axis cs:0,0) -- cycle;
+\addplot[color={rgb,255:red,0;green,128;blue,128},line width=1.05pt,no marks] coordinates {(1,0) (0.998,0.0628) (0.9921,0.1253) (0.9823,0.1874) (0.9686,0.2487) (0.9511,0.309) (0.9298,0.3681) (0.9048,0.4258) (0.8763,0.4818) (0.8443,0.5358) (0.809,0.5878) (0.7705,0.6374) (0.729,0.6845) (0.6845,0.729) (0.6374,0.7705) (0.5878,0.809) (0.5358,0.8443) (0.4818,0.8763) (0.4258,0.9048) (0.3681,0.9298) (0.309,0.9511) (0.2487,0.9686) (0.1874,0.9823) (0.1253,0.9921) (0.0628,0.998) (0,1) (-0.0628,0.998) (-0.1253,0.9921) (-0.1874,0.9823) (-0.2487,0.9686) (-0.309,0.9511) (-0.3681,0.9298) (-0.4258,0.9048) (-0.4818,0.8763) (-0.5358,0.8443) (-0.5878,0.809) (-0.6374,0.7705) (-0.6845,0.729) (-0.729,0.6845) (-0.7705,0.6374) (-0.809,0.5878) (-0.8443,0.5358) (-0.8763,0.4818) (-0.9048,0.4258) (-0.9298,0.3681) (-0.9511,0.309) (-0.9686,0.2487) (-0.9823,0.1874) (-0.9921,0.1253) (-0.998,0.0628) (-1,0) (-0.998,-0.0628) (-0.9921,-0.1253) (-0.9823,-0.1874) (-0.9686,-0.2487) (-0.9511,-0.309) (-0.9298,-0.3681) (-0.9048,-0.4258) (-0.8763,-0.4818) (-0.8443,-0.5358) (-0.809,-0.5878) (-0.7705,-0.6374) (-0.729,-0.6845) (-0.6845,-0.729) (-0.6374,-0.7705) (-0.5878,-0.809) (-0.5358,-0.8443) (-0.4818,-0.8763) (-0.4258,-0.9048) (-0.3681,-0.9298) (-0.309,-0.9511) (-0.2487,-0.9686) (-0.1874,-0.9823) (-0.1253,-0.9921) (-0.0628,-0.998) (0,-1) (0.0628,-0.998) (0.1253,-0.9921) (0.1874,-0.9823) (0.2487,-0.9686) (0.309,-0.9511) (0.3681,-0.9298) (0.4258,-0.9048) (0.4818,-0.8763) (0.5358,-0.8443) (0.5878,-0.809) (0.6374,-0.7705) (0.6845,-0.729) (0.729,-0.6845) (0.7705,-0.6374) (0.809,-0.5878) (0.8443,-0.5358) (0.8763,-0.4818) (0.9048,-0.4258) (0.9298,-0.3681) (0.9511,-0.309) (0.9686,-0.2487) (0.9823,-0.1874) (0.9921,-0.1253) (0.998,-0.0628) (1,0)};
+\draw[-{Straight Barb[length=4pt]},color=black,line width=0.70pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[-{Straight Barb[length=4pt]},color=black,line width=0.70pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:0.08,1.38) {y};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:1.35,-0.12) {x};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:-0.1,-0.13) {0};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.8582,0.6249) {P(x,y)};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.2891,0.3524) {r};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.2,0.06) {θ};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.8282,0.2724) {y};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.3891,-0.15) {x};
+\end{axis}
+\end{tikzpicture}
+ \\\hline
 \end{tabular}\end{center}
 
-\begin{center}\includegraphics[width=7.77cm]{mau5lesson03-gpimage02-fr}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.7,xmax=1.9,ymin=-1.5,ymax=1.6,xtick=\empty,ytick=\empty,hide axis,width=6.68cm,height=5.90cm]
+\draw[-{Straight Barb[length=4pt]},color=black,line width=0.70pt] (axis cs:-1.5,0) -- (axis cs:1.6,0);
+\draw[-{Straight Barb[length=4pt]},color=black,line width=0.70pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.08,1.38) {90°};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.08,-1.38) {270°};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:1,-0.15) {0°ou360°};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:-1.5,0.12) {180°};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\small] at (axis cs:-0.65,0.75) {S};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:-0.65,0.55) {sinus};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\small] at (axis cs:0.65,0.75) {A};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.65,0.55) {tous};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\small] at (axis cs:-0.65,-0.55) {T};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:-0.65,-0.75) {tan};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\small] at (axis cs:0.65,-0.55) {C};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.65,-0.75) {cosinus};
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 \begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.376\linewidth}|>{\raggedright\arraybackslash}p{0.564\linewidth}|}\hline
 Pour tout point $P(x,y)$ dans le plan cartésien qui coupe le
 \textbf{cercle trigonométrique}, les rapports trigonométriques pour des
 angles peuvent s'exprimer en fonction de $x$, $y$, et
-$r$.\par $\sin\theta =$ $\dfrac{y}{1} = y$\par $\cos\theta =$ $\dfrac{x}{1} = x$\par $\tan\theta =$ $\dfrac{y}{x}$ & \includegraphics[width=7.31cm]{mau5lesson03-gpimage03-fr} \\\hline
+$r$.\par $\sin\theta =$ $\dfrac{y}{1} = y$\par $\cos\theta =$ $\dfrac{x}{1} = x$\par $\tan\theta =$ $\dfrac{y}{x}$ & 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.65,xmax=1.65,ymin=-1.55,ymax=1.55,xtick=\empty,ytick=\empty,hide axis,width=5.90cm,height=5.90cm]
+\addplot[color=black,line width=0.91pt,no marks] coordinates {(1,0) (0.998,0.0628) (0.9921,0.1253) (0.9823,0.1874) (0.9686,0.2487) (0.9511,0.309) (0.9298,0.3681) (0.9048,0.4258) (0.8763,0.4818) (0.8443,0.5358) (0.809,0.5878) (0.7705,0.6374) (0.729,0.6845) (0.6845,0.729) (0.6374,0.7705) (0.5878,0.809) (0.5358,0.8443) (0.4818,0.8763) (0.4258,0.9048) (0.3681,0.9298) (0.309,0.9511) (0.2487,0.9686) (0.1874,0.9823) (0.1253,0.9921) (0.0628,0.998) (0,1) (-0.0628,0.998) (-0.1253,0.9921) (-0.1874,0.9823) (-0.2487,0.9686) (-0.309,0.9511) (-0.3681,0.9298) (-0.4258,0.9048) (-0.4818,0.8763) (-0.5358,0.8443) (-0.5878,0.809) (-0.6374,0.7705) (-0.6845,0.729) (-0.729,0.6845) (-0.7705,0.6374) (-0.809,0.5878) (-0.8443,0.5358) (-0.8763,0.4818) (-0.9048,0.4258) (-0.9298,0.3681) (-0.9511,0.309) (-0.9686,0.2487) (-0.9823,0.1874) (-0.9921,0.1253) (-0.998,0.0628) (-1,0) (-0.998,-0.0628) (-0.9921,-0.1253) (-0.9823,-0.1874) (-0.9686,-0.2487) (-0.9511,-0.309) (-0.9298,-0.3681) (-0.9048,-0.4258) (-0.8763,-0.4818) (-0.8443,-0.5358) (-0.809,-0.5878) (-0.7705,-0.6374) (-0.729,-0.6845) (-0.6845,-0.729) (-0.6374,-0.7705) (-0.5878,-0.809) (-0.5358,-0.8443) (-0.4818,-0.8763) (-0.4258,-0.9048) (-0.3681,-0.9298) (-0.309,-0.9511) (-0.2487,-0.9686) (-0.1874,-0.9823) (-0.1253,-0.9921) (-0.0628,-0.998) (0,-1) (0.0628,-0.998) (0.1253,-0.9921) (0.1874,-0.9823) (0.2487,-0.9686) (0.309,-0.9511) (0.3681,-0.9298) (0.4258,-0.9048) (0.4818,-0.8763) (0.5358,-0.8443) (0.5878,-0.809) (0.6374,-0.7705) (0.6845,-0.729) (0.729,-0.6845) (0.7705,-0.6374) (0.809,-0.5878) (0.8443,-0.5358) (0.8763,-0.4818) (0.9048,-0.4258) (0.9298,-0.3681) (0.9511,-0.309) (0.9686,-0.2487) (0.9823,-0.1874) (0.9921,-0.1253) (0.998,-0.0628) (1,0)};
+\draw[-{Straight Barb[length=4pt]},color=black,line width=0.70pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[-{Straight Barb[length=4pt]},color=black,line width=0.70pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=bleu,line width=1.40pt] (axis cs:0,0) -- (axis cs:0.6428,0.766);
+\draw[color=bleu,line width=0.70pt,dashed] (axis cs:0.6428,0) -- (axis cs:0.6428,0.766);
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.1,1.35) {90°};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:-1.45,0.12) {180°};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.1,-1.35) {270°};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:1,-0.15) {0°ou360°};
+\node[anchor=west,inner sep=1pt,text=bleu,font=\scriptsize] at (axis cs:0.1,1.12) {(0,1)};
+\node[anchor=west,inner sep=1pt,text=bleu,font=\scriptsize] at (axis cs:0.08,-1.12) {(0,-1)};
+\node[anchor=west,inner sep=1pt,text=bleu,font=\scriptsize] at (axis cs:1.02,0.1) {(1,0)};
+\node[anchor=west,inner sep=1pt,text=bleu,font=\scriptsize] at (axis cs:-1.45,-0.12) {(-1,0)};
+\node[anchor=west,inner sep=1pt,text=bleu,font=\scriptsize] at (axis cs:0.2014,0.483) {1};
+\node[anchor=west,inner sep=1pt,text=bleu,font=\scriptsize] at (axis cs:0.7028,0.383) {y};
+\node[anchor=west,inner sep=1pt,text=bleu,font=\scriptsize] at (axis cs:0.3214,-0.12) {x};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.7228,0.846) {(x,y)};
+\end{axis}
+\end{tikzpicture}
+ \\\hline
 \end{tabular}\end{center}
 
 Nous savons que la coordonnée $x$ du point où le côté terminal coupe
@@ -42,7 +99,23 @@ dans les quadrants \blanc{2.5em}{1} et \blanc{2.5em}{2}, ils auront exactement l
 coordonnée $y$, mais les coordonnées $x$ auront la même
 valeur absolue, avec des signes opposés.
 
-\begin{center}\includegraphics[width=8.78cm]{mau5lesson03-gpimage04}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.3,xmax=1.3,ymin=-1.3,ymax=1.3,xtick=\empty,ytick=\empty,hide axis,width=7.55cm,height=7.55cm]
+\path[fill={rgb,255:red,208;green,128;blue,128},fill opacity=0.45,draw=black,line width=0.70pt] (axis cs:0,0) -- (axis cs:0.7071,0) -- (axis cs:0.7071,0.7071) -- (axis cs:0,0) -- cycle;
+\path[fill={rgb,255:red,208;green,128;blue,128},fill opacity=0.45,draw=black,line width=0.70pt] (axis cs:0,0) -- (axis cs:-0.7071,0) -- (axis cs:-0.7071,0.7071) -- (axis cs:0,0) -- cycle;
+\addplot[color={rgb,255:red,64;green,144;blue,192},line width=0.91pt,no marks] coordinates {(1,0) (0.998,0.0628) (0.9921,0.1253) (0.9823,0.1874) (0.9686,0.2487) (0.9511,0.309) (0.9298,0.3681) (0.9048,0.4258) (0.8763,0.4818) (0.8443,0.5358) (0.809,0.5878) (0.7705,0.6374) (0.729,0.6845) (0.6845,0.729) (0.6374,0.7705) (0.5878,0.809) (0.5358,0.8443) (0.4818,0.8763) (0.4258,0.9048) (0.3681,0.9298) (0.309,0.9511) (0.2487,0.9686) (0.1874,0.9823) (0.1253,0.9921) (0.0628,0.998) (0,1) (-0.0628,0.998) (-0.1253,0.9921) (-0.1874,0.9823) (-0.2487,0.9686) (-0.309,0.9511) (-0.3681,0.9298) (-0.4258,0.9048) (-0.4818,0.8763) (-0.5358,0.8443) (-0.5878,0.809) (-0.6374,0.7705) (-0.6845,0.729) (-0.729,0.6845) (-0.7705,0.6374) (-0.809,0.5878) (-0.8443,0.5358) (-0.8763,0.4818) (-0.9048,0.4258) (-0.9298,0.3681) (-0.9511,0.309) (-0.9686,0.2487) (-0.9823,0.1874) (-0.9921,0.1253) (-0.998,0.0628) (-1,0) (-0.998,-0.0628) (-0.9921,-0.1253) (-0.9823,-0.1874) (-0.9686,-0.2487) (-0.9511,-0.309) (-0.9298,-0.3681) (-0.9048,-0.4258) (-0.8763,-0.4818) (-0.8443,-0.5358) (-0.809,-0.5878) (-0.7705,-0.6374) (-0.729,-0.6845) (-0.6845,-0.729) (-0.6374,-0.7705) (-0.5878,-0.809) (-0.5358,-0.8443) (-0.4818,-0.8763) (-0.4258,-0.9048) (-0.3681,-0.9298) (-0.309,-0.9511) (-0.2487,-0.9686) (-0.1874,-0.9823) (-0.1253,-0.9921) (-0.0628,-0.998) (0,-1) (0.0628,-0.998) (0.1253,-0.9921) (0.1874,-0.9823) (0.2487,-0.9686) (0.309,-0.9511) (0.3681,-0.9298) (0.4258,-0.9048) (0.4818,-0.8763) (0.5358,-0.8443) (0.5878,-0.809) (0.6374,-0.7705) (0.6845,-0.729) (0.729,-0.6845) (0.7705,-0.6374) (0.809,-0.5878) (0.8443,-0.5358) (0.8763,-0.4818) (0.9048,-0.4258) (0.9298,-0.3681) (0.9511,-0.309) (0.9686,-0.2487) (0.9823,-0.1874) (0.9921,-0.1253) (0.998,-0.0628) (1,0)};
+\draw[-{Straight Barb[length=4pt]},color=black,line width=0.56pt] (axis cs:-1.1,0) -- (axis cs:1.1,0);
+\draw[-{Straight Barb[length=4pt]},color=black,line width=0.56pt] (axis cs:0,-1.1) -- (axis cs:0,1.1);
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.7571,0.7871) {45°};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:-0.8071,0.7871) {135°};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.3936,0.08) {45°};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:-0.3936,0.08) {45°};
+\node[anchor=west,inner sep=1pt,font=\tiny] at (axis cs:0.7571,0.9071) {(√2/2,√2/2)};
+\node[anchor=west,inner sep=1pt,font=\tiny] at (axis cs:-1.0571,0.9071) {(-√2/2,√2/2)};
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 $\sin 135\degree =$
 \blanc{14.0em}{$\sin 45\degree = \dfrac{1}{\sqrt{2}} = \dfrac{\sqrt{2}}{2}$}
@@ -59,7 +132,53 @@ $0\degree \leq \theta \leq 360\degree$. Arrondis les réponses au
 dixième de degré près.
 
 \begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
-a) $\sin\theta = -0.7$\par \rouge{$\theta_1 = \sin^{-1}(-0.7)$}\par \rouge{$\theta_1 \approx -44.4\degree + 360\degree$}\par \rouge{$\theta_1 \approx 315.6\degree$}\par \rouge{$\theta_2 = 180\degree + 44.4\degree$}\par \rouge{$\theta_2 \approx 224.4\degree$}\par \imgpaire{5.03cm}{mau5lesson03-gpimage05-blank}{mau5lesson03-gpimage05-fr} & b) $\tan\theta = 2.1$\par \rouge{$\theta_1 = \tan^{-1}(2.1)$}\par \rouge{$\theta_1 \approx 64.5\degree$}\par \rouge{$\theta_2 = 180\degree + 64.5\degree$}\par \rouge{$\theta_2 \approx 244.5\degree$}\par \imgpaire{5.03cm}{mau5lesson03-gpimage06-blank}{mau5lesson03-gpimage06-fr} \\\hline
+a) $\sin\theta = -0.7$\par \rouge{$\theta_1 = \sin^{-1}(-0.7)$}\par \rouge{$\theta_1 \approx -44.4\degree + 360\degree$}\par \rouge{$\theta_1 \approx 315.6\degree$}\par \rouge{$\theta_2 = 180\degree + 44.4\degree$}\par \rouge{$\theta_2 \approx 224.4\degree$}\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.32cm,height=4.32cm]
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\ifenseignant
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:0.7145,-0.6997);
+\draw[-{Straight Barb[length=4pt]},color={rgb,255:red,0;green,160;blue,0},line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.7145,-0.6997);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.7645,-0.7997) {θ\textsubscript{1}=315.6°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:0.55,-0.22) {β=44.4°};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\scriptsize] at (axis cs:-0.7645,-0.7997) {θ\textsubscript{2}=224.4°};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\tiny] at (axis cs:-0.55,-0.22) {β=44.4°};
+\fi
+\end{axis}
+\end{tikzpicture}
+ & b) $\tan\theta = 2.1$\par \rouge{$\theta_1 = \tan^{-1}(2.1)$}\par \rouge{$\theta_1 \approx 64.5\degree$}\par \rouge{$\theta_2 = 180\degree + 64.5\degree$}\par \rouge{$\theta_2 \approx 244.5\degree$}\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.32cm,height=4.32cm]
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\ifenseignant
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:0.4305,0.9026);
+\draw[-{Straight Barb[length=4pt]},color={rgb,255:red,0;green,160;blue,0},line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.4305,-0.9026);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.6105,0.9226) {θ\textsubscript{1}=64.5°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:0.3552,0.2241) {β=64.5°};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\scriptsize] at (axis cs:-0.6105,-1.0226) {θ\textsubscript{2}=244.5°};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\tiny] at (axis cs:-0.3552,-0.2241) {β=64.5°};
+\fi
+\end{axis}
+\end{tikzpicture}
+ \\\hline
 \end{tabular}\end{center}
 
 \Needspace{5\baselineskip}\etiq{Exemple 2 :} Le point $(-7,19)$ se trouve sur le côté terminal.
@@ -67,7 +186,27 @@ Détermine l'angle du côté terminal (angle principal, $\theta$) et
 détermine l'angle aigu associé (angle de référence, $\beta$).
 
 \begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
-\rouge{$\beta = \tan^{-1}\left(\dfrac{19}{7}\right)$}\par \rouge{$\beta \approx 70\degree$}\par \rouge{$\theta = 180\degree - 70\degree$}\par \rouge{$\theta \approx 110\degree$} & \imgpaire{5.49cm}{mau5lesson03-gpimage07-blank}{mau5lesson03-gpimage07} \\\hline
+\rouge{$\beta = \tan^{-1}\left(\dfrac{19}{7}\right)$}\par \rouge{$\beta \approx 70\degree$}\par \rouge{$\theta = 180\degree - 70\degree$}\par \rouge{$\theta \approx 110\degree$} & 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-10,xmax=10,ymin=-5,ymax=21,xtick=\empty,ytick=\empty,hide axis,width=4.72cm,height=5.11cm]
+\draw[color=black,line width=0.91pt] (axis cs:-9,0) -- (axis cs:9,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-4) -- (axis cs:0,20);
+\ifenseignant
+\draw[color=reponse,line width=0.84pt,dashed] (axis cs:-7,19) -- (axis cs:-7,0);
+\draw[color=reponse,line width=0.84pt,dashed] (axis cs:-7,0) -- (axis cs:0,0);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:-7,19);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-8.3,12) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:6,16) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-6,-2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:6,-2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-7,20.4) {(-7,19)};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-8,10) {19};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-3.5,-1.3) {7};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.3,0.9) {θ};
+\fi
+\end{axis}
+\end{tikzpicture}
+ \\\hline
 \end{tabular}\end{center}
 
 \Needspace{5\baselineskip}\etiq{Exemple 3 :} Le point $P(5,11)$ se trouve sur le côté terminal
@@ -77,7 +216,28 @@ rapports trigonométriques primaires pour l'angle $\theta$, puis
 calcule $\theta$ au dixième de degré près.
 
 \begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
-\rouge{$5^2 + 11^2 = r^2$}\par \rouge{$r^2 = 146$}\par \rouge{$r = \sqrt{146}$}\par \rouge{$\sin\theta = \dfrac{11}{\sqrt{146}}$}\par \rouge{$\cos\theta = \dfrac{5}{\sqrt{146}}$}\par \rouge{$\tan\theta = \dfrac{11}{5}$}\par \rouge{$\theta = \tan^{-1}\left(\dfrac{11}{5}\right)$}\par \rouge{$\theta \approx 65.6\degree$} & \imgpaire{5.94cm}{mau5lesson03-gpimage08-blank}{mau5lesson03-gpimage08} \\\hline
+\rouge{$5^2 + 11^2 = r^2$}\par \rouge{$r^2 = 146$}\par \rouge{$r = \sqrt{146}$}\par \rouge{$\sin\theta = \dfrac{11}{\sqrt{146}}$}\par \rouge{$\cos\theta = \dfrac{5}{\sqrt{146}}$}\par \rouge{$\tan\theta = \dfrac{11}{5}$}\par \rouge{$\theta = \tan^{-1}\left(\dfrac{11}{5}\right)$}\par \rouge{$\theta \approx 65.6\degree$} & 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-7,xmax=13,ymin=-6,ymax=13,xtick=\empty,ytick=\empty,hide axis,width=5.11cm,height=4.72cm]
+\draw[color=black,line width=0.91pt] (axis cs:-6,0) -- (axis cs:12,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-5) -- (axis cs:0,12);
+\ifenseignant
+\draw[color=reponse,line width=0.84pt,dashed] (axis cs:5,11) -- (axis cs:5,0);
+\draw[color=reponse,line width=0.84pt,dashed] (axis cs:5,0) -- (axis cs:0,0);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:5,11);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-4,9) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:9,9) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-4,-3) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:9,-3) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:5,12) {(5,11)};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:2,6.2) {r};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:5.6,5.5) {11};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:2.3,-1) {5};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:1.2,0.8) {θ};
+\fi
+\end{axis}
+\end{tikzpicture}
+ \\\hline
 \end{tabular}\end{center}
 
 \Needspace{5\baselineskip}\etiq{Exemple 4 :} Résous l'équation suivante pour
@@ -91,6 +251,29 @@ $\theta_1 \approx 109.5\degree$\par
 $\theta_2 = 360\degree - 109.5\degree$\par
 $\theta_2 \approx 250.5\degree$}
 
-\begin{center}\imgpaire{5.03cm}{mau5lesson03-gpimage09-blank}{mau5lesson03-gpimage09-fr}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.32cm,height=4.32cm]
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\ifenseignant
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.3338,0.9426);
+\draw[-{Straight Barb[length=4pt]},color={rgb,255:red,0;green,160;blue,0},line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.3338,-0.9426);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.4338,1.0626) {θ\textsubscript{1}=109.5°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:-0.343,0.2424) {β=70.5°};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\scriptsize] at (axis cs:-0.4538,-1.0626) {θ\textsubscript{2}=250.5°};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\tiny] at (axis cs:-0.343,-0.2424) {β=70.5°};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 \end{document}

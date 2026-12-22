@@ -6,7 +6,6 @@ on:
     paths:
       - 'unite*/**.tex'
       - 'examen/**.tex'
-      - 'graphiques/**'
       - 'mmebernatchez.cls'
       - 'build.sh'
   workflow_dispatch:
@@ -22,7 +21,7 @@ jobs:
       - name: Installer LaTeX
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends texlive-xetex texlive-latex-extra texlive-pictures texlive-lang-french texlive-fonts-recommended zip gnuplot-nox
+          sudo apt-get install -y -qq --no-install-recommends texlive-xetex texlive-latex-extra texlive-pictures texlive-lang-french texlive-fonts-recommended zip
           mkdir -p ~/.fonts && cp fonts/*.ttf ~/.fonts/ && fc-cache -f
       - name: Compiler toutes les unités
         run: ./build.sh
@@ -30,6 +29,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add pdf dist graphiques
+          git add pdf dist
           git diff --cached --quiet || git commit -m "PDF recompilés [skip ci]"
           git push

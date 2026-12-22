@@ -1,13 +1,37 @@
 \documentclass{mmebernatchez}
 \lecon{Révision}\titrelecon{Unité 5 — la trigonométrie}\typedoc{Révision d'examen}\credit{Kyle Jensen (jensenmath.ca)}
-\graphicspath{{./}{graphiques/examen/}}
 \begin{document}
 
 \Needspace{5\baselineskip}\num{1)} Dessine les deux triangles spéciaux vus dans cette unité.
 Assure-toi d'identifier tous les angles et toutes les longueurs de
 côtés.
 
-\rep{178pt}{\begin{center}\imgsol{10.88cm}{mafcreview05-gpimage01}\end{center}}
+\rep{178pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.3,xmax=2.6,ymin=-0.3,ymax=1.9,xtick=\empty,ytick=\empty,hide axis,width=9.36cm,height=4.90cm]
+\ifenseignant
+\path[draw=reponse,line width=0.70pt] (axis cs:0,0) rectangle (axis cs:0.1,0.1);
+\path[draw=reponse,line width=0.70pt] (axis cs:1.6,0) rectangle (axis cs:1.7,0.1);
+\draw[color=reponse,line width=1.05pt] (axis cs:0,0) -- (axis cs:1,0);
+\draw[color=reponse,line width=1.05pt] (axis cs:1,0) -- (axis cs:0,1.73);
+\draw[color=reponse,line width=1.05pt] (axis cs:0,1.73) -- (axis cs:0,0);
+\draw[color=reponse,line width=1.05pt] (axis cs:1.6,0) -- (axis cs:2.6,0);
+\draw[color=reponse,line width=1.05pt] (axis cs:2.6,0) -- (axis cs:1.6,1);
+\draw[color=reponse,line width=1.05pt] (axis cs:1.6,1) -- (axis cs:1.6,0);
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:0.15,1.61) {30°};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:0.72,0.1) {60°};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:0.5,-0.15) {1};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-0.2,0.865) {√3};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:0.62,0.865) {2};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.77,0.9) {45°};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:2.32,0.1) {45°};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.45,0.5) {1};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:2.1,-0.15) {1};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:2.23,0.5) {√2};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}}
 
 \Needspace{5\baselineskip}\num{2)} Trouve l'angle de référence pour les angles obtus suivants.
 
@@ -15,12 +39,44 @@ côtés.
 
 \rep{220pt}{$-137^\circ + 360^\circ = 223^\circ$, qui se trouve dans le
 quadrant III\par
-\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage02-fr}\end{center}\par
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.7314,-0.682);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.863,-0.805) {223°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:0.35,-0.22) {β=43°};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\beta = 223^\circ - 180^\circ = 43^\circ$}
 
 \Needspace{5\baselineskip}b) $\theta = 330^\circ$
 
-\rep{199pt}{\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage03-fr}\end{center}\par
+\rep{199pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:0.866,-0.5);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:1.022,-0.59) {330°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:0.55,-0.22) {β=30°};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\beta = 360^\circ - 330^\circ = 30^\circ$}
 
 \Needspace{5\baselineskip}\num{3)} Détermine la valeur exacte du sinus et du cosinus de chaque
@@ -28,13 +84,51 @@ angle.
 
 \Needspace{5\baselineskip}a) $\theta = 330^\circ$
 
-\rep{237pt}{\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage04-fr}\end{center}\par
+\rep{237pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:0.866,-0.5);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.996,-0.575) {330};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\sin 330^\circ = -\sin 30^\circ = -\dfrac{1}{2}$\par
 $\cos 330^\circ = \cos 30^\circ = \dfrac{\sqrt{3}}{2}$}
 
 \Needspace{5\baselineskip}b) $\theta = 135^\circ$
 
-\rep{237pt}{\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage05-fr}\end{center}\par
+\rep{237pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.7071,0.7071);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.813,0.813) {135};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\sin 135^\circ = \sin 45^\circ = \dfrac{1}{\sqrt{2}}$\par
 $\cos 135^\circ = -\cos 45^\circ = -\dfrac{1}{\sqrt{2}}$}
 
@@ -52,26 +146,106 @@ près.
 
 \rep{249pt}{$\theta_1 = \tan^{-1}(-0.32) = -17.7^\circ = 342.3^\circ$\par
 $\theta_2 = 180^\circ - 17.7^\circ = 162.3^\circ$\par
-\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage06-fr}\end{center}\par
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:0.9527,-0.304);
+\draw[-{Straight Barb[length=4pt]},color={rgb,255:red,0;green,160;blue,0},line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.9527,0.304);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.05,-0.55) {θ\textsubscript{1}=342.3°};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\tiny] at (axis cs:-1.05,0.55) {θ\textsubscript{2}=162.3°};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\tan 342.3^\circ = \tan 162.3^\circ = -0.32$}
 
 \Needspace{5\baselineskip}b) $\sin\theta = -0.46$
 
 \rep{249pt}{$\theta_1 = \sin^{-1}(-0.46) = -27.4^\circ = 332.6^\circ$\par
 $\theta_2 = 180^\circ + 27.4^\circ = 207.4^\circ$\par
-\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage07-fr}\end{center}\par
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:0.8878,-0.4602);
+\draw[-{Straight Barb[length=4pt]},color={rgb,255:red,0;green,160;blue,0},line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.8878,-0.4602);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.05,-0.55) {θ\textsubscript{1}=332.6°};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\tiny] at (axis cs:-1.05,-0.55) {θ\textsubscript{2}=207.4°};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\sin 332.6^\circ = \sin 207.4^\circ = -0.46$}
 
 \Needspace{5\baselineskip}\num{6)} Énonce chaque valeur exacte à l'aide des triangles spéciaux.
 
 \Needspace{5\baselineskip}a) $\sin 225^\circ$
 
-\rep{207pt}{\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage08-fr}\end{center}\par
+\rep{207pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.7071,-0.7071);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.813,-0.813) {225};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\sin 225^\circ = -\sin 45^\circ = -\dfrac{1}{\sqrt{2}}$}
 
 \Needspace{5\baselineskip}b) $\cot 300^\circ$
 
-\rep{233pt}{\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage09-fr}\end{center}\par
+\rep{233pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:0.5,-0.866);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.575,-0.996) {300};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\cot 300^\circ = \dfrac{1}{\tan 300^\circ} = -\dfrac{1}{\tan 60^\circ} = -\dfrac{1}{\sqrt{3}}$}
 
 \Needspace{5\baselineskip}\num{7)} Trouve la valeur exacte des rapports trigonométriques suivants à
@@ -79,17 +253,74 @@ l'aide des triangles spéciaux et de la définition des fonctions inverses.
 
 \Needspace{5\baselineskip}a) $\sec 120^\circ$
 
-\rep{233pt}{\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage10-fr}\end{center}\par
+\rep{233pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.5,0.866);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.575,0.996) {120};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\sec 120^\circ = \dfrac{1}{\cos 120^\circ} = \dfrac{1}{-\cos 60^\circ} = \dfrac{1}{-\frac{1}{2}} = -2$}
 
 \Needspace{5\baselineskip}b) $\csc 150^\circ$
 
-\rep{233pt}{\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage11-fr}\end{center}\par
+\rep{233pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.866,0.5);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.996,0.575) {150};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\csc 150^\circ = \dfrac{1}{\sin 150^\circ} = \dfrac{1}{\sin 30^\circ} = \dfrac{1}{\frac{1}{2}} = 2$}
 
 \Needspace{5\baselineskip}c) $\cot 225^\circ$
 
-\rep{233pt}{\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage12-fr}\end{center}\par
+\rep{233pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.7071,-0.7071);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.813,-0.813) {225};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\cot 225^\circ = \dfrac{1}{\tan 225^\circ} = \dfrac{1}{\tan 45^\circ} = \dfrac{1}{1} = 1$}
 
 \Needspace{5\baselineskip}\num{8)} Détermine deux angles entre 0 et 360\textdegree{} qui ont la valeur de
@@ -99,14 +330,56 @@ fonction trigonométrique suivante.
 
 \rep{258pt}{$\theta_1 = \sin^{-1}\left(\dfrac{\sqrt{3}}{2}\right) = 60^\circ$\par
 $\theta_2 = 180^\circ - 60^\circ = 120^\circ$\par
-\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage13-fr}\end{center}\par
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:0.5,0.866);
+\draw[-{Straight Barb[length=4pt]},color={rgb,255:red,0;green,160;blue,0},line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.5,0.866);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.575,0.996) {60};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\scriptsize] at (axis cs:-0.575,0.996) {120};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\sin 60^\circ = \sin 120^\circ = \dfrac{\sqrt{3}}{2}$}
 
 \Needspace{5\baselineskip}b) $\tan\vartheta = -\sqrt{3}$
 
 \rep{258pt}{$\theta_1 = \tan^{-1}(-\sqrt{3}) = -60^\circ = 300^\circ$\par
 $\theta_2 = 180^\circ - 60^\circ = 120^\circ$\par
-\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage14-fr}\end{center}\par
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.5,0.866);
+\draw[-{Straight Barb[length=4pt]},color={rgb,255:red,0;green,160;blue,0},line width=1.40pt] (axis cs:0,0) -- (axis cs:0.5,-0.866);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.575,0.996) {120};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\scriptsize] at (axis cs:0.575,-0.996) {300};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\tan 300^\circ = \tan 120^\circ = -\sqrt{3}$}
 
 \Needspace{5\baselineskip}\num{9)} L'un des rapports trigonométriques primaires d'un angle est
@@ -115,12 +388,56 @@ Trouve les deux autres rapports trigonométriques primaires.
 
 \Needspace{5\baselineskip}a) $\cos A = -\dfrac{8}{17}$, deuxième quadrant
 
-\rep{207pt}{\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage15-fr}\end{center}\par
+\rep{207pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.6118,1.1471);
+\draw[color=reponse,line width=0.70pt,dashed] (axis cs:-0.6118,1.1471) -- (axis cs:-0.6118,0);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.306,-0.13) {8};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.762,0.574) {15};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.441,0.754) {17};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\sin A = \dfrac{15}{17}$ $\quad$ $\tan A = -\dfrac{15}{8}$}
 
 \Needspace{5\baselineskip}b) $\sin B = -\dfrac{4}{5}$, troisième quadrant
 
-\rep{207pt}{\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage16-fr}\end{center}\par
+\rep{207pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.78,-1.04);
+\draw[color=reponse,line width=0.70pt,dashed] (axis cs:-0.78,-1.04) -- (axis cs:-0.78,0);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.39,0.13) {3};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.93,-0.52) {4};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.525,-0.34) {5};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\cos B = -\dfrac{3}{5}$ $\quad$ $\tan B = \dfrac{4}{3}$}
 
 \Needspace{5\baselineskip}\num{10)} Chaque point se trouve sur le bras terminal d'un angle en
@@ -129,20 +446,76 @@ rapports trigonométriques de l'angle.
 
 \Needspace{5\baselineskip}a) $P(-3, 4)$
 
-\rep{288pt}{\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage17-fr}\end{center}\par
+\rep{288pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.78,1.04);
+\draw[color=reponse,line width=0.70pt,dashed] (axis cs:-0.78,1.04) -- (axis cs:-0.78,0);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.39,-0.13) {3};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.93,0.52) {4};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.525,0.7) {5};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\sin\theta = \dfrac{4}{5}$ $\quad$ $\cos\theta = -\dfrac{3}{5}$ $\quad$ $\tan\theta = -\dfrac{4}{3}$\par
 $\csc\theta = \dfrac{5}{4}$ $\quad$ $\sec\theta = -\dfrac{5}{3}$ $\quad$ $\cot\theta = -\dfrac{3}{4}$}
 
 \Needspace{5\baselineskip}b) $Q(-12, -5)$
 
-\rep{288pt}{\begin{center}\imgsol{5.70cm}{mafcreview05-gpimage18-fr}\end{center}\par
+\rep{288pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.90cm,height=4.90cm]
+\ifenseignant
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:-1.2,-0.5);
+\draw[color=reponse,line width=0.70pt,dashed] (axis cs:-1.2,-0.5) -- (axis cs:-1.2,0);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.6,0.13) {12};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.35,-0.25) {5};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.735,-0.07) {13};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}\par
 $\sin\theta = -\dfrac{5}{13}$ $\quad$ $\cos\theta = -\dfrac{12}{13}$ $\quad$ $\tan\theta = \dfrac{5}{12}$\par
 $\csc\theta = -\dfrac{13}{5}$ $\quad$ $\sec\theta = -\dfrac{13}{12}$ $\quad$ $\cot\theta = \dfrac{12}{5}$}
 
 \Needspace{5\baselineskip}\num{11)} L'ombre d'un arbre de 18,5 m de hauteur mesure 10,2 m de
 longueur. Détermine l'angle d'élévation du soleil.
 
-\begin{center}\includegraphics[width=6.22cm]{mafcreview05-gpimage19}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.3,xmax=1.4,ymin=-0.3,ymax=1.9,xtick=\empty,ytick=\empty,hide axis,width=5.35cm,height=4.46cm]
+\path[draw=black,line width=0.70pt] (axis cs:1,0) rectangle (axis cs:1.1,0.1);
+\draw[color=black,line width=1.05pt] (axis cs:0,0) -- (axis cs:1.1,0);
+\draw[color=black,line width=1.05pt] (axis cs:1.1,0) -- (axis cs:0,1.73);
+\draw[color=black,line width=1.05pt] (axis cs:0,1.73) -- (axis cs:0,0);
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-0.22,0.865) {18.5};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:0.55,-0.15) {10.2};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:0.22,0.08) {θ};
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 \rep{61pt}{$\tan\theta = \dfrac{18.5}{10.2} \implies \theta = \tan^{-1} \left(\dfrac{18.5}{10.2}\right) = 61.1^\circ$}
 
@@ -150,7 +523,26 @@ longueur. Détermine l'angle d'élévation du soleil.
 
 \Needspace{5\baselineskip}a)
 
-\begin{center}\imgpaire{6.73cm}{mafcreview05-gpimage20-blank}{mafcreview05-gpimage20}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.3,xmax=3.1,ymin=-0.3,ymax=2.1,xtick=\empty,ytick=\empty,hide axis,width=5.79cm,height=4.90cm]
+\draw[color=black,line width=1.05pt] (axis cs:0,0) -- (axis cs:2.8,0);
+\draw[color=black,line width=1.05pt] (axis cs:2.8,0) -- (axis cs:-0.964,1.868);
+\draw[color=black,line width=1.05pt] (axis cs:-0.964,1.868) -- (axis cs:0,0);
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-1.114,1.948) {C};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-0.18,-0.08) {A};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:2.92,-0.05) {B};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-0.782,0.934) {21 cm};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:1.168,1.014) {42 cm};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:1.4,-0.15) {28 cm};
+\ifenseignant
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.42,0.22) {117.3°};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:2.25,0.18) {26.4°};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.814,1.568) {36.3°};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 \rep{137pt}{$\cos A = \dfrac{42^2 - 21^2 - 28^2}{-2(21)(28)} = -0.458333 \implies \angle A = 117.3^\circ$\par
 $\cos B = \dfrac{21^2 - 42^2 - 28^2}{-2(42)(28)} = 0.895833 \implies \angle B = 26.4^\circ$\par
@@ -158,7 +550,23 @@ $\angle C = 180^\circ - 117.3^\circ - 26.4^\circ = 36.3^\circ$}
 
 \Needspace{5\baselineskip}b)
 
-\begin{center}\includegraphics[width=6.22cm]{mafcreview05-gpimage21}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.3,xmax=2.3,ymin=-0.3,ymax=1.3,xtick=\empty,ytick=\empty,hide axis,width=5.35cm,height=4.01cm]
+\path[draw=black,line width=0.70pt] (axis cs:1.9,0) rectangle (axis cs:2,0.1);
+\draw[color=black,line width=1.05pt] (axis cs:0,0) -- (axis cs:2,0);
+\draw[color=black,line width=1.05pt] (axis cs:2,0) -- (axis cs:2,1.019);
+\draw[color=black,line width=1.05pt] (axis cs:2,1.019) -- (axis cs:0,0);
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-0.15,-0.08) {A};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:2.08,-0.1) {B};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:2.08,1.069) {C};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.3,0.1) {27°};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:2.1,0.5095) {9 m};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:0.85,0.5895) {b};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:1,-0.14) {c};
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 \rep{86pt}{$\sin 27^\circ = \dfrac{9}{b} \implies b = \dfrac{9}{\sin 27^\circ} = 19.8$ m\par
 $\tan 27^\circ = \dfrac{9}{c} \implies c = \dfrac{9}{\tan 27^\circ} = 17.7$ m\par
@@ -171,7 +579,34 @@ deuxième maison. L'angle entre les deux maisons, du point de vue de
 Rhonda, est de 64\textdegree{}. Trouve l'angle d'élévation si Rhonda regarde vers le
 haut en direction de Dave.
 
-\begin{center}\imgpaire{8.29cm}{mafcreview05-gpimage22-blank-fr}{mafcreview05-gpimage22-fr}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-3,xmax=3.4,ymin=-1.3,ymax=1.6,xtick=\empty,ytick=\empty,hide axis,width=7.13cm,height=5.35cm]
+\draw[color=black,line width=0.70pt] (axis cs:-2.2,0.55) -- (axis cs:2.3,0.15);
+\draw[color=black,line width=0.70pt] (axis cs:-2.2,0.55) -- (axis cs:0.1,-0.85);
+\draw[color=black,line width=0.70pt] (axis cs:2.3,0.15) -- (axis cs:0.1,-0.85);
+\draw[color=black,line width=0.70pt] (axis cs:0.05,0.35) -- (axis cs:0.05,1.3);
+\node[anchor=east,inner sep=1pt,font=\scriptsize] at (axis cs:-2.3,0.72) {Maison 1};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:2.4,0.25) {Maison 2};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:0.05,-1.02) {Rhonda};
+\node[anchor=east,inner sep=1pt,font=\scriptsize] at (axis cs:0,1.47) {Dave};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:-1.4,-0.15) {4.6 km};
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:1.3,-0.35) {3.4 km};
+\ifenseignant
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.17,0.825) {400m = 0.4km};
+\fi
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.35,-0.68) {64°};
+\ifenseignant
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.12,0.3) {D};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:-1.075,0.59) {2.18 km};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.175,0.39) {2.18 km};
+\fi
+\ifenseignant\else
+\node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.17,0.825) {400m};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 \rep{226pt}{Distance entre les deux maisons : $b^2 = 4.6^2 + 3.4^2 - 2(4.6)(3.4) \cos 64^\circ \implies b = 4.36$ km, donc chaque moitié est de 2,18 km.\par
 L'angle entre Rhonda-Maison2 et Rhonda-Maison1 est de 64\textdegree{}, donc l'angle à

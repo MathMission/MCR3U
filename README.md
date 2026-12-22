@@ -15,7 +15,7 @@ Matériel de cours de Mme Bernatchez (séquence inspirée de Kyle Jensen, jensen
 
 ## Fichiers
 - `uniteN/N.N_notes.tex`, `N.N_devoir.tex`, `N.R_revision.tex` : **une seule source** par document. La compilation donne la version élève (espaces à compléter) et la version enseignante (réponses en rouge).
-- `graphiques/uniteN/*.gp` : chaque graphique est un script gnuplot (le PDF du graphique est à côté). Modifier le script, puis `./graphiques/render.sh`.
+- Les graphiques sont écrits en pgfplots directement dans chaque fichier `.tex` (`\begin{axis}`). Les éléments de solution sont entre `\ifenseignant ... \fi` : ils apparaissent en rouge seulement dans la version enseignante. Ils ont été traduits des scripts gnuplot de Jensen avec `outils/gp2tikz.py`.
 - `outils/conv.py` : le script qui a converti les anciens documents (.rst du projet claudegrab) vers ce format.
 
 ## Compiler

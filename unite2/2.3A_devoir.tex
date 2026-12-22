@@ -1,12 +1,32 @@
 \documentclass{mmebernatchez}
 \lecon{2.3A}\titrelecon{Simplifier, multiplier et diviser des expressions rationnelles}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
-\graphicspath{{./}{graphiques/unite2/}}
 \begin{document}
 
 \Needspace{5\baselineskip}\num{1)} Énonce les restrictions pour chaque fonction.
 
 \begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|}\hline
-a) $f(x) = \dfrac{x^2-5x+6}{x-3}$\par \includegraphics[width=3.69cm]{mau2worksheet03-1-gpimage01}\par \rouge{$x \neq 3$} & b) $f(x) = \dfrac{-(x^2+x-2)}{3x+6}$\par \includegraphics[width=3.69cm]{mau2worksheet03-1-gpimage02}\par \rouge{$x \neq -2$} & c) $f(x) = \dfrac{2\sqrt{x-1}(x-5)}{x-5}$\par \includegraphics[width=3.69cm]{mau2worksheet03-1-gpimage03}\par \rouge{$x \geq 1$, $x \neq 5$} & d) $f(x) = \dfrac{x^2+4x+3}{x^2+5x+6}$\par \includegraphics[width=3.69cm]{mau2worksheet03-1-gpimage04}\par \rouge{$x \neq -2, -3$} \\\hline
+a) $f(x) = \dfrac{x^2-5x+6}{x-3}$\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-2.5,xmax=5.5,ymin=-3,ymax=3,xtick={-2,0,2,4},ytick={-2,0,2},grid=both,width=3.17cm,height=2.74cm]
+\end{axis}
+\end{tikzpicture}
+\par \rouge{$x \neq 3$} & b) $f(x) = \dfrac{-(x^2+x-2)}{3x+6}$\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-5,xmax=5,ymin=-3,ymax=3,xtick={-4,0,4},minor xtick={-2,2},ytick={-2,0,2},grid=both,width=3.17cm,height=2.74cm]
+\end{axis}
+\end{tikzpicture}
+\par \rouge{$x \neq -2$} & c) $f(x) = \dfrac{2\sqrt{x-1}(x-5)}{x-5}$\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-2.5,xmax=6.5,ymin=-2.5,ymax=5,xtick={0,4},minor xtick={-2,2,6},ytick={0,4},minor ytick={-2,2},grid=both,width=3.17cm,height=2.74cm]
+\end{axis}
+\end{tikzpicture}
+\par \rouge{$x \geq 1$, $x \neq 5$} & d) $f(x) = \dfrac{x^2+4x+3}{x^2+5x+6}$\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-7,xmax=3,ymin=-3,ymax=5,xtick={-4,0},ytick={0,4},minor ytick={-2,2},grid=both,width=3.17cm,height=2.74cm]
+\draw[color=black,line width=0.70pt,dashed] (axis cs:-2,-3) -- (axis cs:-2,5);
+\end{axis}
+\end{tikzpicture}
+\par \rouge{$x \neq -2, -3$} \\\hline
 \end{tabular}\end{center}
 
 \Needspace{5\baselineskip}\num{2)} Simplifie chaque expression et énonce toutes les restrictions sur

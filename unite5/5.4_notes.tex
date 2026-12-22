@@ -1,6 +1,5 @@
 \documentclass{mmebernatchez}
 \lecon{5.4}\titrelecon{Les rapports trigonométriques inverses}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
-\graphicspath{{./}{graphiques/unite5/}}
 \begin{document}
 
 Les rapports trigonométriques inverses sont les inverses des rapports
@@ -17,7 +16,39 @@ $\tan\theta = \dfrac{oppos\acute{e}}{adjacent}$ & $cotangente = \dfrac{1}{\tan\t
 N'oublie pas tes triangles spéciaux :
 
 \begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
-45-45-90 :\par \includegraphics[width=7.69cm]{mau5lesson04-gpimage01} & 30-60-90 :\par \includegraphics[width=7.69cm]{mau5lesson04-gpimage02} \\\hline
+45-45-90 :\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.3,xmax=4.3,ymin=-0.3,ymax=3.3,xtick=\empty,ytick=\empty,hide axis,width=6.61cm,height=5.07cm]
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:0,3);
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:4,0);
+\draw[color=black,line width=1.40pt] (axis cs:0,3) -- (axis cs:4,0);
+\draw[color=black,line width=1.05pt] (axis cs:0,0.3) -- (axis cs:0.3,0.3);
+\draw[color=black,line width=1.05pt] (axis cs:0.3,0.3) -- (axis cs:0.3,0);
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:0.4,2.6) {45°};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3.3,0.3) {45°};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:-0.25,1.5) {1};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1.9,2) {√2};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:2,-0.25) {1};
+\end{axis}
+\end{tikzpicture}
+ & 30-60-90 :\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.3,xmax=1.3,ymin=-0.3,ymax=2.1,xtick=\empty,ytick=\empty,hide axis,width=6.61cm,height=5.73cm]
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:1,0);
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:0,1.732);
+\draw[color=black,line width=1.40pt] (axis cs:0,1.732) -- (axis cs:1,0);
+\draw[color=black,line width=1.05pt,dashed] (axis cs:0,0) -- (axis cs:-1,0);
+\draw[color=black,line width=1.05pt,dashed] (axis cs:0,1.732) -- (axis cs:-1,0);
+\draw[color=black,line width=1.05pt] (axis cs:0,0.3) -- (axis cs:0.3,0.3);
+\draw[color=black,line width=1.05pt] (axis cs:0.3,0.3) -- (axis cs:0.3,0);
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:-0.15,1.6) {30°};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:0.82,0.15) {60°};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:-0.17,0.9) {√3};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:0.62,0.9) {2};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:0.5,-0.25) {1};
+\end{axis}
+\end{tikzpicture}
+ \\\hline
 \end{tabular}\end{center}
 
 \Needspace{5\baselineskip}\etiq{Exemple 1 :} Complète le tableau suivant. Donne les valeurs exactes
@@ -37,14 +68,98 @@ d'un angle en position standard. Détermine les expressions exactes des
 six rapports trigonométriques de l'angle.
 
 \begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.376\linewidth}|>{\raggedright\arraybackslash}p{0.564\linewidth}|}\hline
-\imgpaire{4.57cm}{mau5lesson04-gpimage03-blank}{mau5lesson04-gpimage03} & \rouge{$r^2 = 12^2 + 9^2$}\par \rouge{$r^2 = 225$}\par \rouge{$r = 15$}\par \rouge{$\sin\theta = \dfrac{12}{15}$—$\csc\theta = \dfrac{15}{12}$}\par \rouge{$\cos\theta = -\dfrac{9}{15}$—$\sec\theta = -\dfrac{15}{9}$}\par \rouge{$\tan\theta = -\dfrac{12}{9}$—$\cot\theta = -\dfrac{9}{12}$} \\\hline
+
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-15.6,xmax=15.6,ymin=-15.6,ymax=15.6,xtick=\empty,ytick=\empty,hide axis,width=3.93cm,height=3.93cm]
+\draw[color=black,line width=0.91pt] (axis cs:-14.82,0) -- (axis cs:14.82,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-14.82) -- (axis cs:0,14.82);
+\ifenseignant
+\draw[color=reponse,line width=0.84pt,dashed] (axis cs:-9,12) -- (axis cs:-9,0);
+\draw[color=reponse,line width=0.84pt,dashed] (axis cs:-9,0) -- (axis cs:0,0);
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:-9,12);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-14.04,14.04) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:14.04,14.04) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-14.04,-14.04) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:14.04,-14.04) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-10,13) {(-9,12)};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-10.872,6) {12};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-4.5,-1.56) {9};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.872,1.248) {θ};
+\fi
+\ifenseignant\else
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:-14.04,14.04) {S};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:14.04,14.04) {A};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:-14.04,-14.04) {T};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:14.04,-14.04) {C};
+\fi
+\end{axis}
+\end{tikzpicture}
+ & \rouge{$r^2 = 12^2 + 9^2$}\par \rouge{$r^2 = 225$}\par \rouge{$r = 15$}\par \rouge{$\sin\theta = \dfrac{12}{15}$—$\csc\theta = \dfrac{15}{12}$}\par \rouge{$\cos\theta = -\dfrac{9}{15}$—$\sec\theta = -\dfrac{15}{9}$}\par \rouge{$\tan\theta = -\dfrac{12}{9}$—$\cot\theta = -\dfrac{9}{12}$} \\\hline
 \end{tabular}\end{center}
 
 \Needspace{5\baselineskip}\etiq{Exemple 3 :} Résous les équations suivantes pour
 $0\degree \leq \theta \leq 90\degree$
 
 \begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
-a) $\csc\theta = 8$\par \rouge{$\sin\theta = \dfrac{1}{8}$}\par \rouge{$\theta_1 = \sin^{-1}\left(\dfrac{1}{8}\right)$}\par \rouge{$\theta_1 \approx 7.2\degree$}\par \rouge{$\theta_2 = 180\degree - 7.2\degree$}\par \rouge{$\theta_2 \approx 172.8\degree$}\par \imgpaire{5.03cm}{mau5lesson04-gpimage04-blank-fr}{mau5lesson04-gpimage04-fr} & b) $\sec\theta = \dfrac{5}{2}$\par \rouge{$\cos\theta = \dfrac{2}{5}$}\par \rouge{$\theta_1 = \cos^{-1}\left(\dfrac{2}{5}\right)$}\par \rouge{$\theta_1 \approx 66.4\degree$}\par \rouge{$\theta_2 = 360\degree - 66.4\degree$}\par \rouge{$\theta_2 \approx 293.6\degree$}\par \imgpaire{5.03cm}{mau5lesson04-gpimage05-blank-fr}{mau5lesson04-gpimage05-fr} \\\hline
+a) $\csc\theta = 8$\par \rouge{$\sin\theta = \dfrac{1}{8}$}\par \rouge{$\theta_1 = \sin^{-1}\left(\dfrac{1}{8}\right)$}\par \rouge{$\theta_1 \approx 7.2\degree$}\par \rouge{$\theta_2 = 180\degree - 7.2\degree$}\par \rouge{$\theta_2 \approx 172.8\degree$}\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.32cm,height=4.32cm]
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\ifenseignant
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:0.9921,0.1253);
+\draw[-{Straight Barb[length=4pt]},color={rgb,255:red,0;green,160;blue,0},line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.9921,0.1253);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.9421,0.2453) {θ\textsubscript{1}=7.2°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:0.4192,0.0264) {β=7.2°};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\scriptsize] at (axis cs:-0.8921,0.2453) {θ\textsubscript{2}=172.8°};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\tiny] at (axis cs:-0.4192,0.0264) {β=7.2°};
+\fi
+\ifenseignant\else
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\fi
+\end{axis}
+\end{tikzpicture}
+ & b) $\sec\theta = \dfrac{5}{2}$\par \rouge{$\cos\theta = \dfrac{2}{5}$}\par \rouge{$\theta_1 = \cos^{-1}\left(\dfrac{2}{5}\right)$}\par \rouge{$\theta_1 \approx 66.4\degree$}\par \rouge{$\theta_2 = 360\degree - 66.4\degree$}\par \rouge{$\theta_2 \approx 293.6\degree$}\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.32cm,height=4.32cm]
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\ifenseignant
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:0.4003,0.9164);
+\draw[-{Straight Barb[length=4pt]},color={rgb,255:red,0;green,160;blue,0},line width=1.40pt] (axis cs:0,0) -- (axis cs:0.4003,-0.9164);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.3503,1.0364) {θ\textsubscript{1}=66.4°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:0.3514,0.23) {β=66.4°};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\scriptsize] at (axis cs:0.3503,-1.0364) {θ\textsubscript{2}=293.6°};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\tiny] at (axis cs:0.3514,-0.23) {β=66.4°};
+\fi
+\ifenseignant\else
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\fi
+\end{axis}
+\end{tikzpicture}
+ \\\hline
 \end{tabular}\end{center}
 
 \Needspace{5\baselineskip}\etiq{Exemple 4 :} Résous l'équation suivante pour
@@ -60,6 +175,35 @@ $\theta_1 = 330\degree$\par
 $\theta_2 = 180\degree + 30\degree$\par
 $\theta_2 = 210\degree$}
 
-\begin{center}\imgpaire{5.03cm}{mau5lesson04-gpimage06-blank-fr}{mau5lesson04-gpimage06-fr}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.5,ymin=-1.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=4.32cm,height=4.32cm]
+\draw[color=black,line width=0.91pt] (axis cs:-1.3,0) -- (axis cs:1.3,0);
+\draw[color=black,line width=0.91pt] (axis cs:0,-1.3) -- (axis cs:0,1.3);
+\ifenseignant
+\draw[-{Straight Barb[length=4pt]},color=reponse,line width=1.40pt] (axis cs:0,0) -- (axis cs:0.866,-0.5);
+\draw[-{Straight Barb[length=4pt]},color={rgb,255:red,0;green,160;blue,0},line width=1.40pt] (axis cs:0,0) -- (axis cs:-0.866,-0.5);
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,1.2) {S};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,1.2) {A};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-1.2,-1.2) {T};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.2,-1.2) {C};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.816,-0.62) {θ\textsubscript{1}=330°};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\tiny] at (axis cs:0.4057,-0.1087) {β=30°};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\scriptsize] at (axis cs:-0.766,-0.62) {θ\textsubscript{2}=210°};
+\node[anchor=center,inner sep=1pt,text={rgb,255:red,0;green,160;blue,0},font=\tiny] at (axis cs:-0.4057,-0.1087) {β=30°};
+\fi
+\ifenseignant\else
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:0.05,1.42) {90°};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:-1.15,0.12) {180°};
+\node[anchor=center,inner sep=1pt,font=\scriptsize] at (axis cs:0.05,-1.42) {270°};
+\node[anchor=center,inner sep=1pt,font=\tiny] at (axis cs:1.02,-0.15) {0°ou360°};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 \end{document}

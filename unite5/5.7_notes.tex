@@ -1,6 +1,5 @@
 \documentclass{mmebernatchez}
 \lecon{5.7}\titrelecon{Les identités trigonométriques}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
-\graphicspath{{./}{graphiques/unite5/}}
 \begin{document}
 
 \blanc{5.0em}{Identité :} Une équation mathématique qui est vraie pour TOUTES
@@ -11,7 +10,25 @@ les valeurs des variables données.
 Pour cette partie, tu devras te rappeler que les rapports
 trigonométriques peuvent s'écrire en fonction de $x$ et $y$
 
-\begin{center}\includegraphics[width=9.26cm]{mau5lesson07-gpimage01}\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.5,xmax=1.7,ymin=-1.4,ymax=1.6,xtick=\empty,ytick=\empty,hide axis,width=7.13cm,height=7.13cm]
+\path[fill={rgb,255:red,144;green,238;blue,144},fill opacity=0.5,draw=black,line width=0.70pt] (axis cs:0,0) -- (axis cs:0.8192,0) -- (axis cs:0.8192,0.5736) -- (axis cs:0,0) -- cycle;
+\draw[-{Straight Barb[length=4pt]},color=black,line width=0.70pt] (axis cs:-1.35,0) -- (axis cs:1.5,0);
+\draw[-{Straight Barb[length=4pt]},color=black,line width=0.70pt] (axis cs:0,-1.2) -- (axis cs:0,1.4);
+\draw[color=black,line width=0.91pt] (axis cs:0,0) -- (axis cs:0.8192,0.5736);
+\draw[color=black,line width=0.91pt] (axis cs:0.8192,0) -- (axis cs:0.8192,0.5736);
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:1.4,0.12) {x};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-0.17,1.32) {y};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-0.12,-0.14) {O};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:0.8792,0.6936) {P(x, y)};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:0.2496,0.3868) {r};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:0.8992,0.2868) {y};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:0.4096,-0.14) {x};
+\node[anchor=west,inner sep=1pt,text={rgb,255:red,255;green,0;blue,255},font=\footnotesize] at (axis cs:0.22,0.07) {θ};
+\end{axis}
+\end{tikzpicture}
+\end{center}
 
 \Needspace{5\baselineskip}\etiq{Exemple 1 :} Prouve l'identité de quotient
 $\tan\theta = \dfrac{\sin\theta}{\cos\theta}$

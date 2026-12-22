@@ -1,6 +1,5 @@
 \documentclass{mmebernatchez}
 \lecon{5.1}\titrelecon{Révision de la trigonométrie et angles particuliers}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
-\graphicspath{{./}{graphiques/unite5/}}
 \begin{document}
 
 \partie{1}{Révision de la trigonométrie}
@@ -24,7 +23,21 @@ rectangles.
 \rep{27pt}{\textbf{Sinus, Cosinus,} et \textbf{Tangente}.}
 
 \begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
-\includegraphics[width=7.69cm]{mau5lesson01-gpimage01-fr} & \rouge{$\sin\theta = \dfrac{opposé}{hypoténuse}$}\par \rouge{$\cos\theta = \dfrac{adjacent}{hypoténuse}$}\par \rouge{$\tan\theta = \dfrac{opposé}{adjacent}$} \\\hline
+
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.3,xmax=4.3,ymin=-0.3,ymax=3.3,xtick=\empty,ytick=\empty,hide axis,width=6.61cm,height=5.37cm]
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:0,3);
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:4,0);
+\draw[color=black,line width=1.40pt] (axis cs:0,3) -- (axis cs:4,0);
+\draw[color=black,line width=1.05pt] (axis cs:0,0.3) -- (axis cs:0.3,0.3);
+\draw[color=black,line width=1.05pt] (axis cs:0.3,0.3) -- (axis cs:0.3,0);
+\node[anchor=center,inner sep=1pt,rotate=90,font=\footnotesize] at (axis cs:-0.25,1.5) {opposé};
+\node[anchor=center,inner sep=1pt,rotate=37,font=\footnotesize] at (axis cs:1.9,2) {hypoténuse};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:2,-0.25) {adjacent};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:3.5,0.25) {θ};
+\end{axis}
+\end{tikzpicture}
+ & \rouge{$\sin\theta = \dfrac{opposé}{hypoténuse}$}\par \rouge{$\cos\theta = \dfrac{adjacent}{hypoténuse}$}\par \rouge{$\tan\theta = \dfrac{opposé}{adjacent}$} \\\hline
 \end{tabular}\end{center}
 
 \textbf{Acronyme :} SOHCAHTOA — \textbf{S} O/H, \textbf{C} A/H, \textbf{T} O/A
@@ -33,7 +46,33 @@ rectangles.
 triangle
 
 \begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
-a)\par \includegraphics[width=7.69cm]{mau5lesson01-gpimage02}\par \rouge{$\sin 30\degree = \dfrac{1}{x}$}\par \rouge{$x = \dfrac{1}{\sin 30\degree}$}\par \rouge{$x = 2$} & b)\par \includegraphics[width=7.69cm]{mau5lesson01-gpimage03}\par \rouge{$\cos\theta = \dfrac{\sqrt{2}}{2}$}\par \rouge{$\theta = \cos^{-1}\left(\dfrac{\sqrt{2}}{2}\right)$}\par \rouge{$\theta = 45\degree$} \\\hline
+a)\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.3,xmax=4.3,ymin=-0.3,ymax=3.3,xtick=\empty,ytick=\empty,hide axis,width=6.61cm,height=5.07cm]
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:0,3);
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:4,0);
+\draw[color=black,line width=1.40pt] (axis cs:0,3) -- (axis cs:4,0);
+\draw[color=black,line width=1.05pt] (axis cs:0,0.3) -- (axis cs:0.3,0.3);
+\draw[color=black,line width=1.05pt] (axis cs:0.3,0.3) -- (axis cs:0.3,0);
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:-0.25,1.5) {1};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:2.3,2) {x};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3.3,0.3) {30°};
+\end{axis}
+\end{tikzpicture}
+\par \rouge{$\sin 30\degree = \dfrac{1}{x}$}\par \rouge{$x = \dfrac{1}{\sin 30\degree}$}\par \rouge{$x = 2$} & b)\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.3,xmax=4.3,ymin=-0.3,ymax=3.3,xtick=\empty,ytick=\empty,hide axis,width=6.61cm,height=5.07cm]
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:0,3);
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:4,0);
+\draw[color=black,line width=1.40pt] (axis cs:0,3) -- (axis cs:4,0);
+\draw[color=black,line width=1.05pt] (axis cs:0,0.3) -- (axis cs:0.3,0.3);
+\draw[color=black,line width=1.05pt] (axis cs:0.3,0.3) -- (axis cs:0.3,0);
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:0.35,2.6) {θ};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:2.3,2) {2};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:-0.35,1.5) {√2};
+\end{axis}
+\end{tikzpicture}
+\par \rouge{$\cos\theta = \dfrac{\sqrt{2}}{2}$}\par \rouge{$\theta = \cos^{-1}\left(\dfrac{\sqrt{2}}{2}\right)$}\par \rouge{$\theta = 45\degree$} \\\hline
 \end{tabular}\end{center}
 
 \partie{2}{Angles particuliers}
@@ -45,11 +84,47 @@ i) isocèle : 45\textdegree{} - 45\textdegree{} - 90\textdegree{}
 ii) demi-équilatéral : 30\textdegree{} - 60\textdegree{} - 90\textdegree{}
 
 \begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.376\linewidth}|>{\raggedright\arraybackslash}p{0.564\linewidth}|}\hline
-\imgpaire{6.09cm}{mau5lesson01-gpimage04-blank}{mau5lesson01-gpimage04} & \rouge{$\sin 45\degree = \dfrac{1}{\sqrt{2}}$}\par \rouge{$\cos 45\degree = \dfrac{1}{\sqrt{2}}$}\par \rouge{$\tan 45\degree = \dfrac{1}{1} = 1$} \\\hline
+
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.3,xmax=4.3,ymin=-0.3,ymax=3.3,xtick=\empty,ytick=\empty,hide axis,width=5.24cm,height=4.02cm]
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:0,3);
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:4,0);
+\draw[color=black,line width=1.40pt] (axis cs:0,3) -- (axis cs:4,0);
+\draw[color=black,line width=1.05pt] (axis cs:0,0.3) -- (axis cs:0.3,0.3);
+\draw[color=black,line width=1.05pt] (axis cs:0.3,0.3) -- (axis cs:0.3,0);
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:0.4,2.6) {45°};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3.3,0.3) {45°};
+\ifenseignant
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-0.25,1.5) {1};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.9,2) {√2};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:2,-0.25) {1};
+\fi
+\end{axis}
+\end{tikzpicture}
+ & \rouge{$\sin 45\degree = \dfrac{1}{\sqrt{2}}$}\par \rouge{$\cos 45\degree = \dfrac{1}{\sqrt{2}}$}\par \rouge{$\tan 45\degree = \dfrac{1}{1} = 1$} \\\hline
 \end{tabular}\end{center}
 
 \begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.376\linewidth}|>{\raggedright\arraybackslash}p{0.282\linewidth}|>{\raggedright\arraybackslash}p{0.282\linewidth}|}\hline
-\imgpaire{6.09cm}{mau5lesson01-gpimage05-blank}{mau5lesson01-gpimage05} & \rouge{$\sin 30\degree = \dfrac{1}{2}$}\par \rouge{$\cos 30\degree = \dfrac{\sqrt{3}}{2}$}\par \rouge{$\tan 30\degree = \dfrac{1}{\sqrt{3}}$} & \rouge{$\sin 60\degree = \dfrac{\sqrt{3}}{2}$}\par \rouge{$\cos 60\degree = \dfrac{1}{2}$}\par \rouge{$\tan 60\degree = \dfrac{\sqrt{3}}{1} = \sqrt{3}$} \\\hline
+
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-2.3,xmax=2.3,ymin=-0.3,ymax=3.3,xtick=\empty,ytick=\empty,hide axis,width=5.24cm,height=4.01cm]
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:0,3);
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:2,0);
+\draw[color=black,line width=1.40pt] (axis cs:0,3) -- (axis cs:2,0);
+\draw[color=black,line width=1.05pt,dashed] (axis cs:0,0) -- (axis cs:-2,0);
+\draw[color=black,line width=1.05pt,dashed] (axis cs:0,3) -- (axis cs:-2,0);
+\draw[color=black,line width=1.05pt] (axis cs:0,0.3) -- (axis cs:0.3,0.3);
+\draw[color=black,line width=1.05pt] (axis cs:0.3,0.3) -- (axis cs:0.3,0);
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:0.35,2.6) {30°};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1.7,0.3) {60°};
+\ifenseignant
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-0.3,1.5) {√3};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.3,1.9) {2};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1,-0.25) {1};
+\fi
+\end{axis}
+\end{tikzpicture}
+ & \rouge{$\sin 30\degree = \dfrac{1}{2}$}\par \rouge{$\cos 30\degree = \dfrac{\sqrt{3}}{2}$}\par \rouge{$\tan 30\degree = \dfrac{1}{\sqrt{3}}$} & \rouge{$\sin 60\degree = \dfrac{\sqrt{3}}{2}$}\par \rouge{$\cos 60\degree = \dfrac{1}{2}$}\par \rouge{$\tan 60\degree = \dfrac{\sqrt{3}}{1} = \sqrt{3}$} \\\hline
 \end{tabular}\end{center}
 
 Tous les triangles rectangles de ces angles, quelle que soit leur taille,
@@ -66,7 +141,40 @@ pour les rapports trigonométriques impliquant un angle de référence de 30\tex
 valeurs EXACTES de tous les côtés et angles
 
 \begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
-a)\par \imgpaire{7.69cm}{mau5lesson01-gpimage06-blank}{mau5lesson01-gpimage06}\par \rouge{$\tan 45\degree = \dfrac{y}{4} \Rightarrow 1 = \dfrac{y}{4} \Rightarrow y = 4$}\par \rouge{$\cos 45\degree = \dfrac{4}{r} \Rightarrow \dfrac{1}{\sqrt{2}} = \dfrac{4}{r} \Rightarrow r = 4\sqrt{2}$} & b)\par \imgpaire{7.69cm}{mau5lesson01-gpimage07-blank}{mau5lesson01-gpimage07}\par \rouge{$\tan 60\degree = \dfrac{3\sqrt{3}}{y} \Rightarrow \sqrt{3} = \dfrac{3\sqrt{3}}{y} \Rightarrow y = \dfrac{3\sqrt{3}}{\sqrt{3}} \Rightarrow y = 3$}\par \rouge{$\sin 60\degree = \dfrac{3\sqrt{3}}{r} \Rightarrow \dfrac{\sqrt{3}}{2} = \dfrac{3\sqrt{3}}{r} \Rightarrow r\sqrt{3} = 6\sqrt{3} \Rightarrow r = 6$} \\\hline
+a)\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-1.3,xmax=4.3,ymin=-0.3,ymax=3.3,xtick=\empty,ytick=\empty,hide axis,width=6.61cm,height=5.07cm]
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:0,3);
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:4,0);
+\draw[color=black,line width=1.40pt] (axis cs:0,3) -- (axis cs:4,0);
+\draw[color=black,line width=1.05pt] (axis cs:0,0.3) -- (axis cs:0.3,0.3);
+\draw[color=black,line width=1.05pt] (axis cs:0.3,0.3) -- (axis cs:0.3,0);
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3.3,0.3) {45°};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:2,-0.25) {4 cm};
+\ifenseignant
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-0.8,1.5) {y=4cm};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:2.3,2) {r=4√2cm};
+\fi
+\end{axis}
+\end{tikzpicture}
+\par \rouge{$\tan 45\degree = \dfrac{y}{4} \Rightarrow 1 = \dfrac{y}{4} \Rightarrow y = 4$}\par \rouge{$\cos 45\degree = \dfrac{4}{r} \Rightarrow \dfrac{1}{\sqrt{2}} = \dfrac{4}{r} \Rightarrow r = 4\sqrt{2}$} & b)\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,xmin=-0.3,xmax=5.3,ymin=-0.3,ymax=3.3,xtick=\empty,ytick=\empty,hide axis,width=6.61cm,height=5.07cm]
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:4,0);
+\draw[color=black,line width=1.40pt] (axis cs:4,0) -- (axis cs:4,3);
+\draw[color=black,line width=1.40pt] (axis cs:0,0) -- (axis cs:4,3);
+\draw[color=black,line width=1.05pt] (axis cs:3.7,0) -- (axis cs:3.7,0.3);
+\draw[color=black,line width=1.05pt] (axis cs:3.7,0.3) -- (axis cs:4,0.3);
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3.6,2.6) {60°};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:0.3,0.3) {30°};
+\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:2,-0.25) {3√3};
+\ifenseignant
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:1.3,1.85) {r=6};
+\node[anchor=center,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:4.4,1.5) {y=3};
+\fi
+\end{axis}
+\end{tikzpicture}
+\par \rouge{$\tan 60\degree = \dfrac{3\sqrt{3}}{y} \Rightarrow \sqrt{3} = \dfrac{3\sqrt{3}}{y} \Rightarrow y = \dfrac{3\sqrt{3}}{\sqrt{3}} \Rightarrow y = 3$}\par \rouge{$\sin 60\degree = \dfrac{3\sqrt{3}}{r} \Rightarrow \dfrac{\sqrt{3}}{2} = \dfrac{3\sqrt{3}}{r} \Rightarrow r\sqrt{3} = 6\sqrt{3} \Rightarrow r = 6$} \\\hline
 \end{tabular}\end{center}
 
 \Needspace{5\baselineskip}\etiq{Exemple 3 :} Détermine la valeur exacte de...
