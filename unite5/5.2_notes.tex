@@ -176,6 +176,7 @@ $\tan\theta =$ \blanc{5.4em}{$\dfrac{y}{x}$}
 \node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.2,0.06) {θ};
 \node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.8282,0.2724) {y};
 \node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.3891,-0.15) {x};
+\path[fill=black,draw=black,line width=0.70pt] (axis cs:0.7782,0.5449) circle[radius=0.060cm];
 \end{axis}
 \end{tikzpicture}
 \end{center}
@@ -223,6 +224,7 @@ est positif, puisque $x$ est positif mais $y$ est négatif.
 \node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.85,1.15) {Quadrant 1};
 \node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:-0.85,-1.15) {Quadrant 3};
 \node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.85,-1.15) {Quadrant 4};
+\ifenseignant
 \node[anchor=west,inner sep=1pt,text=reponse,font=\small] at (axis cs:-0.65,0.75) {S};
 \node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:-0.65,0.55) {sinus};
 \node[anchor=west,inner sep=1pt,text=reponse,font=\small] at (axis cs:0.65,0.75) {A};
@@ -231,6 +233,7 @@ est positif, puisque $x$ est positif mais $y$ est négatif.
 \node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:-0.65,-0.75) {tan};
 \node[anchor=west,inner sep=1pt,text=reponse,font=\small] at (axis cs:0.65,-0.55) {C};
 \node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.65,-0.75) {cosinus};
+\fi
 \end{axis}
 \end{tikzpicture}
 \end{center}
@@ -401,6 +404,10 @@ $\tan\theta =$ \blanc{5.4em}{$\dfrac{y}{x}$}
 \node[anchor=west,inner sep=1pt,text=bleu,font=\scriptsize] at (axis cs:0.7028,0.383) {y};
 \node[anchor=west,inner sep=1pt,text=bleu,font=\scriptsize] at (axis cs:0.3214,-0.12) {x};
 \node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.7228,0.846) {(x,y)};
+\path[fill=reponse,draw=reponse,line width=0.70pt] (axis cs:0,1) circle[radius=0.060cm];
+\path[fill=reponse,draw=reponse,line width=0.70pt] (axis cs:0,-1) circle[radius=0.060cm];
+\path[fill=reponse,draw=reponse,line width=0.70pt] (axis cs:1,0) circle[radius=0.060cm];
+\path[fill=reponse,draw=reponse,line width=0.70pt] (axis cs:-1,0) circle[radius=0.060cm];
 \end{axis}
 \end{tikzpicture}
 \end{center}
@@ -421,6 +428,7 @@ a) $\sin 270\degree$\par
 \ifenseignant
 \node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.12,-1.12) {(0,-1)};
 \node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-0.35,-1.12) {270°};
+\path[fill=reponse,draw=reponse,line width=0.70pt] (axis cs:0,-1) circle[radius=0.060cm];
 \fi
 \end{axis}
 \end{tikzpicture}
@@ -435,6 +443,7 @@ a) $\sin 270\degree$\par
 \ifenseignant
 \node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:1,0.18) {(1,0)};
 \node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:0.75,-0.18) {360°};
+\path[fill=reponse,draw=reponse,line width=0.70pt] (axis cs:1,0) circle[radius=0.060cm];
 \fi
 \end{axis}
 \end{tikzpicture}

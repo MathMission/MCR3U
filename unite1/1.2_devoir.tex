@@ -48,9 +48,9 @@ d) $f(-2)$\par \begin{quote}\blanc{9.0em}{$f(-2) = (-2)^2+2 = 6$}\end{quote} & e
 \Needspace{5\baselineskip}\num{3)} Déterminez $f(4)$ pour chacune des fonctions suivantes.
 
 \begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.320\linewidth}|}\hline
-a) $f(x) = 4 + 5x$\par $4+5(4)=24$ & b) $f(x) = x^2 - 6$\par $(4)^2-6=10$ & c) $f(t) = 9 - t$\par $9-4=5$ \\\hline
-d) $f(x) = 10$\par $=10$ & e) $f(z) = z^3$\par $(4)^3=64$ & f) $f(x) = 8(5-x)$\par $8(5-4)=8$ \\\hline
-g) $f(x) = \dfrac{1}{x}$\par $1/4$ & h) $f(x) = \sqrt{13-x}$\par $\sqrt{13-4}=3$ & i) $f(t) = \dfrac{1}{t^2}$\par $1/(4)^2=1/16$ \\\hline
+a) $f(x) = 4 + 5x$\par \rouge{$4+5(4)=24$} & b) $f(x) = x^2 - 6$\par \rouge{$(4)^2-6=10$} & c) $f(t) = 9 - t$\par \rouge{$9-4=5$} \\\hline
+d) $f(x) = 10$\par \rouge{$=10$} & e) $f(z) = z^3$\par \rouge{$(4)^3=64$} & f) $f(x) = 8(5-x)$\par \rouge{$8(5-4)=8$} \\\hline
+g) $f(x) = \dfrac{1}{x}$\par \rouge{$1/4$} & h) $f(x) = \sqrt{13-x}$\par \rouge{$\sqrt{13-4}=3$} & i) $f(t) = \dfrac{1}{t^2}$\par \rouge{$1/(4)^2=1/16$} \\\hline
 \end{tabular}\end{center}
 
 \Needspace{5\baselineskip}\num{4)} Écrivez les couples associés à chaque diagramme sagittal. Indiquez
@@ -62,6 +62,8 @@ a)
 \begin{center}
 \begin{tikzpicture}
 \begin{axis}[mmeb,scale only axis,xmin=0,xmax=4,ymin=0,ymax=5,xtick=\empty,ytick=\empty,hide axis,width=3.01cm,height=2.79cm]
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:1,2.5) ellipse[x radius=0.55,y radius=2.3];
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:3,2.5) ellipse[x radius=0.55,y radius=2.3];
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.84pt] (axis cs:1.35,4.1) -- (axis cs:2.65,4.1);
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.84pt] (axis cs:1.35,3.4) -- (axis cs:2.65,3.4);
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.84pt] (axis cs:1.35,2.7) -- (axis cs:2.65,2.7);
@@ -74,19 +76,21 @@ a)
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,3.4) {4};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,2.7) {9};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,2) {16};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1,0.6) {Domaine};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,0.6) {Image};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:1,0.20) {Domaine};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:3,0.20) {Image};
 \end{axis}
 \end{tikzpicture}
 \end{center}
 
 \rep{27pt}{$\{(1,1),(2,4),(3,9),(4,16)\}$}
 
-cette relation est une fonction & b)
+\rep{34pt}{cette relation est une fonction} & b)
 
 \begin{center}
 \begin{tikzpicture}
 \begin{axis}[mmeb,scale only axis,xmin=0,xmax=4,ymin=0,ymax=7,xtick=\empty,ytick=\empty,hide axis,width=3.01cm,height=3.01cm]
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:1,3.5) ellipse[x radius=0.55,y radius=3.3];
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:3,3.5) ellipse[x radius=0.55,y radius=3.3];
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.77pt] (axis cs:1.35,6.1) -- (axis cs:2.65,2.9);
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.77pt] (axis cs:1.35,5.3) -- (axis cs:2.65,3.7);
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.77pt] (axis cs:1.35,4.5) -- (axis cs:2.65,4.5);
@@ -102,8 +106,8 @@ cette relation est une fonction & b)
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,4.5) {-4};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,3.7) {6};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,2.9) {11};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1,1.3) {Domaine};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,1.3) {Image};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:1,0.20) {Domaine};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:3,0.20) {Image};
 \end{axis}
 \end{tikzpicture}
 \end{center}
@@ -111,11 +115,13 @@ cette relation est une fonction & b)
 \rep{48pt}{$\{(-5,11),(-4,6),(-2,-4),$\par
 $(0,-14),(2,-24)\}$}
 
-cette relation est une fonction & c)
+\rep{34pt}{cette relation est une fonction} & c)
 
 \begin{center}
 \begin{tikzpicture}
 \begin{axis}[mmeb,scale only axis,xmin=0,xmax=4,ymin=0,ymax=5,xtick=\empty,ytick=\empty,hide axis,width=3.01cm,height=2.79cm]
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:1,2.5) ellipse[x radius=0.55,y radius=2.3];
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:3,2.5) ellipse[x radius=0.55,y radius=2.3];
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.84pt] (axis cs:1.35,4.1) -- (axis cs:2.65,2.7);
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.84pt] (axis cs:1.35,3.4) -- (axis cs:2.65,2.7);
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.84pt] (axis cs:1.35,2.7) -- (axis cs:2.65,2.7);
@@ -125,19 +131,21 @@ cette relation est une fonction & c)
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1,2.7) {1};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1,2) {5};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,2.7) {6};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1,0.6) {Domaine};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,0.6) {Image};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:1,0.20) {Domaine};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:3,0.20) {Image};
 \end{axis}
 \end{tikzpicture}
 \end{center}
 
 \rep{27pt}{$\{(-4,6),(3,6),(1,6),(5,6)\}$}
 
-cette relation est une fonction & d)
+\rep{34pt}{cette relation est une fonction} & d)
 
 \begin{center}
 \begin{tikzpicture}
 \begin{axis}[mmeb,scale only axis,xmin=0,xmax=4,ymin=0,ymax=6,xtick=\empty,ytick=\empty,hide axis,width=3.01cm,height=3.01cm]
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:1,3) ellipse[x radius=0.55,y radius=2.8];
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:3,3) ellipse[x radius=0.55,y radius=2.8];
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.84pt] (axis cs:1.35,5.1) -- (axis cs:2.65,5.1);
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.84pt] (axis cs:1.35,4.1) -- (axis cs:2.65,5.1);
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.84pt] (axis cs:1.35,4.1) -- (axis cs:2.65,3.1);
@@ -151,8 +159,8 @@ cette relation est une fonction & d)
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,4.1) {-1};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,3.1) {0};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,2.1) {2};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1,0.7) {Domaine};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,0.7) {Image};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:1,0.20) {Domaine};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:3,0.20) {Image};
 \end{axis}
 \end{tikzpicture}
 \end{center}
@@ -160,7 +168,7 @@ cette relation est une fonction & d)
 \rep{48pt}{$\{(-1,-3),(1,-3),(1,0),$\par
 $(3,2),(5,2)\}$}
 
-cette relation n'est PAS une fonction \\\hline
+\rep{34pt}{cette relation n'est PAS une fonction} \\\hline
 \end{tabular}\end{center}
 
 \Needspace{5\baselineskip}\num{5)} Représentez chaque ensemble de données dans un diagramme sagittal.
@@ -171,6 +179,12 @@ Indiquez ensuite si la relation est une fonction.
 \rep{147pt}{\begin{center}
 \begin{tikzpicture}
 \begin{axis}[mmeb,scale only axis,xmin=0,xmax=4,ymin=0,ymax=9,xtick=\empty,ytick=\empty,hide axis,width=3.35cm,height=3.35cm]
+\ifenseignant
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:1,4.5) ellipse[x radius=0.55,y radius=4.3];
+\fi
+\ifenseignant
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:3,4.5) ellipse[x radius=0.55,y radius=4.3];
+\fi
 \ifenseignant
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.70pt] (axis cs:1.35,8.1) -- (axis cs:2.65,8.1);
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.70pt] (axis cs:1.35,7.1) -- (axis cs:2.65,7.1);
@@ -196,8 +210,8 @@ Indiquez ensuite si la relation est une fonction.
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,3.1) {-11};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,2.1) {-14};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,1.1) {-17};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1,0.3) {Domaine};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,0.3) {Image};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:1,0.20) {Domaine};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:3,0.20) {Image};
 \fi
 \end{axis}
 \end{tikzpicture}
@@ -209,6 +223,12 @@ fonction}
 \rep{134pt}{\begin{center}
 \begin{tikzpicture}
 \begin{axis}[mmeb,scale only axis,xmin=0,xmax=4,ymin=0,ymax=7,xtick=\empty,ytick=\empty,hide axis,width=3.15cm,height=2.94cm]
+\ifenseignant
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:1,3.5) ellipse[x radius=0.55,y radius=3.3];
+\fi
+\ifenseignant
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:3,3.5) ellipse[x radius=0.55,y radius=3.3];
+\fi
 \ifenseignant
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.70pt] (axis cs:1.35,6.1) -- (axis cs:2.65,3.7);
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.70pt] (axis cs:1.35,5.3) -- (axis cs:2.65,4.5);
@@ -226,8 +246,8 @@ fonction}
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,5.3) {-4};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,4.5) {-1};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,3.7) {4};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1,1.3) {Domaine};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,1.3) {Image};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:1,0.20) {Domaine};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:3,0.20) {Image};
 \fi
 \end{axis}
 \end{tikzpicture}
@@ -239,6 +259,12 @@ fonction}
 \rep{147pt}{\begin{center}
 \begin{tikzpicture}
 \begin{axis}[mmeb,scale only axis,xmin=0,xmax=4,ymin=0,ymax=8,xtick=\empty,ytick=\empty,hide axis,width=3.35cm,height=3.35cm]
+\ifenseignant
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:1,4) ellipse[x radius=0.55,y radius=3.8];
+\fi
+\ifenseignant
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:3,4) ellipse[x radius=0.55,y radius=3.8];
+\fi
 \ifenseignant
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.70pt] (axis cs:1.35,7.1) -- (axis cs:2.65,4.1);
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.70pt] (axis cs:1.35,7.1) -- (axis cs:2.65,7.1);
@@ -259,8 +285,8 @@ fonction}
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,4.1) {6};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,3.1) {8};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,2.1) {9};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1,0.8) {Domaine};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,0.8) {Image};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:1,0.20) {Domaine};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:3,0.20) {Image};
 \fi
 \end{axis}
 \end{tikzpicture}
@@ -273,6 +299,12 @@ n'est pas une fonction}
 \begin{tikzpicture}
 \begin{axis}[mmeb,scale only axis,xmin=0,xmax=4,ymin=0,ymax=5,xtick=\empty,ytick=\empty,hide axis,width=3.01cm,height=2.79cm]
 \ifenseignant
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:1,2.5) ellipse[x radius=0.55,y radius=2.3];
+\fi
+\ifenseignant
+\path[fill={rgb,255:red,201;green,214;blue,236},draw=black,line width=0.70pt] (axis cs:3,2.5) ellipse[x radius=0.55,y radius=2.3];
+\fi
+\ifenseignant
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.84pt] (axis cs:1.35,4.1) -- (axis cs:2.65,2.7);
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.84pt] (axis cs:1.35,3.4) -- (axis cs:2.65,2.7);
 \draw[-{Straight Barb[length=4pt]},color=reponse,line width=0.84pt] (axis cs:1.35,2.7) -- (axis cs:2.65,2.7);
@@ -282,8 +314,8 @@ n'est pas une fonction}
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1,2.7) {5};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1,2) {3};
 \node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,2.7) {9};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:1,0.6) {Domaine};
-\node[anchor=center,inner sep=1pt,font=\footnotesize] at (axis cs:3,0.6) {Image};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:1,0.20) {Domaine};
+\node[anchor=north,inner sep=2pt,font=\footnotesize] at (axis cs:3,0.20) {Image};
 \fi
 \end{axis}
 \end{tikzpicture}

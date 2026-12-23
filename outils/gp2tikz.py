@@ -296,18 +296,20 @@ def fillspec(st, fc):
     if 'pattern' in st: return 'pattern=north east lines,pattern color=%s' % fc
     return None
 
-def objects(head):
+def objects(head, front=None, cm=1.0):
+    """front=False : objets derrière les courbes ; True : objets « front » ; cm : cm par unité en x."""
     res = []
     blocks = re.split(r'\n(?=\s*object\s+\d+ (?:rect|circle|ellipse|polygon))', head)
     for b in blocks:
         mm = re.match(r'\s*object\s+(\d+) (rect|circle|ellipse|polygon)(.*)', b, re.S)
         if not mm: continue
         _, kind, st = mm.groups()
+        if front is not None and front != bool(re.search(r'object\s+\d+ front', st)): continue
         fcm = re.search(r'fc\s+rgb "([^"]+)"', st)
         fc = color(fcm.group(1)) if fcm else 'black'
         bm = re.search(r'border( lt \S+)? (?:linecolor )?rgb "([^"]+)"', st)
         noborder = 'noborder' in st
-        bc = color(bm.group(2)) if bm else 'black'
+        bc = color(bm.group(2)) if bm else fc
         lwm = re.search(r' lw ([\d.]+)', st)
         fill = fillspec(st, fc)
         opts = []
@@ -330,7 +332,7 @@ def objects(head):
                 sys = 'graph' if r.group(1) else 'first'
                 res.append('\\path[%s] %s rectangle %s;' % (o, coord(sys, cx - sx / 2, cy - sy / 2), coord(sys, cx + sx / 2, cy + sy / 2)))
         elif kind in ('circle', 'ellipse'):
-            r = re.search(r'center (graph )?([-\d.e+]+), ([-\d.e+]+)\s+size (?:first |graph )?([-\d.e+]+)(?:, ([-\d.e+]+))?', st)
+            r = re.search(r'center (graph )?([-\d.e+]+), ([-\d.e+]+)(?:, [-\d.e+]+)?\s+size (?:first |graph )?([-\d.e+]+)(?:, ([-\d.e+]+))?', st)
             a = re.search(r'arc \[\s*([-\d.]+)\s*:\s*([-\d.]+)\s*\]', st)
             if not r: continue
             cx, cy, rad = r.group(2), r.group(3), float(r.group(4))
@@ -339,7 +341,7 @@ def objects(head):
                 res.append('\\path[%s] (axis cs:%s,%s) ++(%s:%s) arc[start angle=%s,end angle=%s,radius=%s]%s;' % (
                     o, cx, cy, num(a1), num(rad), num(a1), num(a2), num(rad), ' -- (axis cs:%s,%s) -- cycle' % (cx, cy) if fill else ''))
             elif kind == 'circle':
-                res.append('\\path[%s] (axis cs:%s,%s) circle[radius=%s];' % (o, num(cx), num(cy), num(rad)))
+                res.append('\\path[%s] (axis cs:%s,%s) circle[radius=%.3fcm];' % (o, num(cx), num(cy), max(rad * cm, 0.06)))
             else:
                 ry = float(r.group(5) or rad)
                 res.append('\\path[%s] (axis cs:%s,%s) ellipse[x radius=%s,y radius=%s];' % (o, num(cx), num(cy), num(rad / 2), num(ry / 2)))
@@ -516,7 +518,8 @@ def panel_tex(P, head, data, wcm, hcm):
         if m: opts.append('title={%s},title style={font=\\footnotesize}' % ltx_text(m.group(2)))
     opts.append('width=%.2fcm,height=%.2fcm' % (wcm, hcm))
     lines = []
-    lines += objects(head)
+    cm = wcm / (xhi - xlo)          # gnuplot : rayon des cercles en unités de l'axe x
+    lines += objects(head, False, cm)
     items = plot_items(P['plot'], P['parametric'])
     for k, c in enumerate(cs):
         it = items[k] if k < len(items) else ''
@@ -536,6 +539,7 @@ def panel_tex(P, head, data, wcm, hcm):
             if pt in ('o', 'square', 'triangle', 'diamond'): o.append('mark options={fill=white,line width=0.8pt}')
             lines.append('\\addplot[%s] coordinates {%s};' % (','.join(o), ' '.join('(%s,%s)' % (num(p[0]), num(p[1])) for p in ptsl)))
     lines += arrows(head)
+    lines += objects(head, True, cm)
     lines += labels(head)
     return opts, lines
 

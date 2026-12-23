@@ -34,6 +34,7 @@ $r$.\par $\sin\theta =$ $\dfrac{y}{r}$\par $\cos\theta =$ $\dfrac{x}{r}$\par $\t
 \node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.2,0.06) {θ};
 \node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.8282,0.2724) {y};
 \node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.3891,-0.15) {x};
+\path[fill=black,draw=black,line width=0.70pt] (axis cs:0.7782,0.5449) circle[radius=0.060cm];
 \end{axis}
 \end{tikzpicture}
  \\\hline
@@ -84,6 +85,10 @@ $r$.\par $\sin\theta =$ $\dfrac{y}{1} = y$\par $\cos\theta =$ $\dfrac{x}{1} = x$
 \node[anchor=west,inner sep=1pt,text=bleu,font=\scriptsize] at (axis cs:0.7028,0.383) {y};
 \node[anchor=west,inner sep=1pt,text=bleu,font=\scriptsize] at (axis cs:0.3214,-0.12) {x};
 \node[anchor=west,inner sep=1pt,font=\scriptsize] at (axis cs:0.7228,0.846) {(x,y)};
+\path[fill=reponse,draw=reponse,line width=0.70pt] (axis cs:0,1) circle[radius=0.060cm];
+\path[fill=reponse,draw=reponse,line width=0.70pt] (axis cs:0,-1) circle[radius=0.060cm];
+\path[fill=reponse,draw=reponse,line width=0.70pt] (axis cs:1,0) circle[radius=0.060cm];
+\path[fill=reponse,draw=reponse,line width=0.70pt] (axis cs:-1,0) circle[radius=0.060cm];
 \end{axis}
 \end{tikzpicture}
  \\\hline
@@ -204,6 +209,9 @@ détermine l'angle aigu associé (angle de référence, $\beta$).
 \node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-3.5,-1.3) {7};
 \node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:-1.3,0.9) {θ};
 \fi
+\ifenseignant
+\path[fill=reponse,draw=reponse,line width=0.70pt] (axis cs:-7,19) circle[radius=0.060cm];
+\fi
 \end{axis}
 \end{tikzpicture}
  \\\hline
@@ -234,6 +242,9 @@ calcule $\theta$ au dixième de degré près.
 \node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:5.6,5.5) {11};
 \node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:2.3,-1) {5};
 \node[anchor=west,inner sep=1pt,text=reponse,font=\scriptsize] at (axis cs:1.2,0.8) {θ};
+\fi
+\ifenseignant
+\path[fill=reponse,draw=reponse,line width=0.70pt] (axis cs:5,11) circle[radius=0.060cm];
 \fi
 \end{axis}
 \end{tikzpicture}
